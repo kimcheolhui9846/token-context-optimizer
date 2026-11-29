@@ -107,7 +107,7 @@ OCR confidence는 동점 처리에만 쓰며 신뢰도 임계값은 없다. 미�
 
 ## V. 실험 2: 단일 질의
 
-실험 2는 사전 등록한 36개 held-out family에 clean, JPEG q50, 1024 축소, 1024 축소+JPEG 조건을 적용했다. A는 배정 원본, B는 전체 1536/q75 변환, C는 OCR 영역 선택, D는 C와 같은 입력으로 따로 첫 호출을 하고 응답에 `UNREADABLE`이 있으면 원본을 한 번 재요청하며, E는 정답 영역 진단이다. D는 두 호출 사용량을 합산한다. held-out 호출 전 개정 1에서 D 정의와 primary를 D−A로 고정했다. D′는 개정 전 규칙의 탐색 결과다. 상세 설계·확정값과 조건별 결과는 [프로토콜](./image-first-evaluation-protocol.md)과 [실험 2 결과 부록](./2026-10-16-experiment2-results.md)에 둔다. [출처: `research/results/exp2-heldout/README.md:7-17,36-41`, `research/plans/2026-10-16-experiment2-preregistration-draft.md:79-104`, E2-1–E2-9]
+실험 2는 사전 등록한 36개 held-out family에 clean, JPEG q50, 1024 축소, 1024 축소+JPEG 조건을 적용했다. A는 배정 원본, B는 전체 1536/q75 변환, C는 OCR 영역 선택, D는 C와 같은 입력으로 따로 첫 호출을 하고 응답에 `UNREADABLE`이 있으면 원본을 한 번 재요청하며, E는 정답 영역 진단이다. D는 두 호출 사용량을 합산한다. held-out 호출 전 개정 1에서 D 정의와 primary를 D−A로 고정했다. D′는 개정 전 규칙의 탐색 결과다. 상세 설계는 [프로토콜](./image-first-evaluation-protocol.md)에, 짝별 정답 수와 조건별 결과는 [별첨 「실험 2 결과표」](https://github.com/kimcheolhui9846/token-context-optimizer/blob/8867a806f005ffcde8137fc0b454ef5d8ded251b/docs/research/2026-10-16-experiment2-results.md#L66-L87)에 제시한다. [출처: `research/results/exp2-heldout/README.md:7-17,36-41`, `research/plans/2026-10-16-experiment2-preregistration-draft.md:79-104`, E2-1–E2-9]
 
 표 2. 실험 2 사전 등록 가설 판정. 괄호는 family 단위 짝 bootstrap 95% CI다. 토큰은 재요청을 포함한 질의당 평균 총 입력 토큰이다. [출처: `research/results/exp2-heldout/gpt4o/exp2-analysis.md:7-9`, `research/results/exp2-heldout/haiku/exp2-analysis.md:7-9`, E2-7–E2-9]
 
@@ -117,7 +117,7 @@ OCR confidence는 동점 처리에만 쓰며 신뢰도 임계값은 없다. 미�
 | H2: D−C | +6.3%p [1.4, 12.5] | +9.0%p [2.8, 16.7] | 기술 통계 |
 | H3: C−B | −11.8%p [−22.9, −2.1] | −13.9%p [−25.0, −3.5] | 기술 통계 |
 
-두 모델 모두 H1의 비열등성 기준을 충족하지 못했다. 조건별 기술 통계에서 clean과 JPEG q50의 A·D 정확도는 모두 88.9%였다. 1024 축소에서 정답 수(A→D)는 GPT-4o 33/36→27/36, Haiku 4.5 27/36→25/36이었다. 네 조건을 합친 D의 질의당 입력 토큰은 A보다 각각 23.0%, 43.8% 적었다. 네 조건 전체에서 모델별 144질의 중 재요청은 각각 11건과 16건이었고, 그중 정답은 9/11과 13/16이었다. D 최종 오답 중 재요청 없이 끝난 비율은 각각 29/31, 30/33이었다. D′와 레이아웃별 탐색 결과는 부록에 제시한다. [출처: `research/results/exp2-heldout/README.md:28-29,47-50,59-66,74-83`, `research/results/exp2-heldout/{gpt4o,haiku}/graded.jsonl`, E2-10–E2-11, E2-18–E2-30]
+두 모델 모두 H1의 비열등성 기준을 충족하지 못했다. 조건별 기술 통계에서 clean과 JPEG q50의 A·D 정확도는 모두 88.9%였다. clean과 JPEG q50에서 두 모델의 A와 D는 각 조건에서 모두 32/36개를 맞혔지만, 같은 질문을 짝지으면 A만 맞힌 경우와 D만 맞힌 경우가 각각 2개였다. 36개 원천의 네 조건을 합친 모델별 144쌍에서 A만 정답인 경우와 D만 정답인 경우는 각각 GPT-4o 14쌍과 4쌍, Haiku 4.5 11쌍과 5쌍이었다. 1024 축소에서 정답 수(A→D)는 GPT-4o 33/36→27/36, Haiku 4.5 27/36→25/36이었다. 네 조건을 합친 D의 질의당 입력 토큰은 A보다 각각 23.0%, 43.8% 적었다. 네 조건 전체에서 모델별 144질의 중 재요청은 각각 11건과 16건이었고, 그중 정답은 9/11과 13/16이었다. D 최종 오답 중 재요청 없이 끝난 비율은 각각 29/31, 30/33이었다. D′와 레이아웃별 탐색 결과는 부록에 제시한다. [출처: `research/results/exp2-heldout/README.md:28-29,47-50,59-66,74-83`, `research/results/exp2-heldout/{gpt4o,haiku}/graded.jsonl`, E2-10–E2-11, E2-18–E2-30]
 
 ![그림 2. 실험 2 held-out arm별 정확도와 재요청을 포함한 질의당 평균 총 입력 토큰](../../research/figures/exp2/heldout/fig5_exp2_accuracy_vs_tokens.png)
 
