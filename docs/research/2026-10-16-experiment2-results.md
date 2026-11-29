@@ -63,6 +63,29 @@ GPT-4o와 Haiku 모두 D의 입력 토큰은 A보다 적었지만, H1 정확도 
 
 출처: [`research/results/exp2-heldout/README.md`](../../research/results/exp2-heldout/README.md):47-50, [`research/results/exp2-heldout/gpt4o/exp2-analysis.md`](../../research/results/exp2-heldout/gpt4o/exp2-analysis.md):24-27, [`research/results/exp2-heldout/haiku/exp2-analysis.md`](../../research/results/exp2-heldout/haiku/exp2-analysis.md):24-27, 대조표 [E2-18]–[E2-21].
 
+### 같은 질문에서 A와 D의 정답 비교
+
+같은 질문에서 A와 D의 최종 답을 콘텐츠 일치 기준으로 채점해 사후에 짝지었다. A에는 해당 조건의 전체 이미지를 주었다. D는 선택된 입력(선택 영역이 없으면 해당 조건의 전체 이미지)으로 별도 호출했다. D의 첫 답이 `UNREADABLE`여서 전체 이미지로 한 번 재요청한 경우에는 그 답을, 나머지는 첫 답을 채점했다.
+
+합성 원천 36개에 질문을 하나씩 고정하고 네 입력 조건을 반복했다. 모델별 전체 144쌍은 아래 네 조건의 합이다. D−A(%p)는 `100 × (D만 정답 − A만 정답) / 짝 수`로 계산했다.
+
+| 모델 | 입력 조건 | 둘 다 정답 | A만 정답 | D만 정답 | 둘 다 오답 | 짝 수 | D−A (%p) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| GPT-4o | 전체 | 109 | 14 | 4 | 17 | 144 | −6.9 |
+| GPT-4o | 원본 조건(clean) | 30 | 2 | 2 | 2 | 36 | 0.0 |
+| GPT-4o | JPEG q50 | 30 | 2 | 2 | 2 | 36 | 0.0 |
+| GPT-4o | 1024 축소 | 27 | 6 | 0 | 3 | 36 | −16.7 |
+| GPT-4o | 1024 축소 + JPEG | 22 | 4 | 0 | 10 | 36 | −11.1 |
+| Haiku 4.5 | 전체 | 106 | 11 | 5 | 22 | 144 | −4.2 |
+| Haiku 4.5 | 원본 조건(clean) | 30 | 2 | 2 | 2 | 36 | 0.0 |
+| Haiku 4.5 | JPEG q50 | 30 | 2 | 2 | 2 | 36 | 0.0 |
+| Haiku 4.5 | 1024 축소 | 24 | 3 | 1 | 8 | 36 | −5.6 |
+| Haiku 4.5 | 1024 축소 + JPEG | 22 | 4 | 0 | 10 | 36 | −11.1 |
+
+원본 조건과 JPEG q50에서는 두 모델 모두 A와 D가 각각 32/36개를 맞혔다. 이 중 같은 질문에서 둘 다 맞힌 수는 30개였다. 네 조건을 합쳐 A만 맞힌 수와 D만 맞힌 수는 GPT-4o가 각각 14쌍과 4쌍, Haiku 4.5가 11쌍과 5쌍이었다. 표는 두 절차의 관측된 정오 조합을 설명한다. H1의 추론 단위는 기존 분석과 같이 원천이며, 신뢰구간은 원천 단위 짝 부트스트랩으로 계산했다.
+
+[GPT-4o 채점 기록](../../research/results/exp2-heldout/gpt4o/graded.jsonl) · [Haiku 4.5 채점 기록](../../research/results/exp2-heldout/haiku/graded.jsonl)
+
 ## 재요청 관찰
 
 D의 재요청률은 GPT-4o가 `11/144`, Haiku가 `16/144`였다. 조건별 재요청 수는 각각 GPT-4o `2 / 2 / 4 / 3`, Haiku `3 / 3 / 5 / 5`이며, 순서는 clean / JPEG / 1024 / 1024+JPEG이고 각 조건의 분모는 36이다. 재요청 뒤 정답은 GPT-4o `9/11`, Haiku `13/16`이었다. (출처: [`research/results/exp2-heldout/README.md`](../../research/results/exp2-heldout/README.md):59-61, [E2-22][E2-23])
