@@ -164,6 +164,34 @@ class PairedEdition(unittest.TestCase):
         manifest_path.write_bytes(original_manifest)
         self.assert_verifies(pkg)
 
+    def test_another_interpretation_declaration_is_rejected_even_when_rehashed(self):
+        pkg = self.extract()
+        manifest_path = pkg / "MANIFEST.json"
+        meta = json.loads(manifest_path.read_bytes())
+        entry = next(e for e in meta["files"] if e["path"] == editions.CAPABILITY_PATH)
+        for declared in (editions.LEGACY_BLOB, editions.PAIRED_BLOB):
+            with self.subTest(declared=declared):
+                data = declared.encode("ascii") + b"\n"
+                (pkg / editions.CAPABILITY_PATH).write_bytes(data)
+                entry.update(bytes=len(data), sha256=hashlib.sha256(data).hexdigest(), gitBlob=editions.git_blob(data))
+                manifest_path.write_text(json.dumps(meta), encoding="utf-8")
+                self.assert_verifies(pkg, False)
+
+    def test_tools_with_another_interpretation_declaration_are_refused_without_output(self):
+        # The paired blob passes the generic recognized-declaration check, so only the pin can refuse it.
+        git(self.repo, "read-tree", self.tools)
+        blob = git(self.repo, "hash-object", "-w", "--stdin",
+                   data=editions.PAIRED_BLOB.encode("ascii") + b"\n").decode().strip()
+        git(self.repo, "update-index", "--add", "--cacheinfo", "100644", blob, editions.CAPABILITY_SOURCE)
+        tree = git(self.repo, "write-tree").decode().strip()
+        tools = git(self.repo, "-c", "user.name=D03 Fixture", "-c", "user.email=d03@example.invalid",
+                    "commit-tree", tree, "-p", self.tools, data=b"other declaration\n").decode().strip()
+        out = self.tmp / "other-declaration"
+        run = build(self.repo, editions.PAIRED_COMMIT, tools, out)
+        self.assertEqual(run.returncode, 2, run.stdout + run.stderr)
+        self.assertIn("reader does not support this manuscript edition", run.stdout)
+        self.assertFalse(out.exists())
+
     def test_derived_metadata_is_bound_to_the_tools_and_declared_role(self):
         pkg = self.extract()
         manifest_path = pkg / "MANIFEST.json"

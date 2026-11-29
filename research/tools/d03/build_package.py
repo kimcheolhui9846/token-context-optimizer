@@ -22,7 +22,7 @@ from d03_editions import (CAPABILITY_PATH, CAPABILITY_SOURCE, CAPTION_BLOBS, DEL
                           FROZEN_READERS, LEGACY_BLOB, MANUSCRIPT_SOURCE as MANUSCRIPT, READER_PATHS, READER_VIEW_PATH, REVISED_BLOB,
                           TRANSFORM_PATH, declares_delivery)
 from d03_editions import (APPENDIX_BLOB, APPENDIX_COMMIT, APPENDIX_PATH, APPENDIX_SHA256, APPENDIX_SOURCE,
-                          PAIRED_BLOB, PAIRED_COMMIT, PAIRED_IDENTITY, PAIRED_RIGHTS, PAIRED_ROLE, PAIRED_SHA256,
+                          PAIRED_BLOB, PAIRED_COMMIT, PAIRED_DECLARATION, PAIRED_IDENTITY, PAIRED_RIGHTS, PAIRED_ROLE, PAIRED_SHA256,
                           PAIRED_TABLE_PATH, declares_paired, is_pinned, paired_reader_view, paired_table,
                           paired_table_targets)
 TABLE1_FIRST = "abdaade"
@@ -232,7 +232,7 @@ def main() -> int:
             if delivery and (not has_capability or supported.decode("ascii") not in CAPTION_BLOBS - {REVISED_BLOB}):
                 raise ValueError("pinned reader lacks a recognized manuscript declaration")
             if paired:
-                if not delivery:
+                if not delivery or supported != PAIRED_DECLARATION.encode("ascii"):
                     raise ValueError("reader does not support this manuscript edition")
                 appendix = paired_appendix(repo, commit, tools)
             elif commit == PAIRED_COMMIT:

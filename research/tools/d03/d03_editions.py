@@ -36,6 +36,8 @@ APPENDIX_PATH = "expected/appendix/2026-10-16-experiment2-results.md"
 PAIRED_TABLE_PATH = "PAIRED-TABLE.ko.md"
 PAIRED_TABLE_LINES = (66, 87)
 PAIRED_ROLE = "paired-appendix"
+# Paired tools keep declaring the 11/27 manuscript so the same file still serves that edition.
+PAIRED_DECLARATION = "9c4d36a639b7e54afc2c93ed9b8160e846038031"
 PAIRED_RIGHTS = ("committed in the public repository; paired with the manuscript for local review", "restricted")
 PAIRED_IDENTITY = {
     "version": D03_PAIRED_VERSION,
@@ -164,7 +166,8 @@ def valid_paired(pkg, manifest, entries):
     """Bind the paired edition to its pinned objects, whatever the manifest claims."""
     if (manifest.get("format") != DELIVERY_FORMAT or manifest.get("baseCommit") != PAIRED_COMMIT
             or json.dumps(manifest.get("pairedEdition"), sort_keys=True) != json.dumps(PAIRED_IDENTITY, sort_keys=True)
-            or not declares_paired((pkg / "tools/d03_editions.py").read_bytes())):
+            or not declares_paired((pkg / "tools/d03_editions.py").read_bytes())
+            or (pkg / CAPABILITY_PATH).read_bytes().strip() != PAIRED_DECLARATION.encode("ascii")):
         return False
     for path, blob, sha256 in ((MANUSCRIPT_PATH, PAIRED_BLOB, PAIRED_SHA256),
                                (APPENDIX_PATH, APPENDIX_BLOB, APPENDIX_SHA256)):
