@@ -28,7 +28,7 @@ def save(path, obj):
         f.write("\n")
 
 
-def draw_page(path, face, page_id, layout, rows, printed):
+def draw_page(path, face, layout, rows, printed):
     image = Image.new("RGB", (WIDTH, HEIGHT), "white")
     draw = ImageDraw.Draw(image)
     navy, muted = "#152c3c", "#51616a"
@@ -42,7 +42,7 @@ def draw_page(path, face, page_id, layout, rows, printed):
         "Daily dispatch register" if layout == "dispatch" else "Storage activity sheet"
     )
     text(left, 68, title, 44)
-    text(left, 132, f"Field operations     Record {page_id[1:]}", 20, muted)
+    text(left, 132, "Field operations     Daily report", 20, muted)
     draw.line((left, 190, 852, 190), fill="#637482", width=2)
     text(left, 222, "SITE", 25)
     text(right, 222, "UNITS", 25)
@@ -94,7 +94,7 @@ def generate(out, font):
         )
         rows = [dict(site=site, units=n) for site, n in zip(sites, values)]
         file = f"images/{page_id}.png"
-        total = draw_page(out / file, font, page_id, layout, rows, printed)
+        total = draw_page(out / file, font, layout, rows, printed)
         target = (5 * i + 2) % len(sites)
         qspec = [(broad_type, None), ("lookup", sites[target])]
         rng.shuffle(qspec)
