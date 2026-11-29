@@ -1,0 +1,338 @@
+[
+  {
+    "id": "F01",
+    "goldRegion": "none",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "month_label": "none",
+      "bar_value": "none",
+      "target_bar": "none",
+      "all_bar_extents": "none"
+    }
+  },
+  {
+    "id": "C01",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "month_label": "full",
+      "bar_value": "full",
+      "target_bar": "full"
+    }
+  },
+  {
+    "id": "F02",
+    "goldRegion": "none",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "month_label": "none",
+      "bar_value": "none",
+      "target_bar": "none",
+      "all_bar_extents": "partial"
+    }
+  },
+  {
+    "id": "C02",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "month_label": "full",
+      "bar_value": "full",
+      "target_bar": "full"
+    }
+  },
+  {
+    "id": "F03",
+    "goldRegion": "none",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "month_label": "none",
+      "bar_value": "none",
+      "target_bar": "none",
+      "all_bar_extents": "partial"
+    }
+  },
+  {
+    "id": "C03",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "month_label": "full",
+      "bar_value": "full",
+      "target_bar": "full"
+    }
+  },
+  {
+    "id": "F04",
+    "goldRegion": "none",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "month_label": "none",
+      "bar_value": "none",
+      "target_bar": "none",
+      "all_bar_extents": "partial"
+    }
+  },
+  {
+    "id": "C04",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "month_label": "full",
+      "bar_value": "full",
+      "target_bar": "full"
+    }
+  },
+  {
+    "id": "F05",
+    "goldRegion": "none",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "month_label": "none",
+      "bar_value": "none",
+      "target_bar": "none",
+      "all_bar_extents": "partial"
+    }
+  },
+  {
+    "id": "C05",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "month_label": "full",
+      "bar_value": "full",
+      "target_bar": "full"
+    }
+  },
+  {
+    "id": "F06",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "peak_value_label": "full",
+      "peak_marker": "full"
+    }
+  },
+  {
+    "id": "C06",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "legend_name": "full",
+      "legend_dash": "full"
+    }
+  },
+  {
+    "id": "F07",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "peak_value_label": "full",
+      "peak_marker": "full"
+    }
+  },
+  {
+    "id": "C07",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "legend_name": "full",
+      "legend_dash": "full"
+    }
+  },
+  {
+    "id": "F08",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "field_and_value_run": "full"
+    }
+  },
+  {
+    "id": "C08",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "row_label": "full",
+      "value": "full",
+      "column_header": "none"
+    }
+  },
+  {
+    "id": "F09",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "field_and_value_run": "full"
+    }
+  },
+  {
+    "id": "C09",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "row_label": "full",
+      "value": "full",
+      "column_header": "none"
+    }
+  },
+  {
+    "id": "F10",
+    "goldRegion": "none",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "field_label": "none",
+      "value_with_currency": "none"
+    }
+  },
+  {
+    "id": "C10",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "row_label": "full",
+      "value": "full",
+      "column_header": "none"
+    }
+  },
+  {
+    "id": "F11",
+    "goldRegion": "none",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "field_label": "none",
+      "value_with_currency": "none"
+    }
+  },
+  {
+    "id": "C11",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "row_label": "full",
+      "value": "full",
+      "column_header": "none"
+    }
+  },
+  {
+    "id": "F12",
+    "goldRegion": "none",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "field_label": "none",
+      "value_with_currency": "none"
+    }
+  },
+  {
+    "id": "C12",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "field_and_value_run": "full"
+    }
+  },
+  {
+    "id": "F13",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "badge_value": "full",
+      "badge_disk": "full"
+    }
+  },
+  {
+    "id": "C13",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "card_label": "full",
+      "value_with_unit": "full"
+    }
+  },
+  {
+    "id": "F14",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "field_and_value_run": "full"
+    }
+  },
+  {
+    "id": "C14",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "card_label": "full",
+      "value_with_unit": "full"
+    }
+  },
+  {
+    "id": "F15",
+    "goldRegion": null,
+    "regionStatus": "error",
+    "componentRegion": {
+      "card_label": null,
+      "value": null
+    }
+  },
+  {
+    "id": "C15",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "field_and_value_run": "full"
+    }
+  },
+  {
+    "id": "F16",
+    "goldRegion": "partial",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "card_label": "full",
+      "value": "partial"
+    }
+  },
+  {
+    "id": "C16",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "setting_label": "full",
+      "state_text": "full"
+    }
+  },
+  {
+    "id": "F17",
+    "goldRegion": "partial",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "card_label": "full",
+      "value": "partial"
+    }
+  },
+  {
+    "id": "C17",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "field_and_value_run": "full"
+    }
+  },
+  {
+    "id": "F18",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "field_and_value_run": "full"
+    }
+  },
+  {
+    "id": "C18",
+    "goldRegion": "full",
+    "regionStatus": "ok",
+    "componentRegion": {
+      "setting_label": "full",
+      "state_text": "full"
+    }
+  }
+]
