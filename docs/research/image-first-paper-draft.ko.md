@@ -107,7 +107,7 @@ OCR confidence는 동점 처리에만 쓰며 신뢰도 임계값은 없다. 미�
 
 ## V. 실험 2: 단일 질의
 
-실험 2는 사전 등록한 36개 held-out family에 clean, JPEG q50, 1024 축소, 1024 축소+JPEG 조건을 적용했다. A는 배정 원본, B는 전체 1536/q75 변환, C는 OCR 영역 선택, D는 C와 같은 입력으로 따로 첫 호출을 하고 응답에 `UNREADABLE`이 있으면 원본을 한 번 재요청하며, E는 정답 영역 진단이다. D는 두 호출 사용량을 합산한다. held-out 호출 전 개정 1에서 D 정의와 primary를 D−A로 고정했다. D′는 개정 전 규칙의 탐색 결과다. 상세 설계·확정값과 조건별 결과는 [프로토콜](./image-first-evaluation-protocol.md)과 [실험 2 결과 부록](./2026-10-16-experiment2-results.md)에 둔다. [출처: `research/results/exp2-heldout/README.md:7-17,36-41`, `research/plans/2026-10-16-experiment2-preregistration-draft.md:79-104`, E2-1–E2-9]
+실험 2는 사전 등록한 36개 held-out family에 clean, JPEG q50, 1024 축소, 1024 축소+JPEG 조건을 적용했다. A는 배정 원본, B는 전체 1536/q75 변환, C는 OCR 영역 선택, D는 C와 같은 입력으로 따로 첫 호출을 하고 응답에 `UNREADABLE`이 있으면 원본을 한 번 재요청하며, E는 정답 영역 진단이다. D는 두 호출 사용량을 합산한다. held-out 호출 전 개정 1에서 D 정의와 primary를 D−A로 고정했다. D′는 개정 전 규칙의 탐색 결과다. 상세 설계는 [프로토콜](./image-first-evaluation-protocol.md)에, 짝별 정답 수와 조건별 결과는 [별첨 「실험 2 결과표」](https://github.com/kimcheolhui9846/token-context-optimizer/blob/8867a806f005ffcde8137fc0b454ef5d8ded251b/docs/research/2026-10-16-experiment2-results.md#L66-L87)에 제시한다. [출처: `research/results/exp2-heldout/README.md:7-17,36-41`, `research/plans/2026-10-16-experiment2-preregistration-draft.md:79-104`, E2-1–E2-9]
 
 표 2. 실험 2 사전 등록 가설 판정. 괄호는 family 단위 짝 bootstrap 95% CI다. 토큰은 재요청을 포함한 질의당 평균 총 입력 토큰이다. [출처: `research/results/exp2-heldout/gpt4o/exp2-analysis.md:7-9`, `research/results/exp2-heldout/haiku/exp2-analysis.md:7-9`, E2-7–E2-9]
 
