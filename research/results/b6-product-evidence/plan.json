@@ -1,0 +1,2374 @@
+{
+  "productCommit": "976c403d30650b1aee1e16aa9db297d2ccfdc9ea",
+  "paperDataCommit": "8867a806f005ffcde8137fc0b454ef5d8ded251b",
+  "bundleSha256": "0623ed89223f7abe671e3fc0395ffb4bd9faccc5d9715e84ed094c8aa8a64c8e",
+  "sourceManifest": {
+    "families-exp2-heldout.json": "71e2648f738d7094a39f261304817757f644a6e98ec1f6a089d907d3f006c313",
+    "slots-exp2-heldout.json": "36ae3dec8dedef982029de97e52d8219cca7ac83a96c86f63e0f282260efba12",
+    "gpt4o/graded.jsonl": "ca5734e8f6095f78d6e216ff9ac616a4cbcb1fd2e166ec58232f882ca36af27e",
+    "gpt4o/responses.jsonl": "165b42a6f3cfe8639491dd72bed9bcc4d40e2ec3cb4bb2f6df982bfb9ebf2c20",
+    "haiku/graded.jsonl": "db3be9cae1726a6b886c443651cd3fc7275a04e333ed9417db5e54c0a5daf3fb",
+    "haiku/responses.jsonl": "3354b766f4822da405d94b7b68c7e2c9b7dd6f4d2e81033590f48a06e607bfc2"
+  },
+  "templateByFamily": {
+    "exp2-heldout-doc-invoice-dense-1": "exp2-heldout-doc-invoice-dense",
+    "exp2-heldout-doc-invoice-dense-2": "exp2-heldout-doc-invoice-dense",
+    "exp2-heldout-doc-invoice-dense-3": "exp2-heldout-doc-invoice-dense",
+    "exp2-heldout-doc-invoice-dense-4-v2": "exp2-heldout-doc-invoice-dense",
+    "exp2-heldout-doc-invoice-dense-5-v2": "exp2-heldout-doc-invoice-dense",
+    "exp2-heldout-doc-invoice-dense-6-v2": "exp2-heldout-doc-invoice-dense",
+    "exp2-heldout-doc-memo-dense-1": "exp2-heldout-doc-memo-dense",
+    "exp2-heldout-doc-memo-dense-2": "exp2-heldout-doc-memo-dense",
+    "exp2-heldout-doc-memo-dense-3": "exp2-heldout-doc-memo-dense",
+    "exp2-heldout-doc-memo-dense-4-v2": "exp2-heldout-doc-memo-dense",
+    "exp2-heldout-doc-memo-dense-5-v2": "exp2-heldout-doc-memo-dense",
+    "exp2-heldout-doc-memo-dense-6-v2": "exp2-heldout-doc-memo-dense",
+    "exp2-heldout-chart-bar12-1": "exp2-heldout-chart-bar12",
+    "exp2-heldout-chart-bar12-2": "exp2-heldout-chart-bar12",
+    "exp2-heldout-chart-bar12-3": "exp2-heldout-chart-bar12",
+    "exp2-heldout-chart-bar12-4-v2": "exp2-heldout-chart-bar12",
+    "exp2-heldout-chart-bar12-5-v2": "exp2-heldout-chart-bar12",
+    "exp2-heldout-chart-bar12-6-v2": "exp2-heldout-chart-bar12",
+    "exp2-heldout-chart-line-small-1": "exp2-heldout-chart-line-small",
+    "exp2-heldout-chart-line-small-2": "exp2-heldout-chart-line-small",
+    "exp2-heldout-chart-line-small-3": "exp2-heldout-chart-line-small",
+    "exp2-heldout-chart-line-small-4-v2": "exp2-heldout-chart-line-small",
+    "exp2-heldout-chart-line-small-5-v2": "exp2-heldout-chart-line-small",
+    "exp2-heldout-chart-line-small-6-v2": "exp2-heldout-chart-line-small",
+    "exp2-heldout-ui-settings-dense-1": "exp2-heldout-ui-settings-dense",
+    "exp2-heldout-ui-settings-dense-2": "exp2-heldout-ui-settings-dense",
+    "exp2-heldout-ui-settings-dense-3": "exp2-heldout-ui-settings-dense",
+    "exp2-heldout-ui-settings-dense-4-v2": "exp2-heldout-ui-settings-dense",
+    "exp2-heldout-ui-settings-dense-5-v2": "exp2-heldout-ui-settings-dense",
+    "exp2-heldout-ui-settings-dense-6-v2": "exp2-heldout-ui-settings-dense",
+    "exp2-heldout-ui-dashboard-dense-1": "exp2-heldout-ui-dashboard-dense",
+    "exp2-heldout-ui-dashboard-dense-2": "exp2-heldout-ui-dashboard-dense",
+    "exp2-heldout-ui-dashboard-dense-3": "exp2-heldout-ui-dashboard-dense",
+    "exp2-heldout-ui-dashboard-dense-4-v2": "exp2-heldout-ui-dashboard-dense",
+    "exp2-heldout-ui-dashboard-dense-5-v2": "exp2-heldout-ui-dashboard-dense",
+    "exp2-heldout-ui-dashboard-dense-6-v2": "exp2-heldout-ui-dashboard-dense"
+  },
+  "rows": [
+    {
+      "id": "F01",
+      "pairedWith": "C01",
+      "family": "exp2-heldout-chart-bar12-3",
+      "question": "q3",
+      "condition": "clean",
+      "domain": "chart",
+      "layout": "base",
+      "prompt": "Which month has the tallest bar? Answer with the month label.",
+      "answers": [
+        "Sep"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-bar12-3/clean.png",
+      "sourceSha256": "00f3d114f56dd5a67682b94d742a0576b5fa52fecf852181514211f965e32d51",
+      "sourceWidth": 2048,
+      "sourceHeight": 1536,
+      "region": {
+        "left": 569,
+        "top": 0,
+        "width": 1090,
+        "height": 375
+      },
+      "evidence": [
+        1400.0,
+        415.0,
+        100.0,
+        929.0
+      ],
+      "components": [
+        {
+          "role": "month_label",
+          "rect": [
+            1431.0,
+            1320.0,
+            37.0,
+            24.0
+          ]
+        },
+        {
+          "role": "bar_value",
+          "rect": [
+            1434.0,
+            415.0,
+            31.0,
+            19.0
+          ]
+        },
+        {
+          "role": "target_bar",
+          "rect": [
+            1400.0,
+            442.0,
+            100.0,
+            858.0
+          ]
+        },
+        {
+          "role": "all_bar_extents",
+          "rect": [
+            200.0,
+            442.0,
+            1750.0,
+            858.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "c4ae0fec7ea3be4798ef299063deb4155ce51f7e8b2a635286b94029b4c71fec",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": true
+        }
+      }
+    },
+    {
+      "id": "C01",
+      "pairedWith": "F01",
+      "family": "exp2-heldout-chart-bar12-1",
+      "question": "q1",
+      "condition": "clean",
+      "domain": "chart",
+      "layout": "base",
+      "prompt": "What value is labeled on the Dec bar?",
+      "answers": [
+        "475"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-bar12-1/clean.png",
+      "sourceSha256": "138821d3819e682012592147abab68452d08274ed35c176b8219be515eb47256",
+      "sourceWidth": 2048,
+      "sourceHeight": 1536,
+      "region": {
+        "left": 1772,
+        "top": 170,
+        "width": 257,
+        "height": 1319
+      },
+      "evidence": [
+        1850.0,
+        760.0,
+        100.0,
+        584.0
+      ],
+      "components": [
+        {
+          "role": "month_label",
+          "rect": [
+            1881.0,
+            1320.0,
+            37.0,
+            24.0
+          ]
+        },
+        {
+          "role": "bar_value",
+          "rect": [
+            1884.0,
+            760.0,
+            31.0,
+            19.0
+          ]
+        },
+        {
+          "role": "target_bar",
+          "rect": [
+            1850.0,
+            787.0,
+            100.0,
+            513.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "e20d6f9c5d57308f5a238e541f4d9047083b0e4254b7a56aae0f74f1bf30c1d1",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F02",
+      "pairedWith": "C02",
+      "family": "exp2-heldout-chart-bar12-6-v2",
+      "question": "q3",
+      "condition": "clean",
+      "domain": "chart",
+      "layout": "v2",
+      "prompt": "Which month has the tallest bar? Answer with the month label.",
+      "answers": [
+        "Mar"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-bar12-6-v2/clean.png",
+      "sourceSha256": "3e09969a9d09285a5a8bc588f0b362620efb438f063446410ad9d4174a4ed808",
+      "sourceWidth": 2048,
+      "sourceHeight": 1536,
+      "region": {
+        "left": 0,
+        "top": 0,
+        "width": 956,
+        "height": 342
+      },
+      "evidence": [
+        195.0,
+        408.0,
+        1619.0,
+        70.0
+      ],
+      "components": [
+        {
+          "role": "month_label",
+          "rect": [
+            195.0,
+            436.0,
+            41.0,
+            26.0
+          ]
+        },
+        {
+          "role": "bar_value",
+          "rect": [
+            1780.0,
+            438.0,
+            34.0,
+            21.0
+          ]
+        },
+        {
+          "role": "target_bar",
+          "rect": [
+            260.0,
+            408.0,
+            1506.0,
+            70.0
+          ]
+        },
+        {
+          "role": "all_bar_extents",
+          "rect": [
+            260.0,
+            200.0,
+            1506.0,
+            1214.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "60ab5456a1fe8425c0168285e9d503470f935c0d45485b749a3bf4abd70e5a34",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C02",
+      "pairedWith": "F02",
+      "family": "exp2-heldout-chart-bar12-4-v2",
+      "question": "q1",
+      "condition": "clean",
+      "domain": "chart",
+      "layout": "v2",
+      "prompt": "What value is labeled on the Dec bar?",
+      "answers": [
+        "466"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-bar12-4-v2/clean.png",
+      "sourceSha256": "449250c25960f7e08c0a135ad5bfa52f23e9f129dd73cefea9002a90fe0a3286",
+      "sourceWidth": 2048,
+      "sourceHeight": 1536,
+      "region": null,
+      "evidence": [
+        195.0,
+        1344.0,
+        859.0,
+        70.0
+      ],
+      "components": [
+        {
+          "role": "month_label",
+          "rect": [
+            195.0,
+            1372.0,
+            41.0,
+            26.0
+          ]
+        },
+        {
+          "role": "bar_value",
+          "rect": [
+            1020.0,
+            1374.0,
+            34.0,
+            21.0
+          ]
+        },
+        {
+          "role": "target_bar",
+          "rect": [
+            260.0,
+            1344.0,
+            746.0,
+            70.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "bd85a066a8bb9311c639cb0103712032b24e300b7f5961205de6cf80654db634",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F03",
+      "pairedWith": "C03",
+      "family": "exp2-heldout-chart-bar12-6-v2",
+      "question": "q3",
+      "condition": "combined",
+      "domain": "chart",
+      "layout": "v2",
+      "prompt": "Which month has the tallest bar? Answer with the month label.",
+      "answers": [
+        "Mar"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-bar12-6-v2/combined.jpg",
+      "sourceSha256": "73a7b9600037334a5fd98f32685bd6096156b31d7c158fe740e7e15c844a64f2",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": {
+        "left": 0,
+        "top": 0,
+        "width": 481,
+        "height": 173
+      },
+      "evidence": [
+        97.5,
+        204.0,
+        809.5,
+        35.0
+      ],
+      "components": [
+        {
+          "role": "month_label",
+          "rect": [
+            97.5,
+            218.0,
+            20.5,
+            13.0
+          ]
+        },
+        {
+          "role": "bar_value",
+          "rect": [
+            890.0,
+            219.0,
+            17.0,
+            10.5
+          ]
+        },
+        {
+          "role": "target_bar",
+          "rect": [
+            130.0,
+            204.0,
+            753.0,
+            35.0
+          ]
+        },
+        {
+          "role": "all_bar_extents",
+          "rect": [
+            130.0,
+            100.0,
+            753.0,
+            607.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "ab78b9a7e406bea1e29e222e3836f721257c5361a7126d9c458b51607962073c",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C03",
+      "pairedWith": "F03",
+      "family": "exp2-heldout-chart-bar12-4-v2",
+      "question": "q1",
+      "condition": "combined",
+      "domain": "chart",
+      "layout": "v2",
+      "prompt": "What value is labeled on the Dec bar?",
+      "answers": [
+        "466"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-bar12-4-v2/combined.jpg",
+      "sourceSha256": "8084578efb68fcf236a8d4e650291a8a395736faf5d0a046a4c7fcadef7a48fa",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": null,
+      "evidence": [
+        97.5,
+        672.0,
+        429.5,
+        35.0
+      ],
+      "components": [
+        {
+          "role": "month_label",
+          "rect": [
+            97.5,
+            686.0,
+            20.5,
+            13.0
+          ]
+        },
+        {
+          "role": "bar_value",
+          "rect": [
+            510.0,
+            687.0,
+            17.0,
+            10.5
+          ]
+        },
+        {
+          "role": "target_bar",
+          "rect": [
+            130.0,
+            672.0,
+            373.0,
+            35.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "81745be1b1b978c788962d10064d47108fdeb49874c74d969dd585fb9d1e9262",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F04",
+      "pairedWith": "C04",
+      "family": "exp2-heldout-chart-bar12-6-v2",
+      "question": "q3",
+      "condition": "downscale-only",
+      "domain": "chart",
+      "layout": "v2",
+      "prompt": "Which month has the tallest bar? Answer with the month label.",
+      "answers": [
+        "Mar"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-bar12-6-v2/downscale-only.png",
+      "sourceSha256": "25a451f5186ea5988bd5671c0e521a5a77420f85632dde5bc20169c04b645ed1",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": {
+        "left": 0,
+        "top": 0,
+        "width": 483,
+        "height": 175
+      },
+      "evidence": [
+        97.5,
+        204.0,
+        809.5,
+        35.0
+      ],
+      "components": [
+        {
+          "role": "month_label",
+          "rect": [
+            97.5,
+            218.0,
+            20.5,
+            13.0
+          ]
+        },
+        {
+          "role": "bar_value",
+          "rect": [
+            890.0,
+            219.0,
+            17.0,
+            10.5
+          ]
+        },
+        {
+          "role": "target_bar",
+          "rect": [
+            130.0,
+            204.0,
+            753.0,
+            35.0
+          ]
+        },
+        {
+          "role": "all_bar_extents",
+          "rect": [
+            130.0,
+            100.0,
+            753.0,
+            607.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "5e558bf447da0ffac00548c0cdcd8417e218c02677d6f630cbe93d65f2cfcdfc",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C04",
+      "pairedWith": "F04",
+      "family": "exp2-heldout-chart-bar12-4-v2",
+      "question": "q1",
+      "condition": "downscale-only",
+      "domain": "chart",
+      "layout": "v2",
+      "prompt": "What value is labeled on the Dec bar?",
+      "answers": [
+        "466"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-bar12-4-v2/downscale-only.png",
+      "sourceSha256": "dc39f468d81dd41b011011c04484c7e044d02582ae830c5bac6e45bfc5624507",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": null,
+      "evidence": [
+        97.5,
+        672.0,
+        429.5,
+        35.0
+      ],
+      "components": [
+        {
+          "role": "month_label",
+          "rect": [
+            97.5,
+            686.0,
+            20.5,
+            13.0
+          ]
+        },
+        {
+          "role": "bar_value",
+          "rect": [
+            510.0,
+            687.0,
+            17.0,
+            10.5
+          ]
+        },
+        {
+          "role": "target_bar",
+          "rect": [
+            130.0,
+            672.0,
+            373.0,
+            35.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "24b49cc30f8f7e2bd5bdeee01e1d21d494f61a4dec56cda0fcc22be3afd84934",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F05",
+      "pairedWith": "C05",
+      "family": "exp2-heldout-chart-bar12-6-v2",
+      "question": "q3",
+      "condition": "jpeg-only",
+      "domain": "chart",
+      "layout": "v2",
+      "prompt": "Which month has the tallest bar? Answer with the month label.",
+      "answers": [
+        "Mar"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-bar12-6-v2/jpeg-only.jpg",
+      "sourceSha256": "51e8fb46c4e1c09a5f908b23bda9f8045d7ec5a3784e2fc351c90cee86c573a2",
+      "sourceWidth": 2048,
+      "sourceHeight": 1536,
+      "region": {
+        "left": 0,
+        "top": 0,
+        "width": 956,
+        "height": 342
+      },
+      "evidence": [
+        195.0,
+        408.0,
+        1619.0,
+        70.0
+      ],
+      "components": [
+        {
+          "role": "month_label",
+          "rect": [
+            195.0,
+            436.0,
+            41.0,
+            26.0
+          ]
+        },
+        {
+          "role": "bar_value",
+          "rect": [
+            1780.0,
+            438.0,
+            34.0,
+            21.0
+          ]
+        },
+        {
+          "role": "target_bar",
+          "rect": [
+            260.0,
+            408.0,
+            1506.0,
+            70.0
+          ]
+        },
+        {
+          "role": "all_bar_extents",
+          "rect": [
+            260.0,
+            200.0,
+            1506.0,
+            1214.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "b306bc09b1bc5c02f5026a03af1f44bcbd3e86f700211923754069892717661f",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C05",
+      "pairedWith": "F05",
+      "family": "exp2-heldout-chart-bar12-4-v2",
+      "question": "q1",
+      "condition": "jpeg-only",
+      "domain": "chart",
+      "layout": "v2",
+      "prompt": "What value is labeled on the Dec bar?",
+      "answers": [
+        "466"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-bar12-4-v2/jpeg-only.jpg",
+      "sourceSha256": "68e02f2b65aa0640d44ccb96430b9606cb8c5209bea9167835e2ff513235bb4f",
+      "sourceWidth": 2048,
+      "sourceHeight": 1536,
+      "region": null,
+      "evidence": [
+        195.0,
+        1344.0,
+        859.0,
+        70.0
+      ],
+      "components": [
+        {
+          "role": "month_label",
+          "rect": [
+            195.0,
+            1372.0,
+            41.0,
+            26.0
+          ]
+        },
+        {
+          "role": "bar_value",
+          "rect": [
+            1020.0,
+            1374.0,
+            34.0,
+            21.0
+          ]
+        },
+        {
+          "role": "target_bar",
+          "rect": [
+            260.0,
+            1344.0,
+            746.0,
+            70.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "6ff319e6d7a054154db7758ad5d39382ca6826110934c1c437276504956ff047",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F06",
+      "pairedWith": "C06",
+      "family": "exp2-heldout-chart-line-small-1",
+      "question": "q1",
+      "condition": "combined",
+      "domain": "chart",
+      "layout": "base",
+      "prompt": "What value is written next to the peak marker?",
+      "answers": [
+        "87.8"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-line-small-1/combined.jpg",
+      "sourceSha256": "d2966d61920e17d5fb022b5e1d8cf5622a1de4c98faf030cd336f6297f476f15",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": {
+        "left": 695,
+        "top": 131,
+        "width": 257,
+        "height": 129
+      },
+      "evidence": [
+        780.0,
+        180.0,
+        47.5,
+        17.94999999999999
+      ],
+      "components": [
+        {
+          "role": "peak_value_label",
+          "rect": [
+            792.0,
+            180.0,
+            35.5,
+            7.5
+          ]
+        },
+        {
+          "role": "peak_marker",
+          "rect": [
+            781.0,
+            188.95,
+            8.0,
+            8.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "7d756003b882c451baaf3c971d5f96c822b7818417556264fd9464f309f7d29d",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C06",
+      "pairedWith": "F06",
+      "family": "exp2-heldout-chart-line-small-2",
+      "question": "q2",
+      "condition": "combined",
+      "domain": "chart",
+      "layout": "base",
+      "prompt": "Which plant's series is drawn with a dashed line?",
+      "answers": [
+        "Plant Bravo",
+        "Bravo"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-line-small-2/combined.jpg",
+      "sourceSha256": "1c2955e4774b302108037f4c7a59421e2d095521591daa7bb7881edf973bd143",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": {
+        "left": 336,
+        "top": 612,
+        "width": 270,
+        "height": 129
+      },
+      "evidence": [
+        380.0,
+        653.5,
+        151.5,
+        43.0
+      ],
+      "components": [
+        {
+          "role": "legend_name",
+          "rect": [
+            445.0,
+            653.5,
+            86.5,
+            15.0
+          ]
+        },
+        {
+          "role": "legend_dash",
+          "rect": [
+            378.75,
+            659.25,
+            57.5,
+            2.5
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "78baf6308a5b9eae0caddd63013781b8218941cddd3f6d0088d69d6f36cefe2f",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F07",
+      "pairedWith": "C07",
+      "family": "exp2-heldout-chart-line-small-4-v2",
+      "question": "q1",
+      "condition": "combined",
+      "domain": "chart",
+      "layout": "v2",
+      "prompt": "What value is written next to the peak marker?",
+      "answers": [
+        "78.4"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-line-small-4-v2/combined.jpg",
+      "sourceSha256": "f40a1f664dc95af05f24e09a0f53183a90311bf3e36e367679d2cf6b8d2b3480",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": {
+        "left": 578,
+        "top": 177,
+        "width": 257,
+        "height": 128
+      },
+      "evidence": [
+        671.5,
+        225.5,
+        47.5,
+        17.899999999999977
+      ],
+      "components": [
+        {
+          "role": "peak_value_label",
+          "rect": [
+            671.5,
+            225.5,
+            35.5,
+            7.5
+          ]
+        },
+        {
+          "role": "peak_marker",
+          "rect": [
+            710.0,
+            234.4,
+            8.0,
+            8.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "209a4251667d48dc21099941391771f1af6d560580bd696c025e64de7e711573",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C07",
+      "pairedWith": "F07",
+      "family": "exp2-heldout-chart-line-small-5-v2",
+      "question": "q2",
+      "condition": "combined",
+      "domain": "chart",
+      "layout": "v2",
+      "prompt": "Which plant's series is drawn with a dashed line?",
+      "answers": [
+        "Plant East",
+        "East"
+      ],
+      "sourceFile": "variants/exp2-heldout-chart-line-small-5-v2/combined.jpg",
+      "sourceSha256": "cd16e9bc1e7dfd5d4e2b6fbb53fc9f293d5ed0ffa30c222fde383169d47925c7",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": {
+        "left": 716,
+        "top": 132,
+        "width": 256,
+        "height": 129
+      },
+      "evidence": [
+        770.0,
+        149.5,
+        128.5,
+        40.0
+      ],
+      "components": [
+        {
+          "role": "legend_name",
+          "rect": [
+            818.0,
+            175.5,
+            73.0,
+            14.0
+          ]
+        },
+        {
+          "role": "legend_dash",
+          "rect": [
+            768.75,
+            180.25,
+            42.5,
+            2.5
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "9baf6d88d6ad0a05499f4d0c89a5c52f3d4fbd8b88c1d46ce5661bbb51650d30",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F08",
+      "pairedWith": "C08",
+      "family": "exp2-heldout-doc-invoice-dense-1",
+      "question": "q1",
+      "condition": "downscale-only",
+      "domain": "document",
+      "layout": "base",
+      "prompt": "What is the invoice number?",
+      "answers": [
+        "INV-11380-E"
+      ],
+      "sourceFile": "variants/exp2-heldout-doc-invoice-dense-1/downscale-only.png",
+      "sourceSha256": "207025d1045166bfeb544479e8d56fee42988ca7180f7ceaf04c976fcf6724d2",
+      "sourceWidth": 768,
+      "sourceHeight": 1024,
+      "region": null,
+      "evidence": [
+        637.5,
+        54.0,
+        90.5,
+        7.5
+      ],
+      "components": [
+        {
+          "role": "field_and_value_run",
+          "rect": [
+            637.5,
+            54.0,
+            90.5,
+            7.5
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "5238836e71d0d08cfada8ab17d2ec75f2306ebfd47aef44042486c694e1f2145",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C08",
+      "pairedWith": "F08",
+      "family": "exp2-heldout-doc-invoice-dense-2",
+      "question": "q2",
+      "condition": "downscale-only",
+      "domain": "document",
+      "layout": "base",
+      "prompt": "What is the amount for the line item \"Bearing 6204\"?",
+      "answers": [
+        "1,091.85"
+      ],
+      "sourceFile": "variants/exp2-heldout-doc-invoice-dense-2/downscale-only.png",
+      "sourceSha256": "c96565ec2ac37fb60698f97efa5fa109a31a17cd8cc81ea5f721827535fed046",
+      "sourceWidth": 768,
+      "sourceHeight": 1024,
+      "region": {
+        "left": 12,
+        "top": 293,
+        "width": 756,
+        "height": 129
+      },
+      "evidence": [
+        50.0,
+        338.0,
+        668.0,
+        10.5
+      ],
+      "components": [
+        {
+          "role": "row_label",
+          "rect": [
+            50.0,
+            338.0,
+            67.5,
+            10.5
+          ]
+        },
+        {
+          "role": "value",
+          "rect": [
+            673.0,
+            338.0,
+            45.0,
+            10.5
+          ]
+        },
+        {
+          "role": "column_header",
+          "rect": [
+            684.0,
+            142.0,
+            34.0,
+            10.5
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "78a8dbd0051ac78330950b17a5fb427a0bf233e74ac155f724e0475f752422d5",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F09",
+      "pairedWith": "C09",
+      "family": "exp2-heldout-doc-invoice-dense-4-v2",
+      "question": "q1",
+      "condition": "jpeg-only",
+      "domain": "document",
+      "layout": "v2",
+      "prompt": "What is the invoice number?",
+      "answers": [
+        "INV-89472-B"
+      ],
+      "sourceFile": "variants/exp2-heldout-doc-invoice-dense-4-v2/jpeg-only.jpg",
+      "sourceSha256": "25b6bf32a3c06262f3a68094231b3571aebfbd3db50caf606796ab77f2733dc5",
+      "sourceWidth": 1536,
+      "sourceHeight": 2048,
+      "region": null,
+      "evidence": [
+        120.0,
+        1873.0,
+        181.0,
+        15.0
+      ],
+      "components": [
+        {
+          "role": "field_and_value_run",
+          "rect": [
+            120.0,
+            1873.0,
+            181.0,
+            15.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "c8db256f5e78540ee963359f03048428b431c50feee5521dd04c3364dce248b1",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": false,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C09",
+      "pairedWith": "F09",
+      "family": "exp2-heldout-doc-invoice-dense-5-v2",
+      "question": "q2",
+      "condition": "jpeg-only",
+      "domain": "document",
+      "layout": "v2",
+      "prompt": "What is the amount for the line item \"Gasket 50mm\"?",
+      "answers": [
+        "129.63"
+      ],
+      "sourceFile": "variants/exp2-heldout-doc-invoice-dense-5-v2/jpeg-only.jpg",
+      "sourceSha256": "467e9835a887c16ded2dda892fc63d4d383493b88b3046df94046ed8df4637d8",
+      "sourceWidth": 1536,
+      "sourceHeight": 2048,
+      "region": {
+        "left": 63,
+        "top": 1000,
+        "width": 1469,
+        "height": 146
+      },
+      "evidence": [
+        120.0,
+        1042.0,
+        1296.0,
+        20.0
+      ],
+      "components": [
+        {
+          "role": "row_label",
+          "rect": [
+            120.0,
+            1042.0,
+            118.0,
+            20.0
+          ]
+        },
+        {
+          "role": "value",
+          "rect": [
+            1352.0,
+            1042.0,
+            64.0,
+            20.0
+          ]
+        },
+        {
+          "role": "column_header",
+          "rect": [
+            1292.0,
+            312.0,
+            124.0,
+            24.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "4df72935d7b6add44443f5d00693eed0ee39b9cfb43402e2d3786f73cc426671",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F10",
+      "pairedWith": "C10",
+      "family": "exp2-heldout-doc-invoice-dense-6-v2",
+      "question": "q3",
+      "condition": "combined",
+      "domain": "document",
+      "layout": "v2",
+      "prompt": "What is the total amount on the invoice?",
+      "answers": [
+        "$16,636.57",
+        "16,636.57"
+      ],
+      "sourceFile": "variants/exp2-heldout-doc-invoice-dense-6-v2/combined.jpg",
+      "sourceSha256": "395f8783b617387f5040bf96df44906b13c71aea20adee3765fca4472202a5ed",
+      "sourceWidth": 768,
+      "sourceHeight": 1024,
+      "region": {
+        "left": 8,
+        "top": 117,
+        "width": 760,
+        "height": 129
+      },
+      "evidence": [
+        470.0,
+        618.0,
+        238.0,
+        17.0
+      ],
+      "components": [
+        {
+          "role": "field_label",
+          "rect": [
+            470.0,
+            618.0,
+            90.0,
+            17.0
+          ]
+        },
+        {
+          "role": "value_with_currency",
+          "rect": [
+            618.0,
+            618.0,
+            90.0,
+            17.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "e39ef2907458215d49493947ad7a6c57b0c5069ad8374acc0c42aaac84b13c4b",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C10",
+      "pairedWith": "F10",
+      "family": "exp2-heldout-doc-invoice-dense-5-v2",
+      "question": "q2",
+      "condition": "combined",
+      "domain": "document",
+      "layout": "v2",
+      "prompt": "What is the amount for the line item \"Gasket 50mm\"?",
+      "answers": [
+        "129.63"
+      ],
+      "sourceFile": "variants/exp2-heldout-doc-invoice-dense-5-v2/combined.jpg",
+      "sourceSha256": "ecc5e909126f8b2ca9c0b5aebe3348076c1a9a5fc0670a59ee44c11cccfb370a",
+      "sourceWidth": 768,
+      "sourceHeight": 1024,
+      "region": {
+        "left": 28,
+        "top": 473,
+        "width": 740,
+        "height": 129
+      },
+      "evidence": [
+        60.0,
+        521.0,
+        648.0,
+        10.0
+      ],
+      "components": [
+        {
+          "role": "row_label",
+          "rect": [
+            60.0,
+            521.0,
+            59.0,
+            10.0
+          ]
+        },
+        {
+          "role": "value",
+          "rect": [
+            676.0,
+            521.0,
+            32.0,
+            10.0
+          ]
+        },
+        {
+          "role": "column_header",
+          "rect": [
+            646.0,
+            156.0,
+            62.0,
+            12.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "bf13564b67aa7580a1d3e7dce892b1a2d5b9f2c55f17962a70fd30df26217ea6",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F11",
+      "pairedWith": "C11",
+      "family": "exp2-heldout-doc-invoice-dense-6-v2",
+      "question": "q3",
+      "condition": "downscale-only",
+      "domain": "document",
+      "layout": "v2",
+      "prompt": "What is the total amount on the invoice?",
+      "answers": [
+        "$16,636.57",
+        "16,636.57"
+      ],
+      "sourceFile": "variants/exp2-heldout-doc-invoice-dense-6-v2/downscale-only.png",
+      "sourceSha256": "4aecb39152f28e368c158d578c753ffc74f2f826d534bf517b4b220bfe056966",
+      "sourceWidth": 768,
+      "sourceHeight": 1024,
+      "region": {
+        "left": 11,
+        "top": 116,
+        "width": 757,
+        "height": 129
+      },
+      "evidence": [
+        470.0,
+        618.0,
+        238.0,
+        17.0
+      ],
+      "components": [
+        {
+          "role": "field_label",
+          "rect": [
+            470.0,
+            618.0,
+            90.0,
+            17.0
+          ]
+        },
+        {
+          "role": "value_with_currency",
+          "rect": [
+            618.0,
+            618.0,
+            90.0,
+            17.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "6a3d16512121bf4d72bf85580f65db7be86e7f69c16e71ea88dd7a6081ce76cc",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C11",
+      "pairedWith": "F11",
+      "family": "exp2-heldout-doc-invoice-dense-5-v2",
+      "question": "q2",
+      "condition": "downscale-only",
+      "domain": "document",
+      "layout": "v2",
+      "prompt": "What is the amount for the line item \"Gasket 50mm\"?",
+      "answers": [
+        "129.63"
+      ],
+      "sourceFile": "variants/exp2-heldout-doc-invoice-dense-5-v2/downscale-only.png",
+      "sourceSha256": "3ca44322f369d5cc8aa992e2aa2c155c914958f15fd4497d6d89c0b42a602760",
+      "sourceWidth": 768,
+      "sourceHeight": 1024,
+      "region": {
+        "left": 28,
+        "top": 473,
+        "width": 740,
+        "height": 129
+      },
+      "evidence": [
+        60.0,
+        521.0,
+        648.0,
+        10.0
+      ],
+      "components": [
+        {
+          "role": "row_label",
+          "rect": [
+            60.0,
+            521.0,
+            59.0,
+            10.0
+          ]
+        },
+        {
+          "role": "value",
+          "rect": [
+            676.0,
+            521.0,
+            32.0,
+            10.0
+          ]
+        },
+        {
+          "role": "column_header",
+          "rect": [
+            646.0,
+            156.0,
+            62.0,
+            12.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "0f1eb026c28f851a39b07b94a29de40d828b358343fd99bd68ba9470b489460a",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F12",
+      "pairedWith": "C12",
+      "family": "exp2-heldout-doc-invoice-dense-6-v2",
+      "question": "q3",
+      "condition": "jpeg-only",
+      "domain": "document",
+      "layout": "v2",
+      "prompt": "What is the total amount on the invoice?",
+      "answers": [
+        "$16,636.57",
+        "16,636.57"
+      ],
+      "sourceFile": "variants/exp2-heldout-doc-invoice-dense-6-v2/jpeg-only.jpg",
+      "sourceSha256": "3d46a25997dae97afe67b1644eed15452d8c26696db8cc9777b0e17ca5434a09",
+      "sourceWidth": 1536,
+      "sourceHeight": 2048,
+      "region": {
+        "left": 25,
+        "top": 240,
+        "width": 1511,
+        "height": 241
+      },
+      "evidence": [
+        940.0,
+        1236.0,
+        476.0,
+        34.0
+      ],
+      "components": [
+        {
+          "role": "field_label",
+          "rect": [
+            940.0,
+            1236.0,
+            180.0,
+            34.0
+          ]
+        },
+        {
+          "role": "value_with_currency",
+          "rect": [
+            1236.0,
+            1236.0,
+            180.0,
+            34.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "d3f9ea18a3f86de599c09f7fe781c97714b24d2078c793df5f05ea9f3935d9a9",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": true
+        }
+      }
+    },
+    {
+      "id": "C12",
+      "pairedWith": "F12",
+      "family": "exp2-heldout-doc-memo-dense-5-v2",
+      "question": "q2",
+      "condition": "jpeg-only",
+      "domain": "document",
+      "layout": "v2",
+      "prompt": "Which room is assigned in the notice?",
+      "answers": [
+        "G-140"
+      ],
+      "sourceFile": "variants/exp2-heldout-doc-memo-dense-5-v2/jpeg-only.jpg",
+      "sourceSha256": "67fb8c923ad745972b0476651d7a9565400dc1c73c79d077b2fa7e3f58ef7fd3",
+      "sourceWidth": 1536,
+      "sourceHeight": 2048,
+      "region": {
+        "left": 7,
+        "top": 472,
+        "width": 1405,
+        "height": 186
+      },
+      "evidence": [
+        780.0,
+        526.0,
+        596.0,
+        20.0
+      ],
+      "components": [
+        {
+          "role": "field_and_value_run",
+          "rect": [
+            780.0,
+            526.0,
+            596.0,
+            20.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "30ae498587cd9c2ca290efc357766c9db90089a72e6767e7f60086ff9c00c7ad",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F13",
+      "pairedWith": "C13",
+      "family": "exp2-heldout-ui-dashboard-dense-1",
+      "question": "q1",
+      "condition": "downscale-only",
+      "domain": "ui",
+      "layout": "base",
+      "prompt": "What number is shown on the notification badge?",
+      "answers": [
+        "64"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-dashboard-dense-1/downscale-only.png",
+      "sourceSha256": "df8ddd630d56cec6d661d3bf7e28af5fbbc4823b891e6ec6f19e2ca9bbc3302b",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": null,
+      "evidence": [
+        949.0,
+        3.0,
+        23.0,
+        23.0
+      ],
+      "components": [
+        {
+          "role": "badge_value",
+          "rect": [
+            956.5,
+            11.5,
+            7.5,
+            7.0
+          ]
+        },
+        {
+          "role": "badge_disk",
+          "rect": [
+            953.5,
+            7.5,
+            14.0,
+            14.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "06d4612291a14ecfaca2627642195002c0e2b4622f736814d086de8bd9c2530d",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": false,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C13",
+      "pairedWith": "F13",
+      "family": "exp2-heldout-ui-dashboard-dense-2",
+      "question": "q2",
+      "condition": "downscale-only",
+      "domain": "ui",
+      "layout": "base",
+      "prompt": "What value is shown on the \"Cache hit\" card?",
+      "answers": [
+        "97%",
+        "97%"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-dashboard-dense-2/downscale-only.png",
+      "sourceSha256": "f5f8fe6b339aee0dadcdf602464cfcc632acb15a72a31bc7d427b1026647c9bc",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": {
+        "left": 0,
+        "top": 390,
+        "width": 942,
+        "height": 133
+      },
+      "evidence": [
+        785.0,
+        430.0,
+        60.5,
+        83.0
+      ],
+      "components": [
+        {
+          "role": "card_label",
+          "rect": [
+            785.0,
+            430.0,
+            60.5,
+            13.0
+          ]
+        },
+        {
+          "role": "value_with_unit",
+          "rect": [
+            785.0,
+            479.0,
+            54.0,
+            34.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "87965093d6ff0a99f335d96a957049771701b751504d6cb9c707298f401adf32",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F14",
+      "pairedWith": "C14",
+      "family": "exp2-heldout-ui-dashboard-dense-3",
+      "question": "q3",
+      "condition": "combined",
+      "domain": "ui",
+      "layout": "base",
+      "prompt": "What time is shown for the last sync? Answer as HH:MM.",
+      "answers": [
+        "06:55"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-dashboard-dense-3/combined.jpg",
+      "sourceSha256": "699daf0bb4e96f4f87097ee4256b22ea1cb1e5c7879dac94a738343a98b89c4b",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": null,
+      "evidence": [
+        875.0,
+        22.5,
+        55.0,
+        7.0
+      ],
+      "components": [
+        {
+          "role": "field_and_value_run",
+          "rect": [
+            875.0,
+            22.5,
+            55.0,
+            7.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "db494dcfce0e573b86051bc039091dc43b4e33cff850a2134defcb03ddf3572f",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": false,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C14",
+      "pairedWith": "F14",
+      "family": "exp2-heldout-ui-dashboard-dense-2",
+      "question": "q2",
+      "condition": "combined",
+      "domain": "ui",
+      "layout": "base",
+      "prompt": "What value is shown on the \"Cache hit\" card?",
+      "answers": [
+        "97%",
+        "97%"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-dashboard-dense-2/combined.jpg",
+      "sourceSha256": "652140279a3c94ee69774743a9e80e6b4fdde8984ead49c3640a4e56c2aaa489",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": {
+        "left": 2,
+        "top": 389,
+        "width": 924,
+        "height": 129
+      },
+      "evidence": [
+        785.0,
+        430.0,
+        60.5,
+        83.0
+      ],
+      "components": [
+        {
+          "role": "card_label",
+          "rect": [
+            785.0,
+            430.0,
+            60.5,
+            13.0
+          ]
+        },
+        {
+          "role": "value_with_unit",
+          "rect": [
+            785.0,
+            479.0,
+            54.0,
+            34.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "42b010189d855b0541c9979d39964d77b0591f4093b1b18eceb70f941e654c37",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F15",
+      "pairedWith": "C15",
+      "family": "exp2-heldout-ui-dashboard-dense-5-v2",
+      "question": "q2",
+      "condition": "clean",
+      "domain": "ui",
+      "layout": "v2",
+      "prompt": "What value is shown on the \"Deployments\" card?",
+      "answers": [
+        "58",
+        "58"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-dashboard-dense-5-v2/clean.png",
+      "sourceSha256": "efd86dbe60ebad6d7ee26ea0cc9684eaee912461ca543c4eec2d67f1208818ed",
+      "sourceWidth": 2048,
+      "sourceHeight": 1536,
+      "region": {
+        "left": 0,
+        "top": 937,
+        "width": 1896,
+        "height": 276
+      },
+      "evidence": [
+        1074.0,
+        904.0,
+        161.0,
+        143.0
+      ],
+      "components": [
+        {
+          "role": "card_label",
+          "rect": [
+            1074.0,
+            1019.0,
+            161.0,
+            28.0
+          ]
+        },
+        {
+          "role": "value",
+          "rect": [
+            1074.0,
+            904.0,
+            79.0,
+            74.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "712cced7703b643ef90f38d345634c972c1db65d38f4d0ff0ff1e8f468ccdcf2",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C15",
+      "pairedWith": "F15",
+      "family": "exp2-heldout-ui-dashboard-dense-6-v2",
+      "question": "q3",
+      "condition": "clean",
+      "domain": "ui",
+      "layout": "v2",
+      "prompt": "What time is shown for the last sync? Answer as HH:MM.",
+      "answers": [
+        "03:44"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-dashboard-dense-6-v2/clean.png",
+      "sourceSha256": "8d669be9dbddf917ecca57d6df7f9f20bcd6e2bb571e11fb7f24713a37bb481b",
+      "sourceWidth": 2048,
+      "sourceHeight": 1536,
+      "region": null,
+      "evidence": [
+        60.0,
+        1479.0,
+        153.0,
+        14.0
+      ],
+      "components": [
+        {
+          "role": "field_and_value_run",
+          "rect": [
+            60.0,
+            1479.0,
+            153.0,
+            14.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "5ab75d065e7dcf163967531b5cb01c25d50b52a1fad9355a89f5af06c6e8c263",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F16",
+      "pairedWith": "C16",
+      "family": "exp2-heldout-ui-dashboard-dense-5-v2",
+      "question": "q2",
+      "condition": "combined",
+      "domain": "ui",
+      "layout": "v2",
+      "prompt": "What value is shown on the \"Deployments\" card?",
+      "answers": [
+        "58",
+        "58"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-dashboard-dense-5-v2/combined.jpg",
+      "sourceSha256": "edbdf6e18a5f5ac504dfa59221d9c2b2041bea5e5787899b71f4d6caed65f11f",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": {
+        "left": 7,
+        "top": 466,
+        "width": 908,
+        "height": 129
+      },
+      "evidence": [
+        537.0,
+        452.0,
+        80.5,
+        71.5
+      ],
+      "components": [
+        {
+          "role": "card_label",
+          "rect": [
+            537.0,
+            509.5,
+            80.5,
+            14.0
+          ]
+        },
+        {
+          "role": "value",
+          "rect": [
+            537.0,
+            452.0,
+            39.5,
+            37.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "1ad8a2e2bfb5a414780aa18141258f8750622065d113390948437b7246aa11d6",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C16",
+      "pairedWith": "F16",
+      "family": "exp2-heldout-ui-settings-dense-4-v2",
+      "question": "q1",
+      "condition": "combined",
+      "domain": "ui",
+      "layout": "v2",
+      "prompt": "Is Mobile data turned on or off?",
+      "answers": [
+        "Off"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-settings-dense-4-v2/combined.jpg",
+      "sourceSha256": "c087660580e6fc9e19cb619e2da1d56e0d7ad9c64b69895c978e4309d90f6d10",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": null,
+      "evidence": [
+        545.0,
+        198.0,
+        420.0,
+        42.5
+      ],
+      "components": [
+        {
+          "role": "setting_label",
+          "rect": [
+            545.0,
+            198.0,
+            92.5,
+            16.0
+          ]
+        },
+        {
+          "role": "state_text",
+          "rect": [
+            545.0,
+            228.5,
+            68.0,
+            12.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "8e31da4a5c7a97236c12626851c5143be6e24d18c1977be2f96474ae095d6f5c",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F17",
+      "pairedWith": "C17",
+      "family": "exp2-heldout-ui-dashboard-dense-5-v2",
+      "question": "q2",
+      "condition": "downscale-only",
+      "domain": "ui",
+      "layout": "v2",
+      "prompt": "What value is shown on the \"Deployments\" card?",
+      "answers": [
+        "58",
+        "58"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-dashboard-dense-5-v2/downscale-only.png",
+      "sourceSha256": "a2f92680e13081668ea7c27ba4301f94916a50e20b1bcdab83b6304853f1f8c8",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": {
+        "left": 1,
+        "top": 469,
+        "width": 927,
+        "height": 129
+      },
+      "evidence": [
+        537.0,
+        452.0,
+        80.5,
+        71.5
+      ],
+      "components": [
+        {
+          "role": "card_label",
+          "rect": [
+            537.0,
+            509.5,
+            80.5,
+            14.0
+          ]
+        },
+        {
+          "role": "value",
+          "rect": [
+            537.0,
+            452.0,
+            39.5,
+            37.0
+          ]
+        }
+      ],
+      "historicalCovered": false,
+      "historicalDHash": "35485c59368c1fe9094daca4db2d4bbdcfd023293695b1b7b80e7a0ddeaa0172",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C17",
+      "pairedWith": "F17",
+      "family": "exp2-heldout-ui-dashboard-dense-6-v2",
+      "question": "q3",
+      "condition": "downscale-only",
+      "domain": "ui",
+      "layout": "v2",
+      "prompt": "What time is shown for the last sync? Answer as HH:MM.",
+      "answers": [
+        "03:44"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-dashboard-dense-6-v2/downscale-only.png",
+      "sourceSha256": "d3ce42b390cd0de715c875a9fb26629883d0363361ee519081988206fb2ecb89",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": null,
+      "evidence": [
+        30.0,
+        739.5,
+        76.5,
+        7.0
+      ],
+      "components": [
+        {
+          "role": "field_and_value_run",
+          "rect": [
+            30.0,
+            739.5,
+            76.5,
+            7.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "9b74b92c25d8fb37a5f5e9339441d3aeab69a4e1a06c0e3b3356d4d0cad1d604",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "F18",
+      "pairedWith": "C18",
+      "family": "exp2-heldout-ui-settings-dense-5-v2",
+      "question": "q2",
+      "condition": "downscale-only",
+      "domain": "ui",
+      "layout": "v2",
+      "prompt": "What is the build number shown in the screen header?",
+      "answers": [
+        "2098"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-settings-dense-5-v2/downscale-only.png",
+      "sourceSha256": "d0033a5eeb68d909923282ec7b2316643b7eee73b00b88d57e9783ddda4411aa",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": null,
+      "evidence": [
+        898.0,
+        25.5,
+        102.0,
+        7.0
+      ],
+      "components": [
+        {
+          "role": "field_and_value_run",
+          "rect": [
+            898.0,
+            25.5,
+            102.0,
+            7.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "b5fe460aa18b27bfcffd3c029ab4e2c4f0ec7c4149f5860bd552e2b7a4246d60",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": false,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": false,
+          "dCorrect": false,
+          "requeried": false
+        }
+      }
+    },
+    {
+      "id": "C18",
+      "pairedWith": "F18",
+      "family": "exp2-heldout-ui-settings-dense-4-v2",
+      "question": "q1",
+      "condition": "downscale-only",
+      "domain": "ui",
+      "layout": "v2",
+      "prompt": "Is Mobile data turned on or off?",
+      "answers": [
+        "Off"
+      ],
+      "sourceFile": "variants/exp2-heldout-ui-settings-dense-4-v2/downscale-only.png",
+      "sourceSha256": "b48612b35c45266e3ba6bfe9aba29eca7ba9e92d4a4ef9d539b02c8ceb768e33",
+      "sourceWidth": 1024,
+      "sourceHeight": 768,
+      "region": null,
+      "evidence": [
+        545.0,
+        198.0,
+        420.0,
+        42.5
+      ],
+      "components": [
+        {
+          "role": "setting_label",
+          "rect": [
+            545.0,
+            198.0,
+            92.5,
+            16.0
+          ]
+        },
+        {
+          "role": "state_text",
+          "rect": [
+            545.0,
+            228.5,
+            68.0,
+            12.0
+          ]
+        }
+      ],
+      "historicalCovered": true,
+      "historicalDHash": "8c15e350cae53f2e9a92f2a8720fa0971b045af03e5e4bee5cd9c95f8248f838",
+      "modelScores": {
+        "gpt4o": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        },
+        "haiku": {
+          "aCorrect": true,
+          "dCorrect": true,
+          "requeried": false
+        }
+      }
+    }
+  ]
+}
