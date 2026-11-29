@@ -21,6 +21,10 @@ from d03_editions import (CAPABILITY_PATH, CAPABILITY_SOURCE, CAPTION_BLOBS, DEL
                           DELIVERY_TOOL_PATHS, D03_DELIVERY_VERSION, EDITION_MODULE, FROZEN_NOV26_READER,
                           FROZEN_READERS, LEGACY_BLOB, MANUSCRIPT_SOURCE as MANUSCRIPT, READER_PATHS, READER_VIEW_PATH, REVISED_BLOB,
                           TRANSFORM_PATH, declares_delivery)
+from d03_editions import (APPENDIX_BLOB, APPENDIX_COMMIT, APPENDIX_PATH, APPENDIX_SHA256, APPENDIX_SOURCE,
+                          PAIRED_BLOB, PAIRED_COMMIT, PAIRED_IDENTITY, PAIRED_RIGHTS, PAIRED_ROLE, PAIRED_SHA256,
+                          PAIRED_TABLE_PATH, declares_paired, is_pinned, paired_reader_view, paired_table,
+                          paired_table_targets)
 TABLE1_FIRST = "abdaade"
 ENTRY_SCRIPTS = ["rq1-summarize.mjs", "summarize.mjs", "exp2-analyze.mjs", "session-summarize.mjs", "session-analyze.mjs", "figure-data.mjs"]
 MODELS = ["gpt4o", "haiku"]
@@ -80,6 +84,29 @@ def delivery_view(repo: Path, commit: str, manuscript: str, sources) -> bytes:
     source_to_package = {repo_path: path for path, repo_path, _, _ in sources}
     original = git(repo, "cat-file", "blob", manuscript)
     return make_reader_view(original, source_to_package, tree_files(repo, commit))
+
+
+def pinned_object(repo: Path, commit: str, path: str, blob: str, sha256: str) -> bytes:
+    """Read one pinned tuple from Git objects (never a checkout) and refuse any difference."""
+    if blob_id(repo, commit, path) != blob:
+        raise ValueError("paired source path does not name the pinned object")
+    data = git(repo, "cat-file", "blob", blob)
+    if not is_pinned(data, blob, sha256):
+        raise ValueError("paired source bytes differ from the pinned hashes")
+    return data
+
+
+def paired_appendix(repo: Path, commit: str, tools: str) -> bytes:
+    """Check the paired source and tooling before any output; return the appendix bytes."""
+    if commit != PAIRED_COMMIT:
+        raise ValueError("paired manuscript is accepted only from its pinned source commit")
+    declaration = git(repo, "show", f"{tools}:{EDITION_MODULE}")
+    # The table and link transforms run from the local module, so it must be the pinned one.
+    local = Path(__file__).with_name("d03_editions.py").read_bytes()
+    if not declares_paired(declaration) or local.replace(b"\r\n", b"\n") != declaration:
+        raise ValueError("reader does not support this manuscript edition")
+    pinned_object(repo, PAIRED_COMMIT, MANUSCRIPT, PAIRED_BLOB, PAIRED_SHA256)
+    return pinned_object(repo, APPENDIX_COMMIT, APPENDIX_SOURCE, APPENDIX_BLOB, APPENDIX_SHA256)
 
 
 def src_closure(repo: Path, commit: str) -> list[str]:
@@ -193,6 +220,8 @@ def main() -> int:
             print("refuse: tools commit predates the revised reader")
             return 2
         delivery = False
+        paired = manuscript == PAIRED_BLOB
+        appendix = None
         has_capability = revised and bool(ls(repo, tools, CAPABILITY_SOURCE))
         if revised:
             reader_blob = blob_id(repo, tools, "research/tools/d03/d03_repro.py")
@@ -202,8 +231,14 @@ def main() -> int:
             supported = git(repo, "show", f"{tools}:{CAPABILITY_SOURCE}").strip() if has_capability else b""
             if delivery and (not has_capability or supported.decode("ascii") not in CAPTION_BLOBS - {REVISED_BLOB}):
                 raise ValueError("pinned reader lacks a recognized manuscript declaration")
-            if manuscript != REVISED_BLOB and (reader_blob == FROZEN_NOV26_READER
-                                               or supported != manuscript.encode("ascii")):
+            if paired:
+                if not delivery:
+                    raise ValueError("reader does not support this manuscript edition")
+                appendix = paired_appendix(repo, commit, tools)
+            elif commit == PAIRED_COMMIT:
+                raise ValueError("pinned paired source commit has an unexpected manuscript")
+            elif manuscript != REVISED_BLOB and (reader_blob == FROZEN_NOV26_READER
+                                                 or supported != manuscript.encode("ascii")):
                 raise ValueError("reader does not support this manuscript edition")
 
         files = plan(repo, commit)
@@ -226,6 +261,10 @@ def main() -> int:
             revision = tools if revised and path in tool_paths else commit
             sources.append((path, repo_path, role, blob_id(repo, revision, repo_path)))
         view = delivery_view(repo, commit, manuscript, sources) if delivery else None
+        if paired:
+            view = paired_reader_view(view)
+            if not paired_table_targets(paired_table(appendix)) <= {path for path, _, _, _ in sources}:
+                raise ValueError("paired table links a file outside the package")
     except (subprocess.CalledProcessError, OSError):
         print("refuse: unavailable input commit or required file")
         return 2
@@ -259,11 +298,26 @@ def main() -> int:
                         "source": MANUSCRIPT, "gitBlob": manuscript, "role": "manuscript-derived",
                         "rights": rights, "distribution": dist, "transform": {
                             "path": transform["path"], "sourceCommit": tools, "gitBlob": transform["gitBlob"]}})
+    roles = RIGHTS
+    if appendix is not None:
+        roles = {**RIGHTS, PAIRED_ROLE: PAIRED_RIGHTS}
+        editions_blob = next(entry for entry in entries if entry["path"] == "tools/d03_editions.py")["gitBlob"]
+        link = {"path": "tools/d03_editions.py", "sourceCommit": tools, "gitBlob": editions_blob}
+        next(entry for entry in entries if entry["path"] == READER_VIEW_PATH)["linkTransform"] = link
+        for path, data in ((APPENDIX_PATH, appendix), (PAIRED_TABLE_PATH, paired_table(appendix))):
+            (root / path).parent.mkdir(parents=True, exist_ok=True)
+            (root / path).write_bytes(data)
+            entries.append({"path": path, "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+                            "source": APPENDIX_SOURCE, "appendixCommit": APPENDIX_COMMIT, "gitBlob": APPENDIX_BLOB,
+                            "role": PAIRED_ROLE, "rights": PAIRED_RIGHTS[0], "distribution": PAIRED_RIGHTS[1]})
+        entries[-1]["transform"] = link
     entries.sort(key=lambda e: e["path"])
     manifest_format = DELIVERY_FORMAT if delivery else "d03-manifest-2" if revised else "d03-manifest-1"
     manifest = {"format": manifest_format, "baseCommit": commit, "manuscriptBlob": manuscript,
                 "createdFor": "local review only; external distribution needs separate approval",
-                "roles": {k: {"rights": v[0], "distribution": v[1]} for k, v in RIGHTS.items()}, "files": entries}
+                "roles": {k: {"rights": v[0], "distribution": v[1]} for k, v in roles.items()}, "files": entries}
+    if appendix is not None:
+        manifest["pairedEdition"] = PAIRED_IDENTITY
     if revised:
         manifest["toolsCommit"] = tools
     if delivery:
@@ -286,7 +340,7 @@ def main() -> int:
     build = {"commit": commit, "files": len(entries) + 1, "zipSha256": hashlib.sha256(zpath.read_bytes()).hexdigest(),
              "zipBytes": zpath.stat().st_size,
              "manifestSha256": hashlib.sha256((root / "MANIFEST.json").read_bytes()).hexdigest(),
-             "byRole": {r: sum(1 for e in entries if e["role"] == r) for r in RIGHTS}}
+             "byRole": {r: sum(1 for e in entries if e["role"] == r) for r in roles}}
     if revised:
         build.update(toolsCommit=tools, manuscriptBlob=manuscript)
     (out / "build.json").write_text(json.dumps(build, indent=1), encoding="utf-8")
