@@ -1,0 +1,54 @@
+{
+  "sufficientLegitimateNeighborKeeps": [
+    {
+      "id": "q013",
+      "phrase": "purchase ticket",
+      "window": "unis purchase tke",
+      "idealReason": "no_reference_cue",
+      "actualReason": "no_reference_cue"
+    },
+    {
+      "id": "q019",
+      "phrase": "purchase reference",
+      "window": "units purchase eferen",
+      "idealReason": "unit_before_reference",
+      "actualReason": "no_reference_cue"
+    },
+    {
+      "id": "q027",
+      "phrase": "tracking slip",
+      "window": "racking sip",
+      "idealReason": "no_reference_cue",
+      "actualReason": "no_reference_cue"
+    }
+  ],
+  "markerExposedCount": 0,
+  "bothSourceFieldsNotFullyContainedIds": [
+    "q021",
+    "q039",
+    "q041",
+    "q043"
+  ],
+  "actionMismatchSourceContainmentExcludingQ015": [
+    {
+      "id": "q003",
+      "site_in_first": "False",
+      "units_in_first": "False"
+    },
+    {
+      "id": "q017",
+      "site_in_first": "False",
+      "units_in_first": "False"
+    },
+    {
+      "id": "q031",
+      "site_in_first": "False",
+      "units_in_first": "False"
+    },
+    {
+      "id": "q035",
+      "site_in_first": "False",
+      "units_in_first": "False"
+    }
+  ]
+}

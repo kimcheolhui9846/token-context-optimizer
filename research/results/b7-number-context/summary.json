@@ -1,0 +1,2021 @@
+{
+  "total": {
+    "n": 24,
+    "initial_both": 4,
+    "missing": 20,
+    "newly_recovered": 8,
+    "newly_redundant": 0,
+    "action_transitions": {
+      "keep": {
+        "keep": 7,
+        "fallback": 8
+      },
+      "fallback": {
+        "keep": 0,
+        "fallback": 9
+      }
+    },
+    "policies": {
+      "first_only": {
+        "final_both": 4,
+        "extra_requests": 0,
+        "extra_original_bytes": 0,
+        "recovered": 0,
+        "redundant": 0,
+        "false_keeps": 20,
+        "adequate_keep_fraction": 1.0,
+        "rescue_fraction": 0.0
+      },
+      "neighbor": {
+        "final_both": 12,
+        "extra_requests": 9,
+        "extra_original_bytes": 318474,
+        "recovered": 8,
+        "redundant": 1,
+        "false_keeps": 12,
+        "adequate_keep_fraction": 0.75,
+        "rescue_fraction": 0.4
+      },
+      "headers": {
+        "final_both": 24,
+        "extra_requests": 22,
+        "extra_original_bytes": 816396,
+        "recovered": 20,
+        "redundant": 2,
+        "false_keeps": 0,
+        "adequate_keep_fraction": 0.5,
+        "rescue_fraction": 1.0
+      },
+      "context": {
+        "final_both": 20,
+        "extra_requests": 17,
+        "extra_original_bytes": 626774,
+        "recovered": 16,
+        "redundant": 1,
+        "false_keeps": 4,
+        "adequate_keep_fraction": 0.75,
+        "rescue_fraction": 0.8
+      },
+      "always_original": {
+        "final_both": 24,
+        "extra_requests": 24,
+        "extra_original_bytes": 887026,
+        "recovered": 20,
+        "redundant": 4,
+        "false_keeps": 0,
+        "adequate_keep_fraction": 0.0,
+        "rescue_fraction": 1.0
+      },
+      "oracle": {
+        "final_both": 24,
+        "extra_requests": 20,
+        "extra_original_bytes": 744570,
+        "recovered": 20,
+        "redundant": 0,
+        "false_keeps": 0,
+        "adequate_keep_fraction": 1.0,
+        "rescue_fraction": 1.0
+      },
+      "error_as_keep": {
+        "final_both": 20,
+        "extra_requests": 17,
+        "extra_original_bytes": 626774,
+        "recovered": 16,
+        "redundant": 1,
+        "false_keeps": 4,
+        "adequate_keep_fraction": 0.75,
+        "rescue_fraction": 0.8
+      }
+    }
+  },
+  "by_class": {
+    "distractor": {
+      "n": 12,
+      "initial_both": 0,
+      "missing": 12,
+      "newly_recovered": 8,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 4,
+          "fallback": 8
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 0
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 0,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 12,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 0,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 12,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.0
+        },
+        "headers": {
+          "final_both": 12,
+          "extra_requests": 12,
+          "extra_original_bytes": 461519,
+          "recovered": 12,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 8,
+          "extra_requests": 8,
+          "extra_original_bytes": 308300,
+          "recovered": 8,
+          "redundant": 0,
+          "false_keeps": 4,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.6666666666666666
+        },
+        "always_original": {
+          "final_both": 12,
+          "extra_requests": 12,
+          "extra_original_bytes": 461519,
+          "recovered": 12,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 12,
+          "extra_requests": 12,
+          "extra_original_bytes": 461519,
+          "recovered": 12,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 8,
+          "extra_requests": 8,
+          "extra_original_bytes": 308300,
+          "recovered": 8,
+          "redundant": 0,
+          "false_keeps": 4,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.6666666666666666
+        }
+      }
+    },
+    "legitimate": {
+      "n": 12,
+      "initial_both": 4,
+      "missing": 8,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 3,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 9
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 4,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 8,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 12,
+          "extra_requests": 9,
+          "extra_original_bytes": 318474,
+          "recovered": 8,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.75,
+          "rescue_fraction": 1.0
+        },
+        "headers": {
+          "final_both": 12,
+          "extra_requests": 10,
+          "extra_original_bytes": 354877,
+          "recovered": 8,
+          "redundant": 2,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.5,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 12,
+          "extra_requests": 9,
+          "extra_original_bytes": 318474,
+          "recovered": 8,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.75,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 12,
+          "extra_requests": 12,
+          "extra_original_bytes": 425507,
+          "recovered": 8,
+          "redundant": 4,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 12,
+          "extra_requests": 8,
+          "extra_original_bytes": 283051,
+          "recovered": 8,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 12,
+          "extra_requests": 9,
+          "extra_original_bytes": 318474,
+          "recovered": 8,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.75,
+          "rescue_fraction": 1.0
+        }
+      }
+    }
+  },
+  "by_layout": {
+    "dispatch": {
+      "n": 12,
+      "initial_both": 3,
+      "missing": 9,
+      "newly_recovered": 4,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 4,
+          "fallback": 4
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 4
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 3,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 9,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 6,
+          "extra_requests": 4,
+          "extra_original_bytes": 139007,
+          "recovered": 3,
+          "redundant": 1,
+          "false_keeps": 6,
+          "adequate_keep_fraction": 0.6666666666666666,
+          "rescue_fraction": 0.3333333333333333
+        },
+        "headers": {
+          "final_both": 12,
+          "extra_requests": 10,
+          "extra_original_bytes": 365467,
+          "recovered": 9,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.6666666666666666,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 10,
+          "extra_requests": 8,
+          "extra_original_bytes": 290172,
+          "recovered": 7,
+          "redundant": 1,
+          "false_keeps": 2,
+          "adequate_keep_fraction": 0.6666666666666666,
+          "rescue_fraction": 0.7777777777777778
+        },
+        "always_original": {
+          "final_both": 12,
+          "extra_requests": 12,
+          "extra_original_bytes": 436097,
+          "recovered": 9,
+          "redundant": 3,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 12,
+          "extra_requests": 9,
+          "extra_original_bytes": 330044,
+          "recovered": 9,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 10,
+          "extra_requests": 8,
+          "extra_original_bytes": 290172,
+          "recovered": 7,
+          "redundant": 1,
+          "false_keeps": 2,
+          "adequate_keep_fraction": 0.6666666666666666,
+          "rescue_fraction": 0.7777777777777778
+        }
+      }
+    },
+    "storage": {
+      "n": 12,
+      "initial_both": 1,
+      "missing": 11,
+      "newly_recovered": 4,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 3,
+          "fallback": 4
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 5
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 11,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 6,
+          "extra_requests": 5,
+          "extra_original_bytes": 179467,
+          "recovered": 5,
+          "redundant": 0,
+          "false_keeps": 6,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.45454545454545453
+        },
+        "headers": {
+          "final_both": 12,
+          "extra_requests": 12,
+          "extra_original_bytes": 450929,
+          "recovered": 11,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 10,
+          "extra_requests": 9,
+          "extra_original_bytes": 336602,
+          "recovered": 9,
+          "redundant": 0,
+          "false_keeps": 2,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.8181818181818182
+        },
+        "always_original": {
+          "final_both": 12,
+          "extra_requests": 12,
+          "extra_original_bytes": 450929,
+          "recovered": 11,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 12,
+          "extra_requests": 11,
+          "extra_original_bytes": 414526,
+          "recovered": 11,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 10,
+          "extra_requests": 9,
+          "extra_original_bytes": 336602,
+          "recovered": 9,
+          "redundant": 0,
+          "false_keeps": 2,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.8181818181818182
+        }
+      }
+    }
+  },
+  "by_family": {
+    "abbreviated": {
+      "n": 8,
+      "initial_both": 1,
+      "missing": 7,
+      "newly_recovered": 4,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 4
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 4
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 7,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 4,
+          "extra_requests": 4,
+          "extra_original_bytes": 139525,
+          "recovered": 3,
+          "redundant": 1,
+          "false_keeps": 4,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 0.42857142857142855
+        },
+        "headers": {
+          "final_both": 8,
+          "extra_requests": 8,
+          "extra_original_bytes": 289984,
+          "recovered": 7,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 8,
+          "extra_requests": 8,
+          "extra_original_bytes": 289984,
+          "recovered": 7,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 8,
+          "extra_requests": 8,
+          "extra_original_bytes": 289984,
+          "recovered": 7,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 8,
+          "extra_requests": 7,
+          "extra_original_bytes": 254561,
+          "recovered": 7,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 8,
+          "extra_requests": 8,
+          "extra_original_bytes": 289984,
+          "recovered": 7,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "formal": {
+      "n": 8,
+      "initial_both": 1,
+      "missing": 7,
+      "newly_recovered": 4,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 1,
+          "fallback": 4
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 3
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 7,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 4,
+          "extra_requests": 3,
+          "extra_original_bytes": 108525,
+          "recovered": 3,
+          "redundant": 0,
+          "false_keeps": 4,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.42857142857142855
+        },
+        "headers": {
+          "final_both": 8,
+          "extra_requests": 7,
+          "extra_original_bytes": 266366,
+          "recovered": 7,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 8,
+          "extra_requests": 7,
+          "extra_original_bytes": 266366,
+          "recovered": 7,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 8,
+          "extra_requests": 8,
+          "extra_original_bytes": 301641,
+          "recovered": 7,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 8,
+          "extra_requests": 7,
+          "extra_original_bytes": 266366,
+          "recovered": 7,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 8,
+          "extra_requests": 7,
+          "extra_original_bytes": 266366,
+          "recovered": 7,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "implicit": {
+      "n": 8,
+      "initial_both": 2,
+      "missing": 6,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 6,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 2
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 2,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 6,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 4,
+          "extra_requests": 2,
+          "extra_original_bytes": 70424,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 4,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.3333333333333333
+        },
+        "headers": {
+          "final_both": 8,
+          "extra_requests": 7,
+          "extra_original_bytes": 260046,
+          "recovered": 6,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.5,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 4,
+          "extra_requests": 2,
+          "extra_original_bytes": 70424,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 4,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.3333333333333333
+        },
+        "always_original": {
+          "final_both": 8,
+          "extra_requests": 8,
+          "extra_original_bytes": 295401,
+          "recovered": 6,
+          "redundant": 2,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 8,
+          "extra_requests": 6,
+          "extra_original_bytes": 223643,
+          "recovered": 6,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 4,
+          "extra_requests": 2,
+          "extra_original_bytes": 70424,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 4,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.3333333333333333
+        }
+      }
+    }
+  },
+  "by_pair": {
+    "pair01": {
+      "n": 2,
+      "initial_both": 1,
+      "missing": 1,
+      "newly_recovered": 1,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 1,
+          "fallback": 1
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 0
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 1,
+          "extra_original_bytes": 39469,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 2,
+          "extra_requests": 1,
+          "extra_original_bytes": 39469,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 74744,
+          "recovered": 1,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 1,
+          "extra_original_bytes": 39469,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 2,
+          "extra_requests": 1,
+          "extra_original_bytes": 39469,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "pair02": {
+      "n": 2,
+      "initial_both": 0,
+      "missing": 2,
+      "newly_recovered": 1,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 1
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 0,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 2,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 37075,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 76955,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 76955,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 76955,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 76955,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 76955,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "pair03": {
+      "n": 2,
+      "initial_both": 0,
+      "missing": 2,
+      "newly_recovered": 1,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 1
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 0,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 2,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 35611,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 73940,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 73940,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 73940,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 73940,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 73940,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "pair04": {
+      "n": 2,
+      "initial_both": 0,
+      "missing": 2,
+      "newly_recovered": 1,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 1
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 0,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 2,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 35839,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 76002,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 76002,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 76002,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 76002,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 76002,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "pair05": {
+      "n": 2,
+      "initial_both": 1,
+      "missing": 1,
+      "newly_recovered": 1,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 1
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 35423,
+          "recovered": 0,
+          "redundant": 1,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 0.0
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 72373,
+          "recovered": 1,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 72373,
+          "recovered": 1,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 72373,
+          "recovered": 1,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 1,
+          "extra_original_bytes": 36950,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 72373,
+          "recovered": 1,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "pair06": {
+      "n": 2,
+      "initial_both": 0,
+      "missing": 2,
+      "newly_recovered": 1,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 1
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 0,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 2,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 35254,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 72809,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 72809,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 72809,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 72809,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 72809,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "pair07": {
+      "n": 2,
+      "initial_both": 0,
+      "missing": 2,
+      "newly_recovered": 1,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 1
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 0,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 2,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 33592,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 70009,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 70009,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 70009,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 70009,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 70009,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "pair08": {
+      "n": 2,
+      "initial_both": 0,
+      "missing": 2,
+      "newly_recovered": 1,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 1
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 0,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 2,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 35256,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 74793,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 74793,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 74793,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 74793,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 74793,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "pair09": {
+      "n": 2,
+      "initial_both": 0,
+      "missing": 2,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 1,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 0,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 2,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 34381,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 71888,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 34381,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 71888,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 71888,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 34381,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        }
+      }
+    },
+    "pair10": {
+      "n": 2,
+      "initial_both": 0,
+      "missing": 2,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 1,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 0,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 2,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 36043,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 75859,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 36043,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 75859,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 75859,
+          "recovered": 2,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 1,
+          "extra_requests": 1,
+          "extra_original_bytes": 36043,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": null,
+          "rescue_fraction": 0.5
+        }
+      }
+    },
+    "pair11": {
+      "n": 2,
+      "initial_both": 1,
+      "missing": 1,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 2,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 0
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 1,
+          "extra_original_bytes": 37788,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 73143,
+          "recovered": 1,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 1,
+          "extra_original_bytes": 37788,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        }
+      }
+    },
+    "pair12": {
+      "n": 2,
+      "initial_both": 1,
+      "missing": 1,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 2,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 0
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "headers": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 74511,
+          "recovered": 1,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "always_original": {
+          "final_both": 2,
+          "extra_requests": 2,
+          "extra_original_bytes": 74511,
+          "recovered": 1,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 2,
+          "extra_requests": 1,
+          "extra_original_bytes": 38108,
+          "recovered": 1,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 1,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        }
+      }
+    }
+  },
+  "by_true_qualifier": {
+    "false": {
+      "n": 6,
+      "initial_both": 1,
+      "missing": 5,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 1,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 5
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 1,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 5,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 6,
+          "extra_requests": 5,
+          "extra_original_bytes": 177575,
+          "recovered": 5,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "headers": {
+          "final_both": 6,
+          "extra_requests": 5,
+          "extra_original_bytes": 177575,
+          "recovered": 5,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 6,
+          "extra_requests": 5,
+          "extra_original_bytes": 177575,
+          "recovered": 5,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 6,
+          "extra_requests": 6,
+          "extra_original_bytes": 212930,
+          "recovered": 5,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 6,
+          "extra_requests": 5,
+          "extra_original_bytes": 177575,
+          "recovered": 5,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 6,
+          "extra_requests": 5,
+          "extra_original_bytes": 177575,
+          "recovered": 5,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        }
+      }
+    },
+    "true": {
+      "n": 6,
+      "initial_both": 3,
+      "missing": 3,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 2,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 4
+        }
+      },
+      "policies": {
+        "first_only": {
+          "final_both": 3,
+          "extra_requests": 0,
+          "extra_original_bytes": 0,
+          "recovered": 0,
+          "redundant": 0,
+          "false_keeps": 3,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 0.0
+        },
+        "neighbor": {
+          "final_both": 6,
+          "extra_requests": 4,
+          "extra_original_bytes": 140899,
+          "recovered": 3,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.6666666666666666,
+          "rescue_fraction": 1.0
+        },
+        "headers": {
+          "final_both": 6,
+          "extra_requests": 5,
+          "extra_original_bytes": 177302,
+          "recovered": 3,
+          "redundant": 2,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.3333333333333333,
+          "rescue_fraction": 1.0
+        },
+        "context": {
+          "final_both": 6,
+          "extra_requests": 4,
+          "extra_original_bytes": 140899,
+          "recovered": 3,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.6666666666666666,
+          "rescue_fraction": 1.0
+        },
+        "always_original": {
+          "final_both": 6,
+          "extra_requests": 6,
+          "extra_original_bytes": 212577,
+          "recovered": 3,
+          "redundant": 3,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.0,
+          "rescue_fraction": 1.0
+        },
+        "oracle": {
+          "final_both": 6,
+          "extra_requests": 3,
+          "extra_original_bytes": 105476,
+          "recovered": 3,
+          "redundant": 0,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 1.0,
+          "rescue_fraction": 1.0
+        },
+        "error_as_keep": {
+          "final_both": 6,
+          "extra_requests": 4,
+          "extra_original_bytes": 140899,
+          "recovered": 3,
+          "redundant": 1,
+          "false_keeps": 0,
+          "adequate_keep_fraction": 0.6666666666666666,
+          "rescue_fraction": 1.0
+        }
+      }
+    }
+  },
+  "adequate_neighbor_kept_true": 3,
+  "threshold_predicates": {
+    "rescued_distractor": true,
+    "observed_eligible_true_quantity": true,
+    "zero_added_redundancy_on_adequate_true": true,
+    "fewer_requests_than_headers": true
+  },
+  "meets_policy_threshold": true,
+  "ocr_errors": 0,
+  "ideal_action_mismatch_ids": [
+    "q003",
+    "q015",
+    "q017",
+    "q031",
+    "q035"
+  ],
+  "ideal_reason_mismatch_ids": [
+    "q003",
+    "q015",
+    "q017",
+    "q019",
+    "q021",
+    "q031",
+    "q035",
+    "q039",
+    "q041",
+    "q043"
+  ],
+  "ideal_window_mismatch_ids": [
+    "q003",
+    "q013",
+    "q015",
+    "q017",
+    "q019",
+    "q021",
+    "q027",
+    "q031",
+    "q035",
+    "q039",
+    "q041",
+    "q043"
+  ],
+  "input_sha256_canonical_lf": {
+    "manifest": "c7bba0cf0862943b4185590f055c86227e1e71433cb8b26dc826ab2192ee4e69",
+    "ledger": "0b5ff45bd432ff1d6aa1f2311c0dd38288e1784c1fda2d7562932cfd63915b71",
+    "views": "ff0fada2cb1ec934e8ea924a622df424d468a88e4c6f1c925ce9b96c9c67ca29",
+    "trace": "0fdd0525b2a14de93dcdfb122269afc2641930399ce0e9694414f1391263502c",
+    "column": "2ccc7e183715ebadf3f0cb022d14be9365520d4a1d6944c2fa568cd433120da5",
+    "context": "f6c20c108122efec8366537f1c111cb33f9a2c1e0b144966951a61d340e53947",
+    "ideal": "c6eed99759fa77b83f37a6ae742fa7e984f2d97ef499ad425f5d24ff54047f33"
+  }
+}
