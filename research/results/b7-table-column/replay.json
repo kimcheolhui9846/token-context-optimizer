@@ -1,0 +1,43 @@
+{
+  "primaryRun": 1,
+  "ocrDifferenceIds": [],
+  "columnDifferenceIds": [],
+  "uniqueFirstImageHashes": 24,
+  "hostedExperimentCalls": 0,
+  "outboundNetworkAttempts": 0,
+  "actualSecondStageRequests": 0,
+  "runs": [
+    {
+      "ordinal": 1,
+      "ocrSeconds": 8.719,
+      "viewsBytesSha256": "75822c1e12ad2220a985037d868d24b9ab41dd370e630dfba2b1cd78b4887289",
+      "decisionBytesSha256": "983ebfd1cb2967dd23f048dc7007a7c0f0bd045fb6b2094cb1d5dd4dc40c2941",
+      "rows": 24,
+      "columnSha256": "35a511ef06412c522a11b8aeb2bfd6c0cac5105d7d8fb9e9c990fd8efd0582f3"
+    },
+    {
+      "ordinal": 2,
+      "ocrSeconds": 8.906,
+      "viewsBytesSha256": "75822c1e12ad2220a985037d868d24b9ab41dd370e630dfba2b1cd78b4887289",
+      "decisionBytesSha256": "983ebfd1cb2967dd23f048dc7007a7c0f0bd045fb6b2094cb1d5dd4dc40c2941",
+      "rows": 24,
+      "columnSha256": "35a511ef06412c522a11b8aeb2bfd6c0cac5105d7d8fb9e9c990fd8efd0582f3"
+    }
+  ],
+  "byteIdenticalOcr": true,
+  "byteIdenticalColumn": true,
+  "jpegDecoderWarning": "one extra-byte-before-EOI warning on each complete OCR pass",
+  "jpegWarningCountPerOcrRun": [
+    1,
+    1
+  ],
+  "independentlyDecodedLookupJpegs": 24,
+  "diagnosticOnlyPerImageReplay": {
+    "checked": 24,
+    "sameWords": 24,
+    "affectedIds": [
+      "q006"
+    ],
+    "diagnosticOnly": true
+  }
+}
