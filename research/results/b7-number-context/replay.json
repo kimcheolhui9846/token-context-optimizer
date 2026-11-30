@@ -1,0 +1,41 @@
+{
+  "runs": [
+    {
+      "raw": "0fdd0525b2a14de93dcdfb122269afc2641930399ce0e9694414f1391263502c",
+      "seconds": 7.594,
+      "decoderWarnings": 1,
+      "header": "2ccc7e183715ebadf3f0cb022d14be9365520d4a1d6944c2fa568cd433120da5",
+      "context": "f6c20c108122efec8366537f1c111cb33f9a2c1e0b144966951a61d340e53947"
+    },
+    {
+      "raw": "0fdd0525b2a14de93dcdfb122269afc2641930399ce0e9694414f1391263502c",
+      "seconds": 7.343,
+      "decoderWarnings": 1,
+      "header": "2ccc7e183715ebadf3f0cb022d14be9365520d4a1d6944c2fa568cd433120da5",
+      "context": "f6c20c108122efec8366537f1c111cb33f9a2c1e0b144966951a61d340e53947"
+    }
+  ],
+  "externalReaderCalls": 0,
+  "realSecondStageRequests": 0,
+  "outboundAttempts": 0,
+  "primaryRun": 1,
+  "selectedViewsSha256": "ff0fada2cb1ec934e8ea924a622df424d468a88e4c6f1c925ce9b96c9c67ca29",
+  "differentIds": {
+    "raw": [],
+    "context": [],
+    "header": []
+  },
+  "byteIdentical": {
+    "raw": true,
+    "context": true,
+    "header": true
+  },
+  "diagnosticOnlyPerImageReplay": {
+    "checked": 24,
+    "sameWords": 24,
+    "affectedIds": [
+      "q011"
+    ],
+    "diagnosticOnly": true
+  }
+}
