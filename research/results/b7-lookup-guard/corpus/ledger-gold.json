@@ -1,0 +1,1303 @@
+{
+  "seed": 2026113011,
+  "fontSha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+  "pillow": "12.3.0",
+  "pages": [
+    {
+      "id": "p01",
+      "lookupId": "q001",
+      "layout": "dispatch",
+      "stratum": "label_only",
+      "site": "PINE",
+      "units": 160,
+      "siteBox": [
+        98,
+        554,
+        66,
+        22
+      ],
+      "unitsBox": [
+        540,
+        554,
+        46,
+        22
+      ],
+      "sourceSha256": "a2765df8f9151cbbabf9427a39405bcf9eac77db3d2b6ac6a4a13d2698ad5f70",
+      "targetRow": 4,
+      "rows": [
+        {
+          "site": "ASPEN",
+          "units": 99
+        },
+        {
+          "site": "BIRCH",
+          "units": 86
+        },
+        {
+          "site": "ELM",
+          "units": 28
+        },
+        {
+          "site": "CEDAR",
+          "units": 158
+        },
+        {
+          "site": "PINE",
+          "units": 160
+        },
+        {
+          "site": "MAPLE",
+          "units": 213
+        }
+      ],
+      "printedTotal": {
+        "value": 744,
+        "rect": [
+          96,
+          731,
+          492,
+          22
+        ]
+      },
+      "routingCode": null
+    },
+    {
+      "id": "p02",
+      "lookupId": "q004",
+      "layout": "dispatch",
+      "stratum": "plain",
+      "site": "BIRCH",
+      "units": 268,
+      "siteBox": [
+        98,
+        428,
+        89,
+        22
+      ],
+      "unitsBox": [
+        538,
+        428,
+        48,
+        22
+      ],
+      "sourceSha256": "0ce6aeccbc854d16e8b8ad5fd8dddb7ebb6432e0260bfdc43f438e961e4ea25d",
+      "targetRow": 2,
+      "rows": [
+        {
+          "site": "ASPEN",
+          "units": 110
+        },
+        {
+          "site": "ELM",
+          "units": 295
+        },
+        {
+          "site": "BIRCH",
+          "units": 268
+        },
+        {
+          "site": "PINE",
+          "units": 152
+        },
+        {
+          "site": "MAPLE",
+          "units": 307
+        },
+        {
+          "site": "CEDAR",
+          "units": 78
+        }
+      ],
+      "printedTotal": {
+        "value": 1210,
+        "rect": [
+          96,
+          731,
+          509,
+          22
+        ]
+      },
+      "routingCode": null
+    },
+    {
+      "id": "p03",
+      "lookupId": "q005",
+      "layout": "storage",
+      "stratum": "plain",
+      "site": "ELM",
+      "units": 272,
+      "siteBox": [
+        156,
+        302,
+        58,
+        22
+      ],
+      "unitsBox": [
+        617,
+        302,
+        48,
+        22
+      ],
+      "sourceSha256": "a60dd4dfe23fed6d9356f210df6680bdcfd0228f9dbae6d4f362bcc80811ea6f",
+      "targetRow": 0,
+      "rows": [
+        {
+          "site": "ELM",
+          "units": 272
+        },
+        {
+          "site": "MAPLE",
+          "units": 239
+        },
+        {
+          "site": "BIRCH",
+          "units": 212
+        },
+        {
+          "site": "PINE",
+          "units": 274
+        },
+        {
+          "site": "ASPEN",
+          "units": 59
+        },
+        {
+          "site": "CEDAR",
+          "units": 157
+        }
+      ],
+      "printedTotal": {
+        "value": 1213,
+        "rect": [
+          154,
+          731,
+          530,
+          22
+        ]
+      },
+      "routingCode": null
+    },
+    {
+      "id": "p04",
+      "lookupId": "q007",
+      "layout": "storage",
+      "stratum": "label_only",
+      "site": "ELM",
+      "units": 253,
+      "siteBox": [
+        156,
+        617,
+        58,
+        22
+      ],
+      "unitsBox": [
+        617,
+        617,
+        48,
+        22
+      ],
+      "sourceSha256": "462b914505f4dca55cf35793e07f40c1b6d637db79cf15a3731ab040178f7cda",
+      "targetRow": 5,
+      "rows": [
+        {
+          "site": "ASPEN",
+          "units": 27
+        },
+        {
+          "site": "BIRCH",
+          "units": 211
+        },
+        {
+          "site": "CEDAR",
+          "units": 270
+        },
+        {
+          "site": "MAPLE",
+          "units": 35
+        },
+        {
+          "site": "PINE",
+          "units": 33
+        },
+        {
+          "site": "ELM",
+          "units": 253
+        }
+      ],
+      "printedTotal": {
+        "value": 829,
+        "rect": [
+          154,
+          731,
+          513,
+          22
+        ]
+      },
+      "routingCode": null
+    },
+    {
+      "id": "p05",
+      "lookupId": "q009",
+      "layout": "storage",
+      "stratum": "label_only",
+      "site": "MAPLE",
+      "units": 162,
+      "siteBox": [
+        156,
+        491,
+        98,
+        22
+      ],
+      "unitsBox": [
+        619,
+        491,
+        46,
+        22
+      ],
+      "sourceSha256": "520791aea549eae7abf87847757be9598065e15d8d2d7efd1db2717e4badfedd",
+      "targetRow": 3,
+      "rows": [
+        {
+          "site": "PINE",
+          "units": 194
+        },
+        {
+          "site": "BIRCH",
+          "units": 164
+        },
+        {
+          "site": "ASPEN",
+          "units": 149
+        },
+        {
+          "site": "MAPLE",
+          "units": 162
+        },
+        {
+          "site": "CEDAR",
+          "units": 96
+        },
+        {
+          "site": "ELM",
+          "units": 71
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": null
+    },
+    {
+      "id": "p06",
+      "lookupId": "q012",
+      "layout": "dispatch",
+      "stratum": "numeric_decoy",
+      "site": "BIRCH",
+      "units": 196,
+      "siteBox": [
+        98,
+        302,
+        89,
+        22
+      ],
+      "unitsBox": [
+        540,
+        302,
+        46,
+        22
+      ],
+      "sourceSha256": "99a4f1639087cc1114817633f16da51f327ae4198b8d401d32f3514b93988030",
+      "targetRow": 0,
+      "rows": [
+        {
+          "site": "BIRCH",
+          "units": 196
+        },
+        {
+          "site": "ELM",
+          "units": 159
+        },
+        {
+          "site": "PINE",
+          "units": 56
+        },
+        {
+          "site": "CEDAR",
+          "units": 186
+        },
+        {
+          "site": "ASPEN",
+          "units": 189
+        },
+        {
+          "site": "MAPLE",
+          "units": 82
+        }
+      ],
+      "printedTotal": {
+        "value": 868,
+        "rect": [
+          96,
+          731,
+          492,
+          22
+        ]
+      },
+      "routingCode": 1547
+    },
+    {
+      "id": "p07",
+      "lookupId": "q013",
+      "layout": "storage",
+      "stratum": "plain",
+      "site": "PINE",
+      "units": 81,
+      "siteBox": [
+        156,
+        491,
+        66,
+        22
+      ],
+      "unitsBox": [
+        617,
+        491,
+        27,
+        22
+      ],
+      "sourceSha256": "47b309571a25590affb140dacb3ebe2105e1b968d2e08e601ef1a8ead7a6da19",
+      "targetRow": 3,
+      "rows": [
+        {
+          "site": "CEDAR",
+          "units": 140
+        },
+        {
+          "site": "BIRCH",
+          "units": 159
+        },
+        {
+          "site": "ELM",
+          "units": 141
+        },
+        {
+          "site": "PINE",
+          "units": 81
+        },
+        {
+          "site": "MAPLE",
+          "units": 134
+        },
+        {
+          "site": "ASPEN",
+          "units": 95
+        }
+      ],
+      "printedTotal": {
+        "value": 750,
+        "rect": [
+          154,
+          731,
+          513,
+          22
+        ]
+      },
+      "routingCode": null
+    },
+    {
+      "id": "p08",
+      "lookupId": "q015",
+      "layout": "storage",
+      "stratum": "label_only",
+      "site": "ASPEN",
+      "units": 121,
+      "siteBox": [
+        154,
+        302,
+        99,
+        22
+      ],
+      "unitsBox": [
+        619,
+        302,
+        42,
+        22
+      ],
+      "sourceSha256": "15c1366f53b078930738b57d38bb4eae2f5264beeafd1dba3c472a1d6df63d3b",
+      "targetRow": 0,
+      "rows": [
+        {
+          "site": "ASPEN",
+          "units": 121
+        },
+        {
+          "site": "MAPLE",
+          "units": 102
+        },
+        {
+          "site": "ELM",
+          "units": 71
+        },
+        {
+          "site": "PINE",
+          "units": 27
+        },
+        {
+          "site": "BIRCH",
+          "units": 56
+        },
+        {
+          "site": "CEDAR",
+          "units": 106
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": null
+    },
+    {
+      "id": "p09",
+      "lookupId": "q018",
+      "layout": "dispatch",
+      "stratum": "numeric_decoy",
+      "site": "CEDAR",
+      "units": 131,
+      "siteBox": [
+        98,
+        617,
+        103,
+        22
+      ],
+      "unitsBox": [
+        540,
+        617,
+        42,
+        22
+      ],
+      "sourceSha256": "1a0d4fce2fa3873cbdf1491b3f9f08e8764ff267257ed6959a4a5a6dac5770b1",
+      "targetRow": 5,
+      "rows": [
+        {
+          "site": "PINE",
+          "units": 157
+        },
+        {
+          "site": "MAPLE",
+          "units": 105
+        },
+        {
+          "site": "ASPEN",
+          "units": 304
+        },
+        {
+          "site": "BIRCH",
+          "units": 225
+        },
+        {
+          "site": "ELM",
+          "units": 200
+        },
+        {
+          "site": "CEDAR",
+          "units": 131
+        }
+      ],
+      "printedTotal": {
+        "value": 1122,
+        "rect": [
+          96,
+          731,
+          509,
+          22
+        ]
+      },
+      "routingCode": 6617
+    },
+    {
+      "id": "p10",
+      "lookupId": "q020",
+      "layout": "storage",
+      "stratum": "numeric_decoy",
+      "site": "BIRCH",
+      "units": 59,
+      "siteBox": [
+        156,
+        617,
+        89,
+        22
+      ],
+      "unitsBox": [
+        617,
+        617,
+        31,
+        22
+      ],
+      "sourceSha256": "3a5e487fe045a62ef26ceb131e3216ca674034182ee2b25f81f838ab4c292b5c",
+      "targetRow": 5,
+      "rows": [
+        {
+          "site": "CEDAR",
+          "units": 97
+        },
+        {
+          "site": "PINE",
+          "units": 82
+        },
+        {
+          "site": "ASPEN",
+          "units": 148
+        },
+        {
+          "site": "ELM",
+          "units": 258
+        },
+        {
+          "site": "MAPLE",
+          "units": 53
+        },
+        {
+          "site": "BIRCH",
+          "units": 59
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": 2034
+    },
+    {
+      "id": "p11",
+      "lookupId": "q021",
+      "layout": "storage",
+      "stratum": "label_only",
+      "site": "BIRCH",
+      "units": 37,
+      "siteBox": [
+        156,
+        428,
+        89,
+        22
+      ],
+      "unitsBox": [
+        618,
+        428,
+        30,
+        22
+      ],
+      "sourceSha256": "666a817a7f77fb60400045c1c49e2c3bca6b71221f45364a4a14cc6d04ca9c05",
+      "targetRow": 2,
+      "rows": [
+        {
+          "site": "PINE",
+          "units": 262
+        },
+        {
+          "site": "ASPEN",
+          "units": 226
+        },
+        {
+          "site": "BIRCH",
+          "units": 37
+        },
+        {
+          "site": "MAPLE",
+          "units": 28
+        },
+        {
+          "site": "CEDAR",
+          "units": 229
+        },
+        {
+          "site": "ELM",
+          "units": 274
+        }
+      ],
+      "printedTotal": {
+        "value": 1056,
+        "rect": [
+          154,
+          731,
+          530,
+          22
+        ]
+      },
+      "routingCode": null
+    },
+    {
+      "id": "p12",
+      "lookupId": "q024",
+      "layout": "dispatch",
+      "stratum": "plain",
+      "site": "MAPLE",
+      "units": 308,
+      "siteBox": [
+        98,
+        617,
+        98,
+        22
+      ],
+      "unitsBox": [
+        539,
+        617,
+        47,
+        22
+      ],
+      "sourceSha256": "86f0f8cea6eca1ae5e5234f6c82f34e80b88cbd17bd261aeda617140a8094afd",
+      "targetRow": 5,
+      "rows": [
+        {
+          "site": "ELM",
+          "units": 304
+        },
+        {
+          "site": "PINE",
+          "units": 156
+        },
+        {
+          "site": "BIRCH",
+          "units": 165
+        },
+        {
+          "site": "CEDAR",
+          "units": 237
+        },
+        {
+          "site": "ASPEN",
+          "units": 133
+        },
+        {
+          "site": "MAPLE",
+          "units": 308
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": null
+    },
+    {
+      "id": "p13",
+      "lookupId": "q025",
+      "layout": "storage",
+      "stratum": "plain",
+      "site": "PINE",
+      "units": 103,
+      "siteBox": [
+        156,
+        554,
+        66,
+        22
+      ],
+      "unitsBox": [
+        619,
+        554,
+        46,
+        22
+      ],
+      "sourceSha256": "087ca89015a4ef1f1b5256cecbd2d35635f49f67938dc18a0c25bb749a426c39",
+      "targetRow": 4,
+      "rows": [
+        {
+          "site": "ASPEN",
+          "units": 84
+        },
+        {
+          "site": "CEDAR",
+          "units": 238
+        },
+        {
+          "site": "BIRCH",
+          "units": 162
+        },
+        {
+          "site": "MAPLE",
+          "units": 213
+        },
+        {
+          "site": "PINE",
+          "units": 103
+        },
+        {
+          "site": "ELM",
+          "units": 122
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": null
+    },
+    {
+      "id": "p14",
+      "lookupId": "q027",
+      "layout": "storage",
+      "stratum": "numeric_decoy",
+      "site": "CEDAR",
+      "units": 152,
+      "siteBox": [
+        156,
+        428,
+        103,
+        22
+      ],
+      "unitsBox": [
+        619,
+        428,
+        46,
+        22
+      ],
+      "sourceSha256": "9beb1b9d68e0f712a09c9da7c303c3b1e108c959174820fa1e40875d13500b22",
+      "targetRow": 2,
+      "rows": [
+        {
+          "site": "ASPEN",
+          "units": 158
+        },
+        {
+          "site": "MAPLE",
+          "units": 61
+        },
+        {
+          "site": "CEDAR",
+          "units": 152
+        },
+        {
+          "site": "ELM",
+          "units": 106
+        },
+        {
+          "site": "PINE",
+          "units": 139
+        },
+        {
+          "site": "BIRCH",
+          "units": 188
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": 2510
+    },
+    {
+      "id": "p15",
+      "lookupId": "q030",
+      "layout": "dispatch",
+      "stratum": "label_only",
+      "site": "PINE",
+      "units": 78,
+      "siteBox": [
+        98,
+        428,
+        66,
+        22
+      ],
+      "unitsBox": [
+        539,
+        428,
+        30,
+        22
+      ],
+      "sourceSha256": "40c167ef4becf0e14a951e2463218eb38d6cdc34838da77807478e72aa288eea",
+      "targetRow": 2,
+      "rows": [
+        {
+          "site": "CEDAR",
+          "units": 91
+        },
+        {
+          "site": "ASPEN",
+          "units": 87
+        },
+        {
+          "site": "PINE",
+          "units": 78
+        },
+        {
+          "site": "MAPLE",
+          "units": 121
+        },
+        {
+          "site": "ELM",
+          "units": 79
+        },
+        {
+          "site": "BIRCH",
+          "units": 60
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": null
+    },
+    {
+      "id": "p16",
+      "lookupId": "q031",
+      "layout": "dispatch",
+      "stratum": "label_only",
+      "site": "ASPEN",
+      "units": 74,
+      "siteBox": [
+        96,
+        365,
+        99,
+        22
+      ],
+      "unitsBox": [
+        539,
+        365,
+        30,
+        22
+      ],
+      "sourceSha256": "192a328866ea7f8268f55161be112020adece760e57d26b1809739aecbb7dbda",
+      "targetRow": 1,
+      "rows": [
+        {
+          "site": "ELM",
+          "units": 239
+        },
+        {
+          "site": "ASPEN",
+          "units": 74
+        },
+        {
+          "site": "CEDAR",
+          "units": 71
+        },
+        {
+          "site": "PINE",
+          "units": 45
+        },
+        {
+          "site": "BIRCH",
+          "units": 72
+        },
+        {
+          "site": "MAPLE",
+          "units": 317
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": null
+    },
+    {
+      "id": "p17",
+      "lookupId": "q033",
+      "layout": "dispatch",
+      "stratum": "numeric_decoy",
+      "site": "MAPLE",
+      "units": 123,
+      "siteBox": [
+        98,
+        491,
+        98,
+        22
+      ],
+      "unitsBox": [
+        540,
+        491,
+        46,
+        22
+      ],
+      "sourceSha256": "93d2e327d8cfba329e57b807393239d2f28906543ba70c67f25e7d528fe4e086",
+      "targetRow": 3,
+      "rows": [
+        {
+          "site": "ELM",
+          "units": 49
+        },
+        {
+          "site": "BIRCH",
+          "units": 165
+        },
+        {
+          "site": "PINE",
+          "units": 106
+        },
+        {
+          "site": "MAPLE",
+          "units": 123
+        },
+        {
+          "site": "ASPEN",
+          "units": 23
+        },
+        {
+          "site": "CEDAR",
+          "units": 115
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": 6784
+    },
+    {
+      "id": "p18",
+      "lookupId": "q035",
+      "layout": "storage",
+      "stratum": "numeric_decoy",
+      "site": "ASPEN",
+      "units": 127,
+      "siteBox": [
+        154,
+        554,
+        99,
+        22
+      ],
+      "unitsBox": [
+        619,
+        554,
+        46,
+        22
+      ],
+      "sourceSha256": "de669414d747b3fb43fc10b7f40f66cbcbab0a30cfc8015fced76acdadc3b6b9",
+      "targetRow": 4,
+      "rows": [
+        {
+          "site": "BIRCH",
+          "units": 56
+        },
+        {
+          "site": "PINE",
+          "units": 67
+        },
+        {
+          "site": "ELM",
+          "units": 159
+        },
+        {
+          "site": "MAPLE",
+          "units": 213
+        },
+        {
+          "site": "ASPEN",
+          "units": 127
+        },
+        {
+          "site": "CEDAR",
+          "units": 258
+        }
+      ],
+      "printedTotal": {
+        "value": 880,
+        "rect": [
+          154,
+          731,
+          513,
+          22
+        ]
+      },
+      "routingCode": 9477
+    },
+    {
+      "id": "p19",
+      "lookupId": "q037",
+      "layout": "dispatch",
+      "stratum": "numeric_decoy",
+      "site": "BIRCH",
+      "units": 114,
+      "siteBox": [
+        98,
+        554,
+        89,
+        22
+      ],
+      "unitsBox": [
+        540,
+        554,
+        46,
+        22
+      ],
+      "sourceSha256": "711a1ca9776110574e798e84e062d39354aa7088a09deb6dd51ed0b278a8d618",
+      "targetRow": 4,
+      "rows": [
+        {
+          "site": "CEDAR",
+          "units": 60
+        },
+        {
+          "site": "ASPEN",
+          "units": 30
+        },
+        {
+          "site": "PINE",
+          "units": 82
+        },
+        {
+          "site": "ELM",
+          "units": 97
+        },
+        {
+          "site": "BIRCH",
+          "units": 114
+        },
+        {
+          "site": "MAPLE",
+          "units": 148
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": 9288
+    },
+    {
+      "id": "p20",
+      "lookupId": "q039",
+      "layout": "dispatch",
+      "stratum": "plain",
+      "site": "CEDAR",
+      "units": 189,
+      "siteBox": [
+        98,
+        302,
+        103,
+        22
+      ],
+      "unitsBox": [
+        540,
+        302,
+        46,
+        22
+      ],
+      "sourceSha256": "2921850476970a9224893568632d8d53aec6bd32c366b069190fa024339b5636",
+      "targetRow": 0,
+      "rows": [
+        {
+          "site": "CEDAR",
+          "units": 189
+        },
+        {
+          "site": "BIRCH",
+          "units": 81
+        },
+        {
+          "site": "ELM",
+          "units": 206
+        },
+        {
+          "site": "MAPLE",
+          "units": 158
+        },
+        {
+          "site": "ASPEN",
+          "units": 134
+        },
+        {
+          "site": "PINE",
+          "units": 197
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": null
+    },
+    {
+      "id": "p21",
+      "lookupId": "q042",
+      "layout": "dispatch",
+      "stratum": "plain",
+      "site": "BIRCH",
+      "units": 142,
+      "siteBox": [
+        98,
+        365,
+        89,
+        22
+      ],
+      "unitsBox": [
+        540,
+        365,
+        46,
+        22
+      ],
+      "sourceSha256": "aeb384b95e1e262b6f94d068d7ffc399da7aa255c192fce93ec5be045ccc82a2",
+      "targetRow": 1,
+      "rows": [
+        {
+          "site": "CEDAR",
+          "units": 59
+        },
+        {
+          "site": "BIRCH",
+          "units": 142
+        },
+        {
+          "site": "ELM",
+          "units": 29
+        },
+        {
+          "site": "ASPEN",
+          "units": 104
+        },
+        {
+          "site": "PINE",
+          "units": 316
+        },
+        {
+          "site": "MAPLE",
+          "units": 292
+        }
+      ],
+      "printedTotal": {
+        "value": 942,
+        "rect": [
+          96,
+          731,
+          492,
+          22
+        ]
+      },
+      "routingCode": null
+    },
+    {
+      "id": "p22",
+      "lookupId": "q044",
+      "layout": "storage",
+      "stratum": "plain",
+      "site": "MAPLE",
+      "units": 21,
+      "siteBox": [
+        156,
+        365,
+        98,
+        22
+      ],
+      "unitsBox": [
+        617,
+        365,
+        27,
+        22
+      ],
+      "sourceSha256": "d064bfa109c83f5ea7edcef99696f050040522cd2e211f43303369c7b1392884",
+      "targetRow": 1,
+      "rows": [
+        {
+          "site": "CEDAR",
+          "units": 245
+        },
+        {
+          "site": "MAPLE",
+          "units": 21
+        },
+        {
+          "site": "PINE",
+          "units": 96
+        },
+        {
+          "site": "ELM",
+          "units": 84
+        },
+        {
+          "site": "BIRCH",
+          "units": 87
+        },
+        {
+          "site": "ASPEN",
+          "units": 288
+        }
+      ],
+      "printedTotal": null,
+      "routingCode": null
+    },
+    {
+      "id": "p23",
+      "lookupId": "q046",
+      "layout": "storage",
+      "stratum": "numeric_decoy",
+      "site": "MAPLE",
+      "units": 120,
+      "siteBox": [
+        156,
+        365,
+        98,
+        22
+      ],
+      "unitsBox": [
+        619,
+        365,
+        46,
+        22
+      ],
+      "sourceSha256": "9f993b30392e4d16b1520ef4d184e6e6ca971f4d015fd848c7e5717adf5b7591",
+      "targetRow": 1,
+      "rows": [
+        {
+          "site": "ASPEN",
+          "units": 294
+        },
+        {
+          "site": "MAPLE",
+          "units": 120
+        },
+        {
+          "site": "ELM",
+          "units": 55
+        },
+        {
+          "site": "BIRCH",
+          "units": 70
+        },
+        {
+          "site": "PINE",
+          "units": 242
+        },
+        {
+          "site": "CEDAR",
+          "units": 267
+        }
+      ],
+      "printedTotal": {
+        "value": 1048,
+        "rect": [
+          154,
+          731,
+          530,
+          22
+        ]
+      },
+      "routingCode": 2583
+    },
+    {
+      "id": "p24",
+      "lookupId": "q048",
+      "layout": "dispatch",
+      "stratum": "label_only",
+      "site": "PINE",
+      "units": 208,
+      "siteBox": [
+        98,
+        491,
+        66,
+        22
+      ],
+      "unitsBox": [
+        538,
+        491,
+        48,
+        22
+      ],
+      "sourceSha256": "6613a0a3004c356320477bbd82d09c939acd798bd785706d3b7cba626e00d27d",
+      "targetRow": 3,
+      "rows": [
+        {
+          "site": "ASPEN",
+          "units": 179
+        },
+        {
+          "site": "CEDAR",
+          "units": 222
+        },
+        {
+          "site": "MAPLE",
+          "units": 183
+        },
+        {
+          "site": "PINE",
+          "units": 208
+        },
+        {
+          "site": "ELM",
+          "units": 40
+        },
+        {
+          "site": "BIRCH",
+          "units": 116
+        }
+      ],
+      "printedTotal": {
+        "value": 948,
+        "rect": [
+          96,
+          731,
+          492,
+          22
+        ]
+      },
+      "routingCode": null
+    }
+  ]
+}
