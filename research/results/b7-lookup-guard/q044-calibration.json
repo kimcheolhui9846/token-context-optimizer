@@ -1,0 +1,50 @@
+{
+  "id": "q044",
+  "initialBoth": false,
+  "pairCount": 0,
+  "action": "fallback",
+  "reason": "no_pair",
+  "gold": 22,
+  "finalBoth": true,
+  "decision": {
+    "id": "q044",
+    "pageId": "p22",
+    "question": "How many units are listed for ELM?",
+    "sourceSha256": "c9699e392208730fcee73512eeb52d5fdb4f9fe48361ad9ee3910f816a2fa7e8",
+    "firstSha256": "6a8f7453a2544f1344268344fb317fa772007df80a40a4b4cbcb55601fc58fc5",
+    "firstKind": "crop",
+    "words": [
+      {
+        "text": "TOTAL",
+        "box": [
+          88,
+          66,
+          94,
+          22
+        ]
+      },
+      {
+        "text": "UNITS",
+        "box": [
+          193,
+          66,
+          86,
+          22
+        ]
+      },
+      {
+        "text": "870",
+        "box": [
+          550,
+          66,
+          48,
+          22
+        ]
+      }
+    ],
+    "pairCount": 0,
+    "action": "fallback",
+    "reason": "no_pair"
+  },
+  "source": "Earlier B7 q044 motivating example; separate from the fresh 24."
+}

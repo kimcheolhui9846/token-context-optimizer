@@ -1,0 +1,51 @@
+{
+  "primary": "run1",
+  "runtime": {
+    "prepare": {
+      "label": "prepare",
+      "seconds": 16.578,
+      "exit": 0
+    },
+    "run1": {
+      "label": "run1",
+      "seconds": 7.86,
+      "exit": 0,
+      "viewsBytesSha256": "59eb06ed72e9005413f98a5f36703195a8c5c827cac17582d1674a2bb37d1b1a",
+      "decisionBytesSha256": "e20422232bb7795724fe1aa904e12b7a9093be58fb411b2b887c5a76f89bf9a3",
+      "rows": 24,
+      "ocrCalls": 24,
+      "ocrErrors": 0,
+      "outputSha256": "e20422232bb7795724fe1aa904e12b7a9093be58fb411b2b887c5a76f89bf9a3",
+      "elapsedMs": 7677
+    },
+    "run2": {
+      "label": "run2",
+      "seconds": 7.719,
+      "exit": 0,
+      "viewsBytesSha256": "59eb06ed72e9005413f98a5f36703195a8c5c827cac17582d1674a2bb37d1b1a",
+      "decisionBytesSha256": "e20422232bb7795724fe1aa904e12b7a9093be58fb411b2b887c5a76f89bf9a3",
+      "rows": 24,
+      "ocrCalls": 24,
+      "ocrErrors": 0,
+      "outputSha256": "e20422232bb7795724fe1aa904e12b7a9093be58fb411b2b887c5a76f89bf9a3",
+      "elapsedMs": 7538
+    },
+    "calibration": {
+      "label": "calibration",
+      "seconds": 0.406,
+      "exit": 0,
+      "viewsBytesSha256": "a72d141463524ead0ba4f729d892233a2d6c5c6ace7782525df3dfddf3e7173e",
+      "decisionBytesSha256": "c313718c89725adeca5501175f5b3727408a0680f3027152f2d7948a40e36181",
+      "rows": 1,
+      "ocrCalls": 1,
+      "ocrErrors": 0,
+      "outputSha256": "c313718c89725adeca5501175f5b3727408a0680f3027152f2d7948a40e36181",
+      "elapsedMs": 219
+    }
+  },
+  "repeatDifferenceIds": [],
+  "independentPixelTraceChecks": 24,
+  "hostedReaderCalls": 0,
+  "networkAttempts": 0,
+  "timingUnit": "wall seconds incl. process startup; descriptive only"
+}
