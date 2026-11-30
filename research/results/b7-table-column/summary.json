@@ -1,0 +1,982 @@
+{
+  "total": {
+    "n": 24,
+    "initial_both": 7,
+    "opportunities": 17,
+    "ocr_errors": 0,
+    "limited_evidence": false,
+    "newly_recovered": 8,
+    "newly_redundant": 7,
+    "action_transitions": {
+      "keep": {
+        "keep": 0,
+        "fallback": 15
+      },
+      "fallback": {
+        "keep": 0,
+        "fallback": 9
+      }
+    },
+    "coverage_discordances": [
+      {
+        "id": "q009",
+        "direction": "incomplete_to_complete"
+      },
+      {
+        "id": "q018",
+        "direction": "incomplete_to_complete"
+      },
+      {
+        "id": "q020",
+        "direction": "incomplete_to_complete"
+      },
+      {
+        "id": "q026",
+        "direction": "incomplete_to_complete"
+      },
+      {
+        "id": "q027",
+        "direction": "incomplete_to_complete"
+      },
+      {
+        "id": "q029",
+        "direction": "incomplete_to_complete"
+      },
+      {
+        "id": "q031",
+        "direction": "incomplete_to_complete"
+      },
+      {
+        "id": "q033",
+        "direction": "incomplete_to_complete"
+      }
+    ],
+    "policies": {
+      "baseline": {
+        "final_both": 7,
+        "recovered": 0,
+        "missed_opportunities": 17,
+        "extra_requests": 0,
+        "redundant": 0,
+        "extra_original_bytes": 0
+      },
+      "neighbor": {
+        "final_both": 16,
+        "recovered": 9,
+        "missed_opportunities": 8,
+        "extra_requests": 9,
+        "redundant": 0,
+        "extra_original_bytes": 324422
+      },
+      "table_column": {
+        "final_both": 24,
+        "recovered": 17,
+        "missed_opportunities": 0,
+        "extra_requests": 24,
+        "redundant": 7,
+        "extra_original_bytes": 898460
+      },
+      "always_original": {
+        "final_both": 24,
+        "recovered": 17,
+        "missed_opportunities": 0,
+        "extra_requests": 24,
+        "redundant": 7,
+        "extra_original_bytes": 898460
+      },
+      "oracle": {
+        "final_both": 24,
+        "recovered": 17,
+        "missed_opportunities": 0,
+        "extra_requests": 17,
+        "redundant": 0,
+        "extra_original_bytes": 649176
+      },
+      "error_as_keep": {
+        "final_both": 24,
+        "recovered": 17,
+        "missed_opportunities": 0,
+        "extra_requests": 24,
+        "redundant": 7,
+        "extra_original_bytes": 898460
+      }
+    }
+  },
+  "by_stratum": {
+    "plain": {
+      "n": 8,
+      "initial_both": 7,
+      "opportunities": 1,
+      "ocr_errors": 0,
+      "limited_evidence": true,
+      "newly_recovered": 0,
+      "newly_redundant": 7,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 7
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "coverage_discordances": [],
+      "policies": {
+        "baseline": {
+          "final_both": 7,
+          "recovered": 0,
+          "missed_opportunities": 1,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 8,
+          "recovered": 1,
+          "missed_opportunities": 0,
+          "extra_requests": 1,
+          "redundant": 0,
+          "extra_original_bytes": 33730
+        },
+        "table_column": {
+          "final_both": 8,
+          "recovered": 1,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 7,
+          "extra_original_bytes": 283014
+        },
+        "always_original": {
+          "final_both": 8,
+          "recovered": 1,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 7,
+          "extra_original_bytes": 283014
+        },
+        "oracle": {
+          "final_both": 8,
+          "recovered": 1,
+          "missed_opportunities": 0,
+          "extra_requests": 1,
+          "redundant": 0,
+          "extra_original_bytes": 33730
+        },
+        "error_as_keep": {
+          "final_both": 8,
+          "recovered": 1,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 7,
+          "extra_original_bytes": 283014
+        }
+      }
+    },
+    "label_only": {
+      "n": 8,
+      "initial_both": 0,
+      "opportunities": 8,
+      "ocr_errors": 0,
+      "limited_evidence": false,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 8
+        }
+      },
+      "coverage_discordances": [],
+      "policies": {
+        "baseline": {
+          "final_both": 0,
+          "recovered": 0,
+          "missed_opportunities": 8,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 8,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 0,
+          "extra_original_bytes": 290692
+        },
+        "table_column": {
+          "final_both": 8,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 0,
+          "extra_original_bytes": 290692
+        },
+        "always_original": {
+          "final_both": 8,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 0,
+          "extra_original_bytes": 290692
+        },
+        "oracle": {
+          "final_both": 8,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 0,
+          "extra_original_bytes": 290692
+        },
+        "error_as_keep": {
+          "final_both": 8,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 0,
+          "extra_original_bytes": 290692
+        }
+      }
+    },
+    "numeric_decoy": {
+      "n": 8,
+      "initial_both": 0,
+      "opportunities": 8,
+      "ocr_errors": 0,
+      "limited_evidence": false,
+      "newly_recovered": 8,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 8
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 0
+        }
+      },
+      "coverage_discordances": [
+        {
+          "id": "q009",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q018",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q020",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q026",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q027",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q029",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q031",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q033",
+          "direction": "incomplete_to_complete"
+        }
+      ],
+      "policies": {
+        "baseline": {
+          "final_both": 0,
+          "recovered": 0,
+          "missed_opportunities": 8,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 0,
+          "recovered": 0,
+          "missed_opportunities": 8,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "table_column": {
+          "final_both": 8,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 0,
+          "extra_original_bytes": 324754
+        },
+        "always_original": {
+          "final_both": 8,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 0,
+          "extra_original_bytes": 324754
+        },
+        "oracle": {
+          "final_both": 8,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 0,
+          "extra_original_bytes": 324754
+        },
+        "error_as_keep": {
+          "final_both": 8,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 0,
+          "extra_original_bytes": 324754
+        }
+      }
+    }
+  },
+  "by_layout": {
+    "dispatch": {
+      "n": 12,
+      "initial_both": 3,
+      "opportunities": 9,
+      "ocr_errors": 0,
+      "limited_evidence": false,
+      "newly_recovered": 4,
+      "newly_redundant": 3,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 7
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 5
+        }
+      },
+      "coverage_discordances": [
+        {
+          "id": "q018",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q020",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q029",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q031",
+          "direction": "incomplete_to_complete"
+        }
+      ],
+      "policies": {
+        "baseline": {
+          "final_both": 3,
+          "recovered": 0,
+          "missed_opportunities": 9,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 8,
+          "recovered": 5,
+          "missed_opportunities": 4,
+          "extra_requests": 5,
+          "redundant": 0,
+          "extra_original_bytes": 179049
+        },
+        "table_column": {
+          "final_both": 12,
+          "recovered": 9,
+          "missed_opportunities": 0,
+          "extra_requests": 12,
+          "redundant": 3,
+          "extra_original_bytes": 446687
+        },
+        "always_original": {
+          "final_both": 12,
+          "recovered": 9,
+          "missed_opportunities": 0,
+          "extra_requests": 12,
+          "redundant": 3,
+          "extra_original_bytes": 446687
+        },
+        "oracle": {
+          "final_both": 12,
+          "recovered": 9,
+          "missed_opportunities": 0,
+          "extra_requests": 9,
+          "redundant": 0,
+          "extra_original_bytes": 341230
+        },
+        "error_as_keep": {
+          "final_both": 12,
+          "recovered": 9,
+          "missed_opportunities": 0,
+          "extra_requests": 12,
+          "redundant": 3,
+          "extra_original_bytes": 446687
+        }
+      }
+    },
+    "storage": {
+      "n": 12,
+      "initial_both": 4,
+      "opportunities": 8,
+      "ocr_errors": 0,
+      "limited_evidence": false,
+      "newly_recovered": 4,
+      "newly_redundant": 4,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 8
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 4
+        }
+      },
+      "coverage_discordances": [
+        {
+          "id": "q009",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q026",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q027",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q033",
+          "direction": "incomplete_to_complete"
+        }
+      ],
+      "policies": {
+        "baseline": {
+          "final_both": 4,
+          "recovered": 0,
+          "missed_opportunities": 8,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 8,
+          "recovered": 4,
+          "missed_opportunities": 4,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145373
+        },
+        "table_column": {
+          "final_both": 12,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 12,
+          "redundant": 4,
+          "extra_original_bytes": 451773
+        },
+        "always_original": {
+          "final_both": 12,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 12,
+          "redundant": 4,
+          "extra_original_bytes": 451773
+        },
+        "oracle": {
+          "final_both": 12,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 8,
+          "redundant": 0,
+          "extra_original_bytes": 307946
+        },
+        "error_as_keep": {
+          "final_both": 12,
+          "recovered": 8,
+          "missed_opportunities": 0,
+          "extra_requests": 12,
+          "redundant": 4,
+          "extra_original_bytes": 451773
+        }
+      }
+    }
+  },
+  "by_stratum_layout": {
+    "plain/dispatch": {
+      "n": 4,
+      "initial_both": 3,
+      "opportunities": 1,
+      "ocr_errors": 0,
+      "limited_evidence": true,
+      "newly_recovered": 0,
+      "newly_redundant": 3,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 3
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 1
+        }
+      },
+      "coverage_discordances": [],
+      "policies": {
+        "baseline": {
+          "final_both": 3,
+          "recovered": 0,
+          "missed_opportunities": 1,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 4,
+          "recovered": 1,
+          "missed_opportunities": 0,
+          "extra_requests": 1,
+          "redundant": 0,
+          "extra_original_bytes": 33730
+        },
+        "table_column": {
+          "final_both": 4,
+          "recovered": 1,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 3,
+          "extra_original_bytes": 139187
+        },
+        "always_original": {
+          "final_both": 4,
+          "recovered": 1,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 3,
+          "extra_original_bytes": 139187
+        },
+        "oracle": {
+          "final_both": 4,
+          "recovered": 1,
+          "missed_opportunities": 0,
+          "extra_requests": 1,
+          "redundant": 0,
+          "extra_original_bytes": 33730
+        },
+        "error_as_keep": {
+          "final_both": 4,
+          "recovered": 1,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 3,
+          "extra_original_bytes": 139187
+        }
+      }
+    },
+    "plain/storage": {
+      "n": 4,
+      "initial_both": 4,
+      "opportunities": 0,
+      "ocr_errors": 0,
+      "limited_evidence": true,
+      "newly_recovered": 0,
+      "newly_redundant": 4,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 4
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 0
+        }
+      },
+      "coverage_discordances": [],
+      "policies": {
+        "baseline": {
+          "final_both": 4,
+          "recovered": 0,
+          "missed_opportunities": 0,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 4,
+          "recovered": 0,
+          "missed_opportunities": 0,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "table_column": {
+          "final_both": 4,
+          "recovered": 0,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 4,
+          "extra_original_bytes": 143827
+        },
+        "always_original": {
+          "final_both": 4,
+          "recovered": 0,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 4,
+          "extra_original_bytes": 143827
+        },
+        "oracle": {
+          "final_both": 4,
+          "recovered": 0,
+          "missed_opportunities": 0,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "error_as_keep": {
+          "final_both": 4,
+          "recovered": 0,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 4,
+          "extra_original_bytes": 143827
+        }
+      }
+    },
+    "label_only/dispatch": {
+      "n": 4,
+      "initial_both": 0,
+      "opportunities": 4,
+      "ocr_errors": 0,
+      "limited_evidence": false,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 4
+        }
+      },
+      "coverage_discordances": [],
+      "policies": {
+        "baseline": {
+          "final_both": 0,
+          "recovered": 0,
+          "missed_opportunities": 4,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145319
+        },
+        "table_column": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145319
+        },
+        "always_original": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145319
+        },
+        "oracle": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145319
+        },
+        "error_as_keep": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145319
+        }
+      }
+    },
+    "label_only/storage": {
+      "n": 4,
+      "initial_both": 0,
+      "opportunities": 4,
+      "ocr_errors": 0,
+      "limited_evidence": false,
+      "newly_recovered": 0,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 0
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 4
+        }
+      },
+      "coverage_discordances": [],
+      "policies": {
+        "baseline": {
+          "final_both": 0,
+          "recovered": 0,
+          "missed_opportunities": 4,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145373
+        },
+        "table_column": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145373
+        },
+        "always_original": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145373
+        },
+        "oracle": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145373
+        },
+        "error_as_keep": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 145373
+        }
+      }
+    },
+    "numeric_decoy/dispatch": {
+      "n": 4,
+      "initial_both": 0,
+      "opportunities": 4,
+      "ocr_errors": 0,
+      "limited_evidence": false,
+      "newly_recovered": 4,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 4
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 0
+        }
+      },
+      "coverage_discordances": [
+        {
+          "id": "q018",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q020",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q029",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q031",
+          "direction": "incomplete_to_complete"
+        }
+      ],
+      "policies": {
+        "baseline": {
+          "final_both": 0,
+          "recovered": 0,
+          "missed_opportunities": 4,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 0,
+          "recovered": 0,
+          "missed_opportunities": 4,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "table_column": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 162181
+        },
+        "always_original": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 162181
+        },
+        "oracle": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 162181
+        },
+        "error_as_keep": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 162181
+        }
+      }
+    },
+    "numeric_decoy/storage": {
+      "n": 4,
+      "initial_both": 0,
+      "opportunities": 4,
+      "ocr_errors": 0,
+      "limited_evidence": false,
+      "newly_recovered": 4,
+      "newly_redundant": 0,
+      "action_transitions": {
+        "keep": {
+          "keep": 0,
+          "fallback": 4
+        },
+        "fallback": {
+          "keep": 0,
+          "fallback": 0
+        }
+      },
+      "coverage_discordances": [
+        {
+          "id": "q009",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q026",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q027",
+          "direction": "incomplete_to_complete"
+        },
+        {
+          "id": "q033",
+          "direction": "incomplete_to_complete"
+        }
+      ],
+      "policies": {
+        "baseline": {
+          "final_both": 0,
+          "recovered": 0,
+          "missed_opportunities": 4,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "neighbor": {
+          "final_both": 0,
+          "recovered": 0,
+          "missed_opportunities": 4,
+          "extra_requests": 0,
+          "redundant": 0,
+          "extra_original_bytes": 0
+        },
+        "table_column": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 162573
+        },
+        "always_original": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 162573
+        },
+        "oracle": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 162573
+        },
+        "error_as_keep": {
+          "final_both": 4,
+          "recovered": 4,
+          "missed_opportunities": 0,
+          "extra_requests": 4,
+          "redundant": 0,
+          "extra_original_bytes": 162573
+        }
+      }
+    }
+  }
+}
