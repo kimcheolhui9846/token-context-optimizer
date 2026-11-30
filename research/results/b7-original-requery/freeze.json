@@ -1,0 +1,24 @@
+{
+  "corpusCommit": "4bb1711614e59b8344cbeaa409ecb04fb82e1c89",
+  "productCommit": "976c403d30650b1aee1e16aa9db297d2ccfdc9ea",
+  "manifestSha256": "ef268d8118adacd20439a6f5515a26b2b1ededa97b9cc9ba1876540188297582",
+  "ledgerSha256": "d9108b52c92ecf438df33909151bca495a12207fb0f01df9ca3e3cb2c3527011",
+  "viewsSha256": "a72d141463524ead0ba4f729d892233a2d6c5c6ace7782525df3dfddf3e7173e",
+  "hostedSha256": "eae52fbd2cd3c7da2456b7e47822a68631a4ecd957767cf1c9343643ae5f1b56",
+  "sourceSha256LF": {
+    "tools/b7-hosted.mjs": "eae52fbd2cd3c7da2456b7e47822a68631a4ecd957767cf1c9343643ae5f1b56",
+    "tools/b7-view-prepare.mjs": "d61bf8daa74140ca06598f512f69e6e44de451cc236035ebeea26b0f05fc93b1",
+    "tools/b7-verify.py": "27ecee4fb7735cf4076e99e02bfa56cc2cf33402b75ccd14df1f2877bb1f4df6",
+    "src/selector.mjs": "a489824ffdffe2df115c8211698d8bf5996bddde250f4e188550f82b87b77db9"
+  },
+  "plannedCalls": 144,
+  "perModelCalls": 72,
+  "broadRequeries": 24,
+  "capMicroUSD": 500000,
+  "lifetimeReservationMicroUSD": 457200,
+  "estimateNanoUSD": {
+    "openai": 171780000,
+    "anthropic": 69671000
+  },
+  "scope": "24 generated English documents; 48 first answers and conditional original requery per model"
+}
