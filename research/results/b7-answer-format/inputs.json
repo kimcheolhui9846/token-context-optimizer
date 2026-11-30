@@ -1,0 +1,18 @@
+{
+  "parent": "c09e10aa3d1f822ca482cc26e13da9e973f98bf4",
+  "rubricSha256LF": "17108dd18969fc86f04a4e0ad941fd1caef8c6ffea1c365aae3e010ee9c06f88",
+  "filesSha256LF": {
+    "research/results/b7-advanced-readers/claude-fable-5-2-journal.jsonl": "475718d87aec05383bfc3fb124fe75fdd066565154eec3e91dcceee6e85d09ff",
+    "research/results/b7-advanced-readers/claude-fable-5-2-scored.json": "1939b94b52539486d0cb489797e25733c8be1a2334b3767deeeab47fe666b489",
+    "research/results/b7-advanced-readers/claude-opus-5-5-journal.jsonl": "43e2885405ac60fd274eceb3690be5278143af4c03ba24fd24d252d92bc179de",
+    "research/results/b7-advanced-readers/claude-opus-5-5-scored.json": "faba7dc6c37ae5cdb30d613f4983eafd0abeda50dbbb38bf96770992098ac70f",
+    "research/results/b7-original-requery/anthropic-scored.json": "31cb13046e72b1328d37e0a5e79c007048ef6c3faf35a58ebfb2f18c735676a6",
+    "research/results/b7-original-requery/journal.jsonl": "0f4b269af363a78dd0e7b0310328a6c930d601b5b9064710f1413c89c08aec54",
+    "research/results/b7-original-requery/ledger-gold.json": "d9108b52c92ecf438df33909151bca495a12207fb0f01df9ca3e3cb2c3527011",
+    "research/results/b7-original-requery/manifest.json": "ef268d8118adacd20439a6f5515a26b2b1ededa97b9cc9ba1876540188297582",
+    "research/results/b7-original-requery/openai-scored.json": "d408a41be712013e1f94eaa79691fe30099ea7e5731b7d607e06e504602db711",
+    "research/results/b7-original-requery/views.jsonl": "a72d141463524ead0ba4f729d892233a2d6c5c6ace7782525df3dfddf3e7173e",
+    "research/tools/b7-advanced-score.py": "c92db0b9e178949a3150173ba7d662726f4c670ba337aec3eeb2a129c931a062",
+    "research/tools/b7-verify.py": "27ecee4fb7735cf4076e99e02bfa56cc2cf33402b75ccd14df1f2877bb1f4df6"
+  }
+}
