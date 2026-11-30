@@ -1,0 +1,50 @@
+{
+  "protocolCommit": "5915556b3e802a47dfeac68847eb6febbcb89061",
+  "implementationCommit": "76b9a353b89efc04889b8dbd5e9799be7fc52804",
+  "corpusCommit": "fd50bf386c15df11acc8468a9e439541ceb54d79",
+  "manifestBytesSha256": "5f40bfd7e709b0f0dec28cff20483a70625492941c66144de793b1c661f6af78",
+  "ledgerBytesSha256": "c43c0484fc874dce9d54dc264c2fafa54df71cef34e737bcb40c839fb4ddddfd",
+  "imageHashes": {
+    "images/p01.png": "a2765df8f9151cbbabf9427a39405bcf9eac77db3d2b6ac6a4a13d2698ad5f70",
+    "images/p02.png": "0ce6aeccbc854d16e8b8ad5fd8dddb7ebb6432e0260bfdc43f438e961e4ea25d",
+    "images/p03.png": "a60dd4dfe23fed6d9356f210df6680bdcfd0228f9dbae6d4f362bcc80811ea6f",
+    "images/p04.png": "462b914505f4dca55cf35793e07f40c1b6d637db79cf15a3731ab040178f7cda",
+    "images/p05.png": "520791aea549eae7abf87847757be9598065e15d8d2d7efd1db2717e4badfedd",
+    "images/p06.png": "99a4f1639087cc1114817633f16da51f327ae4198b8d401d32f3514b93988030",
+    "images/p07.png": "47b309571a25590affb140dacb3ebe2105e1b968d2e08e601ef1a8ead7a6da19",
+    "images/p08.png": "15c1366f53b078930738b57d38bb4eae2f5264beeafd1dba3c472a1d6df63d3b",
+    "images/p09.png": "1a0d4fce2fa3873cbdf1491b3f9f08e8764ff267257ed6959a4a5a6dac5770b1",
+    "images/p10.png": "3a5e487fe045a62ef26ceb131e3216ca674034182ee2b25f81f838ab4c292b5c",
+    "images/p11.png": "666a817a7f77fb60400045c1c49e2c3bca6b71221f45364a4a14cc6d04ca9c05",
+    "images/p12.png": "86f0f8cea6eca1ae5e5234f6c82f34e80b88cbd17bd261aeda617140a8094afd",
+    "images/p13.png": "087ca89015a4ef1f1b5256cecbd2d35635f49f67938dc18a0c25bb749a426c39",
+    "images/p14.png": "9beb1b9d68e0f712a09c9da7c303c3b1e108c959174820fa1e40875d13500b22",
+    "images/p15.png": "40c167ef4becf0e14a951e2463218eb38d6cdc34838da77807478e72aa288eea",
+    "images/p16.png": "192a328866ea7f8268f55161be112020adece760e57d26b1809739aecbb7dbda",
+    "images/p17.png": "93d2e327d8cfba329e57b807393239d2f28906543ba70c67f25e7d528fe4e086",
+    "images/p18.png": "de669414d747b3fb43fc10b7f40f66cbcbab0a30cfc8015fced76acdadc3b6b9",
+    "images/p19.png": "711a1ca9776110574e798e84e062d39354aa7088a09deb6dd51ed0b278a8d618",
+    "images/p20.png": "2921850476970a9224893568632d8d53aec6bd32c366b069190fa024339b5636",
+    "images/p21.png": "aeb384b95e1e262b6f94d068d7ffc399da7aa255c192fce93ec5be045ccc82a2",
+    "images/p22.png": "d064bfa109c83f5ea7edcef99696f050040522cd2e211f43303369c7b1392884",
+    "images/p23.png": "9f993b30392e4d16b1520ef4d184e6e6ca971f4d015fd848c7e5717adf5b7591",
+    "images/p24.png": "6613a0a3004c356320477bbd82d09c939acd798bd785706d3b7cba626e00d27d"
+  },
+  "pins": {
+    "bundleSha256": "0623ed89223f7abe671e3fc0395ffb4bd9faccc5d9715e84ed094c8aa8a64c8e",
+    "langSha256": "5dc5d8d640a212c9d6184921ba103b186f50e0fed9ee716c53e6b312b400d747",
+    "selectorSha256": "a489824ffdffe2df115c8211698d8bf5996bddde250f4e188550f82b87b77db9"
+  },
+  "fontSha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+  "pillowVersion": "12.3.0",
+  "seed": 2026113011,
+  "sourceCanonicalLfSha256": {
+    "research/test/b7-lookup-fixtures.py": "7bd05ae51c0efd9a941328704adb24137bfcc7829b8a361fa748319774b57f9d",
+    "research/test/b7-lookup-guard.test.mjs": "f896fb185858b18a78ec43aabfa2d6de37392882e0ffb9ed2d3efa0d7589bb6b",
+    "research/tools/b7-lookup-fresh.py": "101a253a5311dfddfd32cc1a2e3808dd40e3038df36ad5206f397d31b973eb47",
+    "research/tools/b7-lookup-guard.mjs": "723e667fffa80a9797c01869d9c3b2b5e93daf9534fd00d6269b0088e9fd783b",
+    "research/tools/b7-lookup-score.py": "6c04025e3d927e89c5ace2453a26e969637e14cea55a4b586d6c5c96d77e873c",
+    "research/tools/b7-view-prepare.mjs": "d61bf8daa74140ca06598f512f69e6e44de451cc236035ebeea26b0f05fc93b1",
+    "research/tools/b7-make-pages.py": "d87bb37e1d31b96944dab36d3494e9e672a8377406dd107ceebed7e2afb4491f"
+  }
+}
