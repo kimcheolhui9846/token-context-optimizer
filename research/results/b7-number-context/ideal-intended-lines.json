@@ -1,0 +1,1525 @@
+[
+  {
+    "id": "q001",
+    "pageId": "p01",
+    "sourceSha256": "dc6abbb698b152fb274a0ffa70454518492f27fbbf4f919335af21b33f4b0d1a",
+    "words": [
+      {
+        "text": "PINE",
+        "box": [
+          156,
+          160,
+          43,
+          15
+        ]
+      },
+      {
+        "text": "206",
+        "box": [
+          213,
+          160,
+          31,
+          15
+        ]
+      },
+      {
+        "text": "(purchase",
+        "box": [
+          258,
+          160,
+          87,
+          19
+        ]
+      },
+      {
+        "text": "ticket)",
+        "box": [
+          352,
+          160,
+          53,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(purchase",
+        "gap": 14,
+        "margin": 106
+      },
+      {
+        "token": "ticket)",
+        "gap": 108,
+        "margin": 12
+      }
+    ],
+    "action": "keep",
+    "reason": "no_reference_cue",
+    "windowTokens": [
+      "purchase",
+      "ticket"
+    ]
+  },
+  {
+    "id": "q003",
+    "pageId": "p02",
+    "sourceSha256": "89fe7107ff70965ecac58936c02725513fa769342f59a987e5c886bf570087e0",
+    "words": [
+      {
+        "text": "ASPEN",
+        "box": [
+          154,
+          491,
+          99,
+          22
+        ]
+      },
+      {
+        "text": "160",
+        "box": [
+          619,
+          491,
+          46,
+          22
+        ]
+      },
+      {
+        "text": "units",
+        "box": [
+          681,
+          491,
+          29,
+          11
+        ]
+      },
+      {
+        "text": "(order",
+        "box": [
+          716,
+          491,
+          38,
+          14
+        ]
+      },
+      {
+        "text": "identifier)",
+        "box": [
+          759,
+          491,
+          57,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "units",
+        "gap": 16,
+        "margin": 160
+      },
+      {
+        "token": "(order",
+        "gap": 51,
+        "margin": 125
+      },
+      {
+        "token": "identifier)",
+        "gap": 94,
+        "margin": 82
+      }
+    ],
+    "action": "keep",
+    "reason": "unit_before_reference",
+    "windowTokens": [
+      "units",
+      "order",
+      "identifier"
+    ]
+  },
+  {
+    "id": "q005",
+    "pageId": "p03",
+    "sourceSha256": "40f3e246be0948439e1e55dfe38f21542fc9c053f2bcb4c664748b94f8a7575a",
+    "words": [
+      {
+        "text": "ASPEN",
+        "box": [
+          154,
+          160,
+          65,
+          15
+        ]
+      },
+      {
+        "text": "152",
+        "box": [
+          234,
+          160,
+          30,
+          15
+        ]
+      },
+      {
+        "text": "(consignment",
+        "box": [
+          278,
+          160,
+          118,
+          19
+        ]
+      },
+      {
+        "text": "docket)",
+        "box": [
+          404,
+          160,
+          64,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(consignment",
+        "gap": 14,
+        "margin": 106
+      },
+      {
+        "token": "docket)",
+        "gap": 140,
+        "margin": -20
+      }
+    ],
+    "action": "keep",
+    "reason": "no_reference_cue",
+    "windowTokens": [
+      "consignment"
+    ]
+  },
+  {
+    "id": "q007",
+    "pageId": "p04",
+    "sourceSha256": "3664074a22118103d08d371ae572614ef96fd3d4e0ce6ecef1d2525b7a4fe9f2",
+    "words": [
+      {
+        "text": "MAPLE",
+        "box": [
+          156,
+          160,
+          64,
+          15
+        ]
+      },
+      {
+        "text": "262",
+        "box": [
+          234,
+          160,
+          31,
+          15
+        ]
+      },
+      {
+        "text": "(dispatch",
+        "box": [
+          279,
+          160,
+          79,
+          19
+        ]
+      },
+      {
+        "text": "number)",
+        "box": [
+          366,
+          160,
+          73,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(dispatch",
+        "gap": 14,
+        "margin": 106
+      },
+      {
+        "token": "number)",
+        "gap": 101,
+        "margin": 19
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "dispatch",
+      "number"
+    ]
+  },
+  {
+    "id": "q009",
+    "pageId": "p05",
+    "sourceSha256": "1c7af356e9d43c04bbe3bfc459bca9f5e492ab77c453fbaa7fe76d6ab57b0cb9",
+    "words": [
+      {
+        "text": "BIRCH",
+        "box": [
+          98,
+          160,
+          58,
+          15
+        ]
+      },
+      {
+        "text": "251",
+        "box": [
+          170,
+          160,
+          28,
+          15
+        ]
+      },
+      {
+        "text": "(shipment",
+        "box": [
+          215,
+          160,
+          86,
+          19
+        ]
+      },
+      {
+        "text": "code)",
+        "box": [
+          309,
+          160,
+          48,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(shipment",
+        "gap": 17,
+        "margin": 103
+      },
+      {
+        "token": "code)",
+        "gap": 111,
+        "margin": 9
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "shipment",
+      "code"
+    ]
+  },
+  {
+    "id": "q011",
+    "pageId": "p06",
+    "sourceSha256": "5ddbec3b8b9feb11b494d04816d539edb0db43fba3e55ab5619f0b228229f677",
+    "words": [
+      {
+        "text": "PINE",
+        "box": [
+          156,
+          160,
+          43,
+          15
+        ]
+      },
+      {
+        "text": "300",
+        "box": [
+          213,
+          160,
+          31,
+          15
+        ]
+      },
+      {
+        "text": "(freight",
+        "box": [
+          258,
+          160,
+          61,
+          19
+        ]
+      },
+      {
+        "text": "no.)",
+        "box": [
+          327,
+          160,
+          33,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(freight",
+        "gap": 14,
+        "margin": 106
+      },
+      {
+        "token": "no.)",
+        "gap": 83,
+        "margin": 37
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "freight",
+      "no"
+    ]
+  },
+  {
+    "id": "q013",
+    "pageId": "p07",
+    "sourceSha256": "134fe7f8e379a1958184e8c822fd8fe341bcd0f264bc5190736787e3691d2079",
+    "words": [
+      {
+        "text": "PINE",
+        "box": [
+          156,
+          365,
+          66,
+          22
+        ]
+      },
+      {
+        "text": "271",
+        "box": [
+          617,
+          365,
+          44,
+          22
+        ]
+      },
+      {
+        "text": "units",
+        "box": [
+          681,
+          365,
+          29,
+          11
+        ]
+      },
+      {
+        "text": "(purchase",
+        "box": [
+          716,
+          365,
+          65,
+          14
+        ]
+      },
+      {
+        "text": "ticket)",
+        "box": [
+          785,
+          365,
+          39,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "units",
+        "gap": 20,
+        "margin": 156
+      },
+      {
+        "token": "(purchase",
+        "gap": 55,
+        "margin": 121
+      },
+      {
+        "token": "ticket)",
+        "gap": 124,
+        "margin": 52
+      }
+    ],
+    "action": "keep",
+    "reason": "no_reference_cue",
+    "windowTokens": [
+      "units",
+      "purchase",
+      "ticket"
+    ]
+  },
+  {
+    "id": "q015",
+    "pageId": "p08",
+    "sourceSha256": "50a3c8ddc44083d3821d791cc7c87a160f88b03a63c1776470f39a1018eb31fb",
+    "words": [
+      {
+        "text": "ELM",
+        "box": [
+          98,
+          428,
+          58,
+          22
+        ]
+      },
+      {
+        "text": "230",
+        "box": [
+          538,
+          428,
+          48,
+          22
+        ]
+      },
+      {
+        "text": "units",
+        "box": [
+          602,
+          428,
+          29,
+          11
+        ]
+      },
+      {
+        "text": "(purchase",
+        "box": [
+          637,
+          428,
+          65,
+          14
+        ]
+      },
+      {
+        "text": "ref.)",
+        "box": [
+          707,
+          428,
+          24,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "units",
+        "gap": 16,
+        "margin": 160
+      },
+      {
+        "token": "(purchase",
+        "gap": 51,
+        "margin": 125
+      },
+      {
+        "token": "ref.)",
+        "gap": 121,
+        "margin": 55
+      }
+    ],
+    "action": "keep",
+    "reason": "unit_before_reference",
+    "windowTokens": [
+      "units",
+      "purchase",
+      "ref"
+    ]
+  },
+  {
+    "id": "q017",
+    "pageId": "p09",
+    "sourceSha256": "4290480a2bb464c4fbe0e6f3f5931ba74b32d02513b0d7edefd3fd545a27e359",
+    "words": [
+      {
+        "text": "BIRCH",
+        "box": [
+          98,
+          554,
+          89,
+          22
+        ]
+      },
+      {
+        "text": "145",
+        "box": [
+          540,
+          554,
+          46,
+          22
+        ]
+      },
+      {
+        "text": "units",
+        "box": [
+          602,
+          554,
+          29,
+          11
+        ]
+      },
+      {
+        "text": "(waybill)",
+        "box": [
+          637,
+          554,
+          52,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "units",
+        "gap": 16,
+        "margin": 160
+      },
+      {
+        "token": "(waybill)",
+        "gap": 51,
+        "margin": 125
+      }
+    ],
+    "action": "keep",
+    "reason": "no_reference_cue",
+    "windowTokens": [
+      "units",
+      "waybill"
+    ]
+  },
+  {
+    "id": "q019",
+    "pageId": "p10",
+    "sourceSha256": "1c1b7d670dea29e01aed03dd652b48d2a71afb77f922505bbe827d98ab526887",
+    "words": [
+      {
+        "text": "CEDAR",
+        "box": [
+          98,
+          302,
+          103,
+          22
+        ]
+      },
+      {
+        "text": "188",
+        "box": [
+          540,
+          302,
+          46,
+          22
+        ]
+      },
+      {
+        "text": "units",
+        "box": [
+          602,
+          302,
+          29,
+          11
+        ]
+      },
+      {
+        "text": "(purchase",
+        "box": [
+          637,
+          302,
+          65,
+          14
+        ]
+      },
+      {
+        "text": "reference)",
+        "box": [
+          707,
+          302,
+          65,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "units",
+        "gap": 16,
+        "margin": 160
+      },
+      {
+        "token": "(purchase",
+        "gap": 51,
+        "margin": 125
+      },
+      {
+        "token": "reference)",
+        "gap": 121,
+        "margin": 55
+      }
+    ],
+    "action": "keep",
+    "reason": "unit_before_reference",
+    "windowTokens": [
+      "units",
+      "purchase",
+      "reference"
+    ]
+  },
+  {
+    "id": "q021",
+    "pageId": "p11",
+    "sourceSha256": "059434e8e583a2ea46923742cb4e6edc3e68fb3c12d7f14b208cd03737f541f4",
+    "words": [
+      {
+        "text": "CEDAR",
+        "box": [
+          98,
+          554,
+          103,
+          22
+        ]
+      },
+      {
+        "text": "161",
+        "box": [
+          540,
+          554,
+          42,
+          22
+        ]
+      },
+      {
+        "text": "(order",
+        "box": [
+          602,
+          554,
+          38,
+          14
+        ]
+      },
+      {
+        "text": "ID)",
+        "box": [
+          645,
+          554,
+          18,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(order",
+        "gap": 20,
+        "margin": 156
+      },
+      {
+        "token": "ID)",
+        "gap": 63,
+        "margin": 113
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "order",
+      "id"
+    ]
+  },
+  {
+    "id": "q023",
+    "pageId": "p12",
+    "sourceSha256": "19bf8dccf7ccae9d6406cc28ea4ea9aaf22cd51e7f62b86ff31dd4b68b584402",
+    "words": [
+      {
+        "text": "ASPEN",
+        "box": [
+          154,
+          160,
+          65,
+          15
+        ]
+      },
+      {
+        "text": "208",
+        "box": [
+          233,
+          160,
+          31,
+          15
+        ]
+      },
+      {
+        "text": "(order",
+        "box": [
+          278,
+          160,
+          53,
+          19
+        ]
+      },
+      {
+        "text": "identifier)",
+        "box": [
+          338,
+          160,
+          80,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(order",
+        "gap": 14,
+        "margin": 106
+      },
+      {
+        "token": "identifier)",
+        "gap": 74,
+        "margin": 46
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "order",
+      "identifier"
+    ]
+  },
+  {
+    "id": "q025",
+    "pageId": "p13",
+    "sourceSha256": "929e080a2fc7af9a6bbb196357d094df94fba4470bcdedd5873984fc5855d6b4",
+    "words": [
+      {
+        "text": "MAPLE",
+        "box": [
+          156,
+          160,
+          64,
+          15
+        ]
+      },
+      {
+        "text": "196",
+        "box": [
+          235,
+          160,
+          30,
+          15
+        ]
+      },
+      {
+        "text": "(shipment",
+        "box": [
+          279,
+          160,
+          86,
+          19
+        ]
+      },
+      {
+        "text": "ref.)",
+        "box": [
+          373,
+          160,
+          35,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(shipment",
+        "gap": 14,
+        "margin": 106
+      },
+      {
+        "token": "ref.)",
+        "gap": 108,
+        "margin": 12
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "shipment",
+      "ref"
+    ]
+  },
+  {
+    "id": "q027",
+    "pageId": "p14",
+    "sourceSha256": "85f3d8a9bb2d6cbc818ac56c8d34bea5bbb317f052e90c15f5506c92db6944a8",
+    "words": [
+      {
+        "text": "ELM",
+        "box": [
+          98,
+          302,
+          58,
+          22
+        ]
+      },
+      {
+        "text": "284",
+        "box": [
+          538,
+          302,
+          48,
+          22
+        ]
+      },
+      {
+        "text": "(tracking",
+        "box": [
+          602,
+          302,
+          55,
+          14
+        ]
+      },
+      {
+        "text": "slip)",
+        "box": [
+          663,
+          302,
+          25,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(tracking",
+        "gap": 16,
+        "margin": 160
+      },
+      {
+        "token": "slip)",
+        "gap": 77,
+        "margin": 99
+      }
+    ],
+    "action": "keep",
+    "reason": "no_reference_cue",
+    "windowTokens": [
+      "tracking",
+      "slip"
+    ]
+  },
+  {
+    "id": "q029",
+    "pageId": "p15",
+    "sourceSha256": "8cb482f7ae8909bc554b8d6436541269bce35bf01958070e2ee60a38ae0ddd36",
+    "words": [
+      {
+        "text": "ELM",
+        "box": [
+          98,
+          160,
+          37,
+          15
+        ]
+      },
+      {
+        "text": "307",
+        "box": [
+          150,
+          160,
+          31,
+          15
+        ]
+      },
+      {
+        "text": "(purchase",
+        "box": [
+          195,
+          160,
+          87,
+          19
+        ]
+      },
+      {
+        "text": "ref.)",
+        "box": [
+          290,
+          160,
+          35,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(purchase",
+        "gap": 14,
+        "margin": 106
+      },
+      {
+        "token": "ref.)",
+        "gap": 109,
+        "margin": 11
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "purchase",
+      "ref"
+    ]
+  },
+  {
+    "id": "q031",
+    "pageId": "p16",
+    "sourceSha256": "d9d0ee9ec93fb8bf3ce4d4da0777f50970da7d9d6b1f5ea66ff9be477ce1aad0",
+    "words": [
+      {
+        "text": "ASPEN",
+        "box": [
+          154,
+          617,
+          99,
+          22
+        ]
+      },
+      {
+        "text": "189",
+        "box": [
+          619,
+          617,
+          46,
+          22
+        ]
+      },
+      {
+        "text": "(consignment",
+        "box": [
+          681,
+          617,
+          88,
+          14
+        ]
+      },
+      {
+        "text": "docket)",
+        "box": [
+          774,
+          617,
+          47,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(consignment",
+        "gap": 16,
+        "margin": 160
+      },
+      {
+        "token": "docket)",
+        "gap": 109,
+        "margin": 67
+      }
+    ],
+    "action": "keep",
+    "reason": "no_reference_cue",
+    "windowTokens": [
+      "consignment",
+      "docket"
+    ]
+  },
+  {
+    "id": "q033",
+    "pageId": "p17",
+    "sourceSha256": "ab7ecca4a2eccdcee09c5298046b589d0e360bb0304860c4693158c6f76d4a73",
+    "words": [
+      {
+        "text": "CEDAR",
+        "box": [
+          97,
+          160,
+          67,
+          15
+        ]
+      },
+      {
+        "text": "135",
+        "box": [
+          178,
+          160,
+          30,
+          15
+        ]
+      },
+      {
+        "text": "(purchase",
+        "box": [
+          222,
+          160,
+          87,
+          19
+        ]
+      },
+      {
+        "text": "reference)",
+        "box": [
+          317,
+          160,
+          90,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(purchase",
+        "gap": 14,
+        "margin": 106
+      },
+      {
+        "token": "reference)",
+        "gap": 109,
+        "margin": 11
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "purchase",
+      "reference"
+    ]
+  },
+  {
+    "id": "q035",
+    "pageId": "p18",
+    "sourceSha256": "b1627e2598183a550ce7a2e42fa61d75cb679312a6a8843bb90e204eb19a50c1",
+    "words": [
+      {
+        "text": "MAPLE",
+        "box": [
+          156,
+          617,
+          98,
+          22
+        ]
+      },
+      {
+        "text": "180",
+        "box": [
+          619,
+          617,
+          46,
+          22
+        ]
+      },
+      {
+        "text": "units",
+        "box": [
+          681,
+          617,
+          29,
+          11
+        ]
+      },
+      {
+        "text": "(shipment",
+        "box": [
+          716,
+          617,
+          64,
+          14
+        ]
+      },
+      {
+        "text": "ref.)",
+        "box": [
+          785,
+          617,
+          24,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "units",
+        "gap": 16,
+        "margin": 160
+      },
+      {
+        "token": "(shipment",
+        "gap": 51,
+        "margin": 125
+      },
+      {
+        "token": "ref.)",
+        "gap": 120,
+        "margin": 56
+      }
+    ],
+    "action": "keep",
+    "reason": "unit_before_reference",
+    "windowTokens": [
+      "units",
+      "shipment",
+      "ref"
+    ]
+  },
+  {
+    "id": "q037",
+    "pageId": "p19",
+    "sourceSha256": "e4fc1bd93efca42ad95f99bd5442240fd6ac681f455e71c6c9d5d0b4cf63ab81",
+    "words": [
+      {
+        "text": "CEDAR",
+        "box": [
+          97,
+          160,
+          67,
+          15
+        ]
+      },
+      {
+        "text": "150",
+        "box": [
+          178,
+          160,
+          30,
+          15
+        ]
+      },
+      {
+        "text": "(order",
+        "box": [
+          222,
+          160,
+          53,
+          19
+        ]
+      },
+      {
+        "text": "ID)",
+        "box": [
+          283,
+          160,
+          24,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(order",
+        "gap": 14,
+        "margin": 106
+      },
+      {
+        "token": "ID)",
+        "gap": 75,
+        "margin": 45
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "order",
+      "id"
+    ]
+  },
+  {
+    "id": "q039",
+    "pageId": "p20",
+    "sourceSha256": "3e47ca2d6da95127761ab8f71cdc6759ef0594245e24e6a2873fec21f8c420ac",
+    "words": [
+      {
+        "text": "PINE",
+        "box": [
+          156,
+          491,
+          66,
+          22
+        ]
+      },
+      {
+        "text": "319",
+        "box": [
+          618,
+          491,
+          47,
+          22
+        ]
+      },
+      {
+        "text": "(freight",
+        "box": [
+          681,
+          491,
+          44,
+          14
+        ]
+      },
+      {
+        "text": "no.)",
+        "box": [
+          730,
+          491,
+          23,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(freight",
+        "gap": 16,
+        "margin": 160
+      },
+      {
+        "token": "no.)",
+        "gap": 65,
+        "margin": 111
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "freight",
+      "no"
+    ]
+  },
+  {
+    "id": "q041",
+    "pageId": "p21",
+    "sourceSha256": "343cf3bf4e6835f791d94cb6d58adeeb4e1783978806c9977fa01d2b72266ec0",
+    "words": [
+      {
+        "text": "BIRCH",
+        "box": [
+          98,
+          428,
+          89,
+          22
+        ]
+      },
+      {
+        "text": "162",
+        "box": [
+          540,
+          428,
+          46,
+          22
+        ]
+      },
+      {
+        "text": "(shipment",
+        "box": [
+          602,
+          428,
+          64,
+          14
+        ]
+      },
+      {
+        "text": "code)",
+        "box": [
+          671,
+          428,
+          35,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(shipment",
+        "gap": 16,
+        "margin": 160
+      },
+      {
+        "token": "code)",
+        "gap": 85,
+        "margin": 91
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "shipment",
+      "code"
+    ]
+  },
+  {
+    "id": "q043",
+    "pageId": "p22",
+    "sourceSha256": "34fa7fa7a0d65c0c8be181a0294e8dcac8a6799f4f6046e082dd26acbec40d14",
+    "words": [
+      {
+        "text": "MAPLE",
+        "box": [
+          156,
+          365,
+          98,
+          22
+        ]
+      },
+      {
+        "text": "167",
+        "box": [
+          619,
+          365,
+          46,
+          22
+        ]
+      },
+      {
+        "text": "(dispatch",
+        "box": [
+          681,
+          365,
+          58,
+          14
+        ]
+      },
+      {
+        "text": "number)",
+        "box": [
+          745,
+          365,
+          53,
+          14
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(dispatch",
+        "gap": 16,
+        "margin": 160
+      },
+      {
+        "token": "number)",
+        "gap": 80,
+        "margin": 96
+      }
+    ],
+    "action": "fallback",
+    "reason": "reference_cue",
+    "windowTokens": [
+      "dispatch",
+      "number"
+    ]
+  },
+  {
+    "id": "q045",
+    "pageId": "p23",
+    "sourceSha256": "e92d085bc0dc48909c742a23c3b3d1f0e2c6cc0658bbbd75a350193748b00099",
+    "words": [
+      {
+        "text": "BIRCH",
+        "box": [
+          98,
+          160,
+          58,
+          15
+        ]
+      },
+      {
+        "text": "186",
+        "box": [
+          171,
+          160,
+          30,
+          15
+        ]
+      },
+      {
+        "text": "(waybill)",
+        "box": [
+          215,
+          160,
+          70,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(waybill)",
+        "gap": 14,
+        "margin": 106
+      }
+    ],
+    "action": "keep",
+    "reason": "no_reference_cue",
+    "windowTokens": [
+      "waybill"
+    ]
+  },
+  {
+    "id": "q047",
+    "pageId": "p24",
+    "sourceSha256": "ad1b07782a5c86e2bc1d54b5ca9e7a259f112d678a84787de12f2c39210c348c",
+    "words": [
+      {
+        "text": "ELM",
+        "box": [
+          98,
+          160,
+          37,
+          15
+        ]
+      },
+      {
+        "text": "166",
+        "box": [
+          151,
+          160,
+          30,
+          15
+        ]
+      },
+      {
+        "text": "(tracking",
+        "box": [
+          195,
+          160,
+          75,
+          19
+        ]
+      },
+      {
+        "text": "slip)",
+        "box": [
+          278,
+          160,
+          34,
+          19
+        ]
+      }
+    ],
+    "rightWordMargins": [
+      {
+        "token": "(tracking",
+        "gap": 14,
+        "margin": 106
+      },
+      {
+        "token": "slip)",
+        "gap": 97,
+        "margin": 23
+      }
+    ],
+    "action": "keep",
+    "reason": "no_reference_cue",
+    "windowTokens": [
+      "tracking",
+      "slip"
+    ]
+  }
+]
