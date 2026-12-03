@@ -15,7 +15,7 @@
 | 3배 확대 행, PSM 6 | 12 | 4 | 1 | 0/1 | 8 → 8 | 0 B |
 | 같은 확대 행, PSM 7 | 12 | 4 | 1 | 0/1 | 8 → 8 | 0 B |
 
-실제 JPEG에서는 고위험 4건 모두 지점과 수량을 온전히 볼 수 없었다. 12건의 실제 JPEG에서 OCR 단어·좌표와 두 규칙의 판정은 #184 기록과 모두 일치했다. JPEG와 원래 크기의 행은 자른 위치와 인코딩이 함께 달라서 두 요인의 효과를 분리할 수 없다.
+실제 JPEG에서는 고위험 4건 모두 지점과 수량을 온전히 볼 수 없었다. q019의 실제 JPEG에는 인쇄된 단위 `units`가 모두 보였고, 뒤의 표지는 일부만 보였다. 관측표에서 문구 전체의 포함 여부와 OCR 단위 정렬 여부를 확인할 수 있다. 단위 글자만의 포함 여부는 원본 좌표로 확인한다. 12건의 실제 JPEG에서 OCR 단어·좌표와 두 규칙의 판정은 #184 기록과 모두 일치했다. JPEG와 원래 크기의 행은 자른 위치와 인코딩이 함께 달라서 두 요인의 효과를 분리할 수 없다.
 
 ## 주 분석에서 오경보가 발생한 세 문서
 
@@ -60,8 +60,12 @@
 python -B research/tools/b7-visible-score.py --prior research/results/b7-number-context --bundle research/results/b7-visible-quantity/bundle --trace research/results/b7-visible-quantity/decisions.jsonl --out b7-visible-rescore
 ```
 
-OCR까지 재실행하려면 [고정한 버전](freeze.json)의 로컬 연구 의존성과 SHA-256이 일치하는 `eng.traineddata`가 필요하다. 아래의 `LANG_DIR`는 해당 파일이 있는 폴더 경로로 바꾼다.
+공식 실행은 입력 37개, 설치 자산 17개와 영어 모델을 OCR 전에 외부 캡처 스크립트에서 대조했다. 아래 명령은 그 검사를 재현하고 Node 버전, 정규화한 판정 코드·잠금 파일, 두 공식 실행 로그에 공통으로 남은 [런타임 파일 해시 35개](runtime-files.json)도 확인한다. 추가 해시는 재실행을 위해 원래 로그에서 추출했다. 대조에 실패하면 OCR을 시작하기 전에 종료한다. 검사가 끝나면 봉인된 실행기에 번들·언어 폴더·출력 경로만 전달한다.
+
+OCR까지 재실행하려면 Python 3.12 이상과 [고정한 버전](freeze.json)의 로컬 연구 의존성과 SHA-256이 일치하는 `eng.traineddata`가 필요하다. 아래의 `LANG_DIR`는 해당 파일이 있는 폴더 경로로 바꾼다.
 
 ```sh
-node research/tools/b7-visible-ocr.mjs --bundle research/results/b7-visible-quantity/bundle --lang-dir LANG_DIR --out b7-visible-rerun.jsonl
+python -B research/tools/b7-visible-replay.py --bundle research/results/b7-visible-quantity/bundle --lang-dir LANG_DIR --out b7-visible-rerun.jsonl
 ```
+
+실행기의 워커 초기화가 시간 제한을 넘긴 뒤 늦게 끝나면 해당 워커는 배치 프로세스가 종료될 때까지 남을 수 있다. 두 공식 실행의 OCR 오류는 0건이었다.

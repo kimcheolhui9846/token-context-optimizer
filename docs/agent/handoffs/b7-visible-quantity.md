@@ -6,3 +6,5 @@
 - 설계 검토 claude-opus-5-5, 최초 CHANGES REQUIRED(major 7), 수정 계획 PASS. 분담은 Sol의 행 준비기, claude-sonnet-5-5의 OCR 실행기, 주 세션의 독립 채점·보고였다.
 - 대상 검증은 Python 이미지 10개, 채점 4개, Node OCR 9개가 통과했다. Draft 전 검증 9단계 통과. 연구 232개 통과, 제품 4,640개 통과·5개 건너뜀.
 - 마일스톤 claude-opus-5-5 PASS (blocker 0, major 0, minor 2, note 3). 고위험 결과에 조건을 명시하고 다른 세 문서의 설명을 표 밖으로 옮겼다.
+- Astra xhigh 8개 작업에서 사례·좌표·16개 그룹의 비용을 대조하고, 공개 OCR 명령의 사전 해시 검사 누락을 확인했다. 원래 실행기·판정·점수를 보존하고 [재현 검증기](../../../research/tools/b7-visible-replay.py)를 추가했다. 변조·누락 등 10개 회귀 테스트와 실제 OCR 48건의 바이트 일치 검증을 통과했다. 수정분 Opus 5.5 독립 재검토 PASS.
+- 원래 실행기의 초기화 시간 초과 뒤 워커가 배치 종료까지 남을 수 있다. 공식 두 실행의 OCR 오류는 0건이다.
