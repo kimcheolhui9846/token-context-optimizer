@@ -1,0 +1,23 @@
+{
+  "sealCommit": "c0895b7faf937ca7fab41b673cd332ca26049480",
+  "runs": [
+    {
+      "run": 1,
+      "rawSha256": "80527eb9f42ddd17c31f4c6a8e738e4bbe584a6b8cdd1018c8e2ec806f7ef181",
+      "elapsedSeconds": 16.703,
+      "jpegWarnings": 0
+    },
+    {
+      "run": 2,
+      "rawSha256": "80527eb9f42ddd17c31f4c6a8e738e4bbe584a6b8cdd1018c8e2ec806f7ef181",
+      "elapsedSeconds": 16.656,
+      "jpegWarnings": 0
+    }
+  ],
+  "byteIdentical": true,
+  "differenceCases": [],
+  "outboundAttemptCount": 0,
+  "externalReaderCalls": 0,
+  "actualSecondStageRequests": 0,
+  "naturalMismatchIds": []
+}
