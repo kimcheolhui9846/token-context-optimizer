@@ -141,16 +141,17 @@ export function createOcr(createWorker, langPath, timeoutMs = LIMITS.ocrMs) {
     ensure(psm === 6 || psm === 7, 'psm_invalid');
     let fail;
     const failure = new Promise((_, reject) => { fail = reject; });
+    // createWorker can report an error and throw before the race is installed.
+    void failure.catch(() => {});
     const timer = setTimeout(() => fail(new Error('ocr_timeout')), timeoutMs);
+    let initialization;
     let worker;
     try {
-      worker = await Promise.race([
-        createWorker('eng', 1, {
-          langPath, gzip: false, cacheMethod: 'none',
-          errorHandler: () => fail(new Error('ocr_worker_failed')),
-        }),
-        failure,
-      ]);
+      initialization = Promise.resolve(createWorker('eng', 1, {
+        langPath, gzip: false, cacheMethod: 'none',
+        errorHandler: () => fail(new Error('ocr_worker_failed')),
+      }));
+      worker = await Promise.race([initialization, failure]);
       if (psm === 7) {
         await Promise.race([worker.setParameters({ tessedit_pageseg_mode: '7' }), failure]);
       }
@@ -158,7 +159,12 @@ export function createOcr(createWorker, langPath, timeoutMs = LIMITS.ocrMs) {
       return data;
     } finally {
       clearTimeout(timer);
-      await worker?.terminate();
+      if (worker) {
+        await worker.terminate();
+      } else if (initialization) {
+        // Release a late worker without delaying the caller's failure.
+        void initialization.then((lateWorker) => lateWorker.terminate()).catch(() => {});
+      }
     }
   };
 }

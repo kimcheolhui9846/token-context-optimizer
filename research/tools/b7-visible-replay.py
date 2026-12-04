@@ -12,10 +12,11 @@ import sys
 
 RESULTS = Path("research/results/b7-visible-quantity")
 RUNNER = Path("research/tools/b7-visible-ocr.mjs")
-# freeze.json and the runner are from seal commit c0895b7. runtime-files.json
+# freeze.json is from seal commit c0895b7. runtime-files.json
 # contains the module hashes recorded identically by both original OCR runs.
 FREEZE_SHA = "5f331b3f1aa0ed080bfe28732a37f376a20d5fe48bcd7a9f93d7d41b172c9b74"
-RUNNER_LF_SHA = "00abca16c4e55a7a54446808d1902b4c8e3a8b5bae768294ea477badb901a187"
+# Pin the runner with the late-initialization cleanup fix.
+RUNNER_LF_SHA = "d2499e5e182bfcd2581a9a3ce2c74943c0adf160a1fd735e17cb352af0b4dc32"
 RUNTIME_SHA = "748c12ffc67dfbef390498f4b72552ed5cb600d3d97758c95adc3b9f58e734b2"
 
 

@@ -230,6 +230,83 @@ test('each view gets one worker and only PSM 7 sets a parameter', async () => {
   ]);
 });
 
+const drain = () => new Promise((resolve) => setImmediate(resolve));
+const spyWorker = (t, terminate = async () => {}) => ({
+  setParameters: t.mock.fn(async () => {}),
+  recognize: t.mock.fn(async () => ({ data: {} })),
+  terminate: t.mock.fn(terminate),
+});
+const expectCalls = (worker, terminates, recognizes = 0) => {
+  assert.equal(worker.terminate.mock.callCount(), terminates);
+  assert.equal(worker.recognize.mock.callCount(), recognizes);
+  assert.equal(worker.setParameters.mock.callCount(), 0);
+};
+const input = Buffer.from('a');
+
+for (const [name, terminate] of [
+  ['normal', async () => {}],
+  ['sync throw', () => { throw new Error('terminate sync'); }],
+  ['async rejection', async () => { throw new Error('terminate async'); }],
+]) {
+  test(`B7 OCR: worker fulfilled after init timeout is terminated once (${name})`, async (t) => {
+    const init = Promise.withResolvers();
+    const worker = spyWorker(t, terminate);
+    const ocr = createOcr(() => init.promise, 'lang', 1);
+    await assert.rejects(ocr(input, { psm: 7 }), /ocr_timeout/);
+    init.resolve(worker);
+    await drain();
+    expectCalls(worker, 1);
+  });
+}
+
+test('B7 OCR: early errorHandler then fulfilled worker is cleaned up once, late cleanup rejection handled', async (t) => {
+  const init = Promise.withResolvers();
+  const worker = spyWorker(t, async () => { throw new Error('late cleanup'); });
+  const ocr = createOcr((_language, _oem, options) => {
+    options.errorHandler();
+    return init.promise;
+  }, 'lang', 1000);
+  await assert.rejects(ocr(input, { psm: 7 }), /ocr_worker_failed/);
+  init.resolve(worker);
+  await drain();
+  expectCalls(worker, 1);
+});
+
+test('a late initialization rejection is handled after the deadline', async () => {
+  const init = Promise.withResolvers();
+  const ocr = createOcr(() => init.promise, 'lang', 1);
+  await assert.rejects(ocr(input, { psm: 6 }), /ocr_timeout/);
+  init.reject(new Error('init failed late'));
+  await drain();
+});
+
+test('a synchronous initialization throw after an error callback preserves the thrown error', async () => {
+  const failure = new Error('synchronous initialization failure');
+  const ocr = createOcr((_language, _oem, options) => {
+    options.errorHandler();
+    throw failure;
+  }, 'lang');
+  await assert.rejects(ocr(input, { psm: 6 }), (error) => error === failure);
+  await drain();
+});
+
+test('B7 OCR: acquired worker that times out in recognize is terminated exactly once', async (t) => {
+  const worker = spyWorker(t);
+  worker.recognize = t.mock.fn(() => new Promise(() => {}));
+  const ocr = createOcr(async () => worker, 'lang', 1);
+  await assert.rejects(ocr(input, { psm: 6 }), /ocr_timeout/);
+  await drain();
+  expectCalls(worker, 1, 1);
+});
+
+test('an acquired worker still surfaces its termination failure', async (t) => {
+  const failure = new Error('termination failed');
+  const worker = spyWorker(t, async () => { throw failure; });
+  const ocr = createOcr(async () => worker, 'lang');
+  await assert.rejects(ocr(input, { psm: 6 }), (error) => error === failure);
+  expectCalls(worker, 1, 1);
+});
+
 test('installed OCR assets are present and hashed', async () => {
   const { node, files } = await runtimeAssets();
   assert.equal(node, process.version);
