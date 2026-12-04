@@ -60,7 +60,7 @@
 python -B research/tools/b7-visible-score.py --prior research/results/b7-number-context --bundle research/results/b7-visible-quantity/bundle --trace research/results/b7-visible-quantity/decisions.jsonl --out b7-visible-rescore
 ```
 
-공식 실행은 입력 37개, 설치 자산 17개와 영어 모델을 OCR 전에 외부 캡처 스크립트에서 대조했다. 아래 명령은 그 검사를 재현하고 Node 버전, 정규화한 판정 코드·잠금 파일, 두 공식 실행 로그에 공통으로 남은 [런타임 파일 해시 35개](runtime-files.json)도 확인한다. 추가 해시는 재실행을 위해 원래 로그에서 추출했다. 대조에 실패하면 OCR을 시작하기 전에 종료한다. 검사가 끝나면 봉인된 실행기에 번들·언어 폴더·출력 경로만 전달한다.
+공식 실행은 입력 37개, 설치 자산 17개와 영어 모델을 OCR 전에 외부 캡처 스크립트에서 대조했다. 아래 명령은 그 검사를 재현하고 Node 버전, 정규화한 판정 코드·잠금 파일, 두 공식 실행 로그에 공통으로 남은 [런타임 파일 해시 35개](runtime-files.json)도 확인한다. 추가 해시는 재실행을 위해 원래 로그에서 추출했다. 대조에 실패하면 OCR을 시작하기 전에 종료한다. 검사가 끝나면 해시를 확인한 실행기에 번들·언어 폴더·출력 경로만 전달한다.
 
 OCR까지 재실행하려면 Python 3.12 이상과 [고정한 버전](freeze.json)의 로컬 연구 의존성과 SHA-256이 일치하는 `eng.traineddata`가 필요하다. 아래의 `LANG_DIR`는 해당 파일이 있는 폴더 경로로 바꾼다.
 
@@ -68,4 +68,4 @@ OCR까지 재실행하려면 Python 3.12 이상과 [고정한 버전](freeze.jso
 python -B research/tools/b7-visible-replay.py --bundle research/results/b7-visible-quantity/bundle --lang-dir LANG_DIR --out b7-visible-rerun.jsonl
 ```
 
-실행기의 워커 초기화가 시간 제한을 넘긴 뒤 늦게 끝나면 해당 워커는 배치 프로세스가 종료될 때까지 남을 수 있다. 두 공식 실행의 OCR 오류는 0건이었다.
+공식 두 실행의 OCR 오류는 0건이었다. 현재 실행기는 초기화 시간 초과 후에 준비된 워커를 한 번 종료한다. 역사적 실행기는 커밋 `56e2e7a1b2521a549c77117114e4b4595d6c5e8c`에서 같은 재현 명령으로 실행할 수 있다. 당시 실행기의 LF 기준 SHA-256은 `00abca16c4e55a7a54446808d1902b4c8e3a8b5bae768294ea477badb901a187`이며, 현재 실행기의 해시는 재현 검증기 `RUNNER_LF_SHA`에서 확인할 수 있다.
