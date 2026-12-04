@@ -1,0 +1,3814 @@
+{
+  "status": "complete",
+  "input_sha256": {
+    "gold": "bff3ae0002c8bcc6beb636d03dc7cf26e12e78ae881d0853c3e5720e0a69a04f",
+    "manifest": "096db4f7e0e37612e000e724281319c43e067cc9733e4a8c16966f25963d5b0d",
+    "views": "a51cb28d16493ba0c92571b58aa3ce72d615aca51ffba26d05f41d35b8b3bd70",
+    "neighbor": "5accdb5e4c9e66c9867b51912e4bf7292749d4c28b4de21f573046d3b18b5612",
+    "context": "1e42a29aa4999398cec7d161a5172050a2b63eec9930d25608553298a43e9760"
+  },
+  "global_issues": [],
+  "invalid_ids": [],
+  "technical_failure_ids": [],
+  "ocr_error_ids": [],
+  "realized_original_reader_sends": 0,
+  "total": {
+    "n": 24,
+    "ids": [
+      "q001",
+      "q003",
+      "q005",
+      "q007",
+      "q009",
+      "q011",
+      "q013",
+      "q015",
+      "q017",
+      "q019",
+      "q021",
+      "q023",
+      "q025",
+      "q027",
+      "q029",
+      "q031",
+      "q033",
+      "q035",
+      "q037",
+      "q039",
+      "q041",
+      "q043",
+      "q045",
+      "q047"
+    ],
+    "counts": {
+      "valid": 24,
+      "incomplete": 0,
+      "invalid": 0
+    },
+    "ocr_errors": 0,
+    "technical_failures": 0,
+    "initial_evidence": {
+      "numerator": 18,
+      "denominator": 24,
+      "fraction": 0.75
+    },
+    "eligible_crops": {
+      "numerator": 18,
+      "denominator": 24,
+      "fraction": 0.75
+    },
+    "opportunity_classes": {
+      "first_original": 0,
+      "inadequate_crop": 6,
+      "adequate_crop_baseline_request": 3,
+      "adequate_crop_baseline_keep": 15
+    },
+    "opportunities": {
+      "adequate_crop_baseline_keep": {
+        "numerator": 0,
+        "denominator": 15,
+        "fraction": 0.0,
+        "outcome": "newly_redundant",
+        "ids": [
+          "q003",
+          "q005",
+          "q007",
+          "q009",
+          "q011",
+          "q013",
+          "q015",
+          "q023",
+          "q029",
+          "q033",
+          "q035",
+          "q039",
+          "q041",
+          "q043",
+          "q045"
+        ],
+        "no_opportunity": {
+          "first_original": 0,
+          "inadequate_crop": 6,
+          "baseline_request": 3
+        }
+      },
+      "inadequate_crop_baseline_keep": {
+        "numerator": 0,
+        "denominator": 6,
+        "fraction": 0.0,
+        "outcome": "newly_recovered",
+        "ids": [
+          "q001",
+          "q017",
+          "q019",
+          "q031",
+          "q037",
+          "q047"
+        ],
+        "no_opportunity": {
+          "first_original": 0,
+          "adequate_crop": 18,
+          "baseline_request": 0
+        }
+      }
+    },
+    "transitions": {
+      "keep/keep": {
+        "adequate": 15,
+        "inadequate": 6
+      },
+      "keep/request": {
+        "adequate": 0,
+        "inadequate": 0
+      },
+      "request/request": {
+        "adequate": 3,
+        "inadequate": 0
+      },
+      "request/keep": {
+        "adequate": 0,
+        "inadequate": 0
+      }
+    },
+    "policies": {
+      "#182": {
+        "projected_terminal_evidence": 18,
+        "false_keeps": 6,
+        "requests": 3,
+        "redundant_requests": 3,
+        "recoveries": 0,
+        "projected_original_bytes": 139228,
+        "projected_coverage": {
+          "numerator": 18,
+          "denominator": 24,
+          "fraction": 0.75
+        }
+      },
+      "#184": {
+        "projected_terminal_evidence": 18,
+        "false_keeps": 6,
+        "requests": 3,
+        "redundant_requests": 3,
+        "recoveries": 0,
+        "projected_original_bytes": 139228,
+        "projected_coverage": {
+          "numerator": 18,
+          "denominator": 24,
+          "fraction": 0.75
+        }
+      }
+    }
+  },
+  "by_id": {
+    "q001": {
+      "n": 1,
+      "ids": [
+        "q001"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "eligible_crops": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 1,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 0
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_redundant",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 1,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_recovered",
+          "ids": [
+            "q001"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 0,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 0,
+          "inadequate": 1
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    "q003": {
+      "n": 1,
+      "ids": [
+        "q003"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q003"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q005": {
+      "n": 1,
+      "ids": [
+        "q005"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q005"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q007": {
+      "n": 1,
+      "ids": [
+        "q007"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q007"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q009": {
+      "n": 1,
+      "ids": [
+        "q009"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q009"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q011": {
+      "n": 1,
+      "ids": [
+        "q011"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q011"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q013": {
+      "n": 1,
+      "ids": [
+        "q013"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q013"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q015": {
+      "n": 1,
+      "ids": [
+        "q015"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q015"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q017": {
+      "n": 1,
+      "ids": [
+        "q017"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "eligible_crops": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 1,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 0
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_redundant",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 1,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_recovered",
+          "ids": [
+            "q017"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 0,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 0,
+          "inadequate": 1
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    "q019": {
+      "n": 1,
+      "ids": [
+        "q019"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "eligible_crops": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 1,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 0
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_redundant",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 1,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_recovered",
+          "ids": [
+            "q019"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 0,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 0,
+          "inadequate": 1
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    "q021": {
+      "n": 1,
+      "ids": [
+        "q021"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 1,
+        "adequate_crop_baseline_keep": 0
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_redundant",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 1
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 47360,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 47360,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q023": {
+      "n": 1,
+      "ids": [
+        "q023"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q023"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q025": {
+      "n": 1,
+      "ids": [
+        "q025"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 1,
+        "adequate_crop_baseline_keep": 0
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_redundant",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 1
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 48040,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 48040,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q027": {
+      "n": 1,
+      "ids": [
+        "q027"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 1,
+        "adequate_crop_baseline_keep": 0
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_redundant",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 1
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 43828,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 43828,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q029": {
+      "n": 1,
+      "ids": [
+        "q029"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q029"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q031": {
+      "n": 1,
+      "ids": [
+        "q031"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "eligible_crops": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 1,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 0
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_redundant",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 1,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_recovered",
+          "ids": [
+            "q031"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 0,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 0,
+          "inadequate": 1
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    "q033": {
+      "n": 1,
+      "ids": [
+        "q033"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q033"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q035": {
+      "n": 1,
+      "ids": [
+        "q035"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q035"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q037": {
+      "n": 1,
+      "ids": [
+        "q037"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "eligible_crops": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 1,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 0
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_redundant",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 1,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_recovered",
+          "ids": [
+            "q037"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 0,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 0,
+          "inadequate": 1
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    "q039": {
+      "n": 1,
+      "ids": [
+        "q039"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q039"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q041": {
+      "n": 1,
+      "ids": [
+        "q041"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q041"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q043": {
+      "n": 1,
+      "ids": [
+        "q043"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q043"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q045": {
+      "n": 1,
+      "ids": [
+        "q045"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 1,
+        "denominator": 1,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 1
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q045"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 1,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 1,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "q047": {
+      "n": 1,
+      "ids": [
+        "q047"
+      ],
+      "counts": {
+        "valid": 1,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "eligible_crops": {
+        "numerator": 0,
+        "denominator": 1,
+        "fraction": 0.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 1,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 0
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_redundant",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 1,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_recovered",
+          "ids": [
+            "q047"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 0,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 0,
+          "inadequate": 1
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 0,
+          "false_keeps": 1,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        }
+      }
+    }
+  },
+  "by_class": {
+    "business": {
+      "n": 12,
+      "ids": [
+        "q001",
+        "q003",
+        "q009",
+        "q017",
+        "q019",
+        "q023",
+        "q025",
+        "q027",
+        "q031",
+        "q037",
+        "q041",
+        "q047"
+      ],
+      "counts": {
+        "valid": 12,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 6,
+        "denominator": 12,
+        "fraction": 0.5
+      },
+      "eligible_crops": {
+        "numerator": 6,
+        "denominator": 12,
+        "fraction": 0.5
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 6,
+        "adequate_crop_baseline_request": 2,
+        "adequate_crop_baseline_keep": 4
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 4,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q003",
+            "q009",
+            "q023",
+            "q041"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 6,
+            "baseline_request": 2
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 6,
+          "fraction": 0.0,
+          "outcome": "newly_recovered",
+          "ids": [
+            "q001",
+            "q017",
+            "q019",
+            "q031",
+            "q037",
+            "q047"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 6,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 4,
+          "inadequate": 6
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 2,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 6,
+          "false_keeps": 6,
+          "requests": 2,
+          "redundant_requests": 2,
+          "recoveries": 0,
+          "projected_original_bytes": 91868,
+          "projected_coverage": {
+            "numerator": 6,
+            "denominator": 12,
+            "fraction": 0.5
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 6,
+          "false_keeps": 6,
+          "requests": 2,
+          "redundant_requests": 2,
+          "recoveries": 0,
+          "projected_original_bytes": 91868,
+          "projected_coverage": {
+            "numerator": 6,
+            "denominator": 12,
+            "fraction": 0.5
+          }
+        }
+      }
+    },
+    "quantity": {
+      "n": 12,
+      "ids": [
+        "q005",
+        "q007",
+        "q011",
+        "q013",
+        "q015",
+        "q021",
+        "q029",
+        "q033",
+        "q035",
+        "q039",
+        "q043",
+        "q045"
+      ],
+      "counts": {
+        "valid": 12,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 12,
+        "denominator": 12,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 12,
+        "denominator": 12,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 1,
+        "adequate_crop_baseline_keep": 11
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 11,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q005",
+            "q007",
+            "q011",
+            "q013",
+            "q015",
+            "q029",
+            "q033",
+            "q035",
+            "q039",
+            "q043",
+            "q045"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 1
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 12,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 11,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 12,
+          "false_keeps": 0,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 47360,
+          "projected_coverage": {
+            "numerator": 12,
+            "denominator": 12,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 12,
+          "false_keeps": 0,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 47360,
+          "projected_coverage": {
+            "numerator": 12,
+            "denominator": 12,
+            "fraction": 1.0
+          }
+        }
+      }
+    }
+  },
+  "by_layout": {
+    "card": {
+      "n": 12,
+      "ids": [
+        "q001",
+        "q005",
+        "q007",
+        "q011",
+        "q017",
+        "q019",
+        "q021",
+        "q027",
+        "q029",
+        "q031",
+        "q045",
+        "q047"
+      ],
+      "counts": {
+        "valid": 12,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 7,
+        "denominator": 12,
+        "fraction": 0.5833333333333334
+      },
+      "eligible_crops": {
+        "numerator": 7,
+        "denominator": 12,
+        "fraction": 0.5833333333333334
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 5,
+        "adequate_crop_baseline_request": 2,
+        "adequate_crop_baseline_keep": 5
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 5,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q005",
+            "q007",
+            "q011",
+            "q029",
+            "q045"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 5,
+            "baseline_request": 2
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 5,
+          "fraction": 0.0,
+          "outcome": "newly_recovered",
+          "ids": [
+            "q001",
+            "q017",
+            "q019",
+            "q031",
+            "q047"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 7,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 5,
+          "inadequate": 5
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 2,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 7,
+          "false_keeps": 5,
+          "requests": 2,
+          "redundant_requests": 2,
+          "recoveries": 0,
+          "projected_original_bytes": 91188,
+          "projected_coverage": {
+            "numerator": 7,
+            "denominator": 12,
+            "fraction": 0.5833333333333334
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 7,
+          "false_keeps": 5,
+          "requests": 2,
+          "redundant_requests": 2,
+          "recoveries": 0,
+          "projected_original_bytes": 91188,
+          "projected_coverage": {
+            "numerator": 7,
+            "denominator": 12,
+            "fraction": 0.5833333333333334
+          }
+        }
+      }
+    },
+    "ledger": {
+      "n": 12,
+      "ids": [
+        "q003",
+        "q009",
+        "q013",
+        "q015",
+        "q023",
+        "q025",
+        "q033",
+        "q035",
+        "q037",
+        "q039",
+        "q041",
+        "q043"
+      ],
+      "counts": {
+        "valid": 12,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 11,
+        "denominator": 12,
+        "fraction": 0.9166666666666666
+      },
+      "eligible_crops": {
+        "numerator": 11,
+        "denominator": 12,
+        "fraction": 0.9166666666666666
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 1,
+        "adequate_crop_baseline_request": 1,
+        "adequate_crop_baseline_keep": 10
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 10,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q003",
+            "q009",
+            "q013",
+            "q015",
+            "q023",
+            "q033",
+            "q035",
+            "q039",
+            "q041",
+            "q043"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 1,
+            "baseline_request": 1
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 1,
+          "fraction": 0.0,
+          "outcome": "newly_recovered",
+          "ids": [
+            "q037"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 11,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 10,
+          "inadequate": 1
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 11,
+          "false_keeps": 1,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 48040,
+          "projected_coverage": {
+            "numerator": 11,
+            "denominator": 12,
+            "fraction": 0.9166666666666666
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 11,
+          "false_keeps": 1,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 48040,
+          "projected_coverage": {
+            "numerator": 11,
+            "denominator": 12,
+            "fraction": 0.9166666666666666
+          }
+        }
+      }
+    }
+  },
+  "by_true_qualifier": {
+    "false": {
+      "n": 6,
+      "ids": [
+        "q005",
+        "q015",
+        "q021",
+        "q029",
+        "q033",
+        "q039"
+      ],
+      "counts": {
+        "valid": 6,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 6,
+        "denominator": 6,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 6,
+        "denominator": 6,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 1,
+        "adequate_crop_baseline_keep": 5
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 5,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q005",
+            "q015",
+            "q029",
+            "q033",
+            "q039"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 1
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 6,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 5,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 1,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 6,
+          "false_keeps": 0,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 47360,
+          "projected_coverage": {
+            "numerator": 6,
+            "denominator": 6,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 6,
+          "false_keeps": 0,
+          "requests": 1,
+          "redundant_requests": 1,
+          "recoveries": 0,
+          "projected_original_bytes": 47360,
+          "projected_coverage": {
+            "numerator": 6,
+            "denominator": 6,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "true": {
+      "n": 6,
+      "ids": [
+        "q007",
+        "q011",
+        "q013",
+        "q035",
+        "q043",
+        "q045"
+      ],
+      "counts": {
+        "valid": 6,
+        "incomplete": 0,
+        "invalid": 0
+      },
+      "ocr_errors": 0,
+      "technical_failures": 0,
+      "initial_evidence": {
+        "numerator": 6,
+        "denominator": 6,
+        "fraction": 1.0
+      },
+      "eligible_crops": {
+        "numerator": 6,
+        "denominator": 6,
+        "fraction": 1.0
+      },
+      "opportunity_classes": {
+        "first_original": 0,
+        "inadequate_crop": 0,
+        "adequate_crop_baseline_request": 0,
+        "adequate_crop_baseline_keep": 6
+      },
+      "opportunities": {
+        "adequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": 6,
+          "fraction": 0.0,
+          "outcome": "newly_redundant",
+          "ids": [
+            "q007",
+            "q011",
+            "q013",
+            "q035",
+            "q043",
+            "q045"
+          ],
+          "no_opportunity": {
+            "first_original": 0,
+            "inadequate_crop": 0,
+            "baseline_request": 0
+          }
+        },
+        "inadequate_crop_baseline_keep": {
+          "numerator": 0,
+          "denominator": null,
+          "fraction": null,
+          "outcome": "newly_recovered",
+          "ids": [],
+          "no_opportunity": {
+            "first_original": 0,
+            "adequate_crop": 6,
+            "baseline_request": 0
+          }
+        }
+      },
+      "transitions": {
+        "keep/keep": {
+          "adequate": 6,
+          "inadequate": 0
+        },
+        "keep/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/request": {
+          "adequate": 0,
+          "inadequate": 0
+        },
+        "request/keep": {
+          "adequate": 0,
+          "inadequate": 0
+        }
+      },
+      "policies": {
+        "#182": {
+          "projected_terminal_evidence": 6,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 6,
+            "denominator": 6,
+            "fraction": 1.0
+          }
+        },
+        "#184": {
+          "projected_terminal_evidence": 6,
+          "false_keeps": 0,
+          "requests": 0,
+          "redundant_requests": 0,
+          "recoveries": 0,
+          "projected_original_bytes": 0,
+          "projected_coverage": {
+            "numerator": 6,
+            "denominator": 6,
+            "fraction": 1.0
+          }
+        }
+      }
+    }
+  },
+  "by_class_and_layout": {
+    "business": {
+      "card": {
+        "n": 6,
+        "ids": [
+          "q001",
+          "q017",
+          "q019",
+          "q027",
+          "q031",
+          "q047"
+        ],
+        "counts": {
+          "valid": 6,
+          "incomplete": 0,
+          "invalid": 0
+        },
+        "ocr_errors": 0,
+        "technical_failures": 0,
+        "initial_evidence": {
+          "numerator": 1,
+          "denominator": 6,
+          "fraction": 0.16666666666666666
+        },
+        "eligible_crops": {
+          "numerator": 1,
+          "denominator": 6,
+          "fraction": 0.16666666666666666
+        },
+        "opportunity_classes": {
+          "first_original": 0,
+          "inadequate_crop": 5,
+          "adequate_crop_baseline_request": 1,
+          "adequate_crop_baseline_keep": 0
+        },
+        "opportunities": {
+          "adequate_crop_baseline_keep": {
+            "numerator": 0,
+            "denominator": null,
+            "fraction": null,
+            "outcome": "newly_redundant",
+            "ids": [],
+            "no_opportunity": {
+              "first_original": 0,
+              "inadequate_crop": 5,
+              "baseline_request": 1
+            }
+          },
+          "inadequate_crop_baseline_keep": {
+            "numerator": 0,
+            "denominator": 5,
+            "fraction": 0.0,
+            "outcome": "newly_recovered",
+            "ids": [
+              "q001",
+              "q017",
+              "q019",
+              "q031",
+              "q047"
+            ],
+            "no_opportunity": {
+              "first_original": 0,
+              "adequate_crop": 1,
+              "baseline_request": 0
+            }
+          }
+        },
+        "transitions": {
+          "keep/keep": {
+            "adequate": 0,
+            "inadequate": 5
+          },
+          "keep/request": {
+            "adequate": 0,
+            "inadequate": 0
+          },
+          "request/request": {
+            "adequate": 1,
+            "inadequate": 0
+          },
+          "request/keep": {
+            "adequate": 0,
+            "inadequate": 0
+          }
+        },
+        "policies": {
+          "#182": {
+            "projected_terminal_evidence": 1,
+            "false_keeps": 5,
+            "requests": 1,
+            "redundant_requests": 1,
+            "recoveries": 0,
+            "projected_original_bytes": 43828,
+            "projected_coverage": {
+              "numerator": 1,
+              "denominator": 6,
+              "fraction": 0.16666666666666666
+            }
+          },
+          "#184": {
+            "projected_terminal_evidence": 1,
+            "false_keeps": 5,
+            "requests": 1,
+            "redundant_requests": 1,
+            "recoveries": 0,
+            "projected_original_bytes": 43828,
+            "projected_coverage": {
+              "numerator": 1,
+              "denominator": 6,
+              "fraction": 0.16666666666666666
+            }
+          }
+        }
+      },
+      "ledger": {
+        "n": 6,
+        "ids": [
+          "q003",
+          "q009",
+          "q023",
+          "q025",
+          "q037",
+          "q041"
+        ],
+        "counts": {
+          "valid": 6,
+          "incomplete": 0,
+          "invalid": 0
+        },
+        "ocr_errors": 0,
+        "technical_failures": 0,
+        "initial_evidence": {
+          "numerator": 5,
+          "denominator": 6,
+          "fraction": 0.8333333333333334
+        },
+        "eligible_crops": {
+          "numerator": 5,
+          "denominator": 6,
+          "fraction": 0.8333333333333334
+        },
+        "opportunity_classes": {
+          "first_original": 0,
+          "inadequate_crop": 1,
+          "adequate_crop_baseline_request": 1,
+          "adequate_crop_baseline_keep": 4
+        },
+        "opportunities": {
+          "adequate_crop_baseline_keep": {
+            "numerator": 0,
+            "denominator": 4,
+            "fraction": 0.0,
+            "outcome": "newly_redundant",
+            "ids": [
+              "q003",
+              "q009",
+              "q023",
+              "q041"
+            ],
+            "no_opportunity": {
+              "first_original": 0,
+              "inadequate_crop": 1,
+              "baseline_request": 1
+            }
+          },
+          "inadequate_crop_baseline_keep": {
+            "numerator": 0,
+            "denominator": 1,
+            "fraction": 0.0,
+            "outcome": "newly_recovered",
+            "ids": [
+              "q037"
+            ],
+            "no_opportunity": {
+              "first_original": 0,
+              "adequate_crop": 5,
+              "baseline_request": 0
+            }
+          }
+        },
+        "transitions": {
+          "keep/keep": {
+            "adequate": 4,
+            "inadequate": 1
+          },
+          "keep/request": {
+            "adequate": 0,
+            "inadequate": 0
+          },
+          "request/request": {
+            "adequate": 1,
+            "inadequate": 0
+          },
+          "request/keep": {
+            "adequate": 0,
+            "inadequate": 0
+          }
+        },
+        "policies": {
+          "#182": {
+            "projected_terminal_evidence": 5,
+            "false_keeps": 1,
+            "requests": 1,
+            "redundant_requests": 1,
+            "recoveries": 0,
+            "projected_original_bytes": 48040,
+            "projected_coverage": {
+              "numerator": 5,
+              "denominator": 6,
+              "fraction": 0.8333333333333334
+            }
+          },
+          "#184": {
+            "projected_terminal_evidence": 5,
+            "false_keeps": 1,
+            "requests": 1,
+            "redundant_requests": 1,
+            "recoveries": 0,
+            "projected_original_bytes": 48040,
+            "projected_coverage": {
+              "numerator": 5,
+              "denominator": 6,
+              "fraction": 0.8333333333333334
+            }
+          }
+        }
+      }
+    },
+    "quantity": {
+      "card": {
+        "n": 6,
+        "ids": [
+          "q005",
+          "q007",
+          "q011",
+          "q021",
+          "q029",
+          "q045"
+        ],
+        "counts": {
+          "valid": 6,
+          "incomplete": 0,
+          "invalid": 0
+        },
+        "ocr_errors": 0,
+        "technical_failures": 0,
+        "initial_evidence": {
+          "numerator": 6,
+          "denominator": 6,
+          "fraction": 1.0
+        },
+        "eligible_crops": {
+          "numerator": 6,
+          "denominator": 6,
+          "fraction": 1.0
+        },
+        "opportunity_classes": {
+          "first_original": 0,
+          "inadequate_crop": 0,
+          "adequate_crop_baseline_request": 1,
+          "adequate_crop_baseline_keep": 5
+        },
+        "opportunities": {
+          "adequate_crop_baseline_keep": {
+            "numerator": 0,
+            "denominator": 5,
+            "fraction": 0.0,
+            "outcome": "newly_redundant",
+            "ids": [
+              "q005",
+              "q007",
+              "q011",
+              "q029",
+              "q045"
+            ],
+            "no_opportunity": {
+              "first_original": 0,
+              "inadequate_crop": 0,
+              "baseline_request": 1
+            }
+          },
+          "inadequate_crop_baseline_keep": {
+            "numerator": 0,
+            "denominator": null,
+            "fraction": null,
+            "outcome": "newly_recovered",
+            "ids": [],
+            "no_opportunity": {
+              "first_original": 0,
+              "adequate_crop": 6,
+              "baseline_request": 0
+            }
+          }
+        },
+        "transitions": {
+          "keep/keep": {
+            "adequate": 5,
+            "inadequate": 0
+          },
+          "keep/request": {
+            "adequate": 0,
+            "inadequate": 0
+          },
+          "request/request": {
+            "adequate": 1,
+            "inadequate": 0
+          },
+          "request/keep": {
+            "adequate": 0,
+            "inadequate": 0
+          }
+        },
+        "policies": {
+          "#182": {
+            "projected_terminal_evidence": 6,
+            "false_keeps": 0,
+            "requests": 1,
+            "redundant_requests": 1,
+            "recoveries": 0,
+            "projected_original_bytes": 47360,
+            "projected_coverage": {
+              "numerator": 6,
+              "denominator": 6,
+              "fraction": 1.0
+            }
+          },
+          "#184": {
+            "projected_terminal_evidence": 6,
+            "false_keeps": 0,
+            "requests": 1,
+            "redundant_requests": 1,
+            "recoveries": 0,
+            "projected_original_bytes": 47360,
+            "projected_coverage": {
+              "numerator": 6,
+              "denominator": 6,
+              "fraction": 1.0
+            }
+          }
+        }
+      },
+      "ledger": {
+        "n": 6,
+        "ids": [
+          "q013",
+          "q015",
+          "q033",
+          "q035",
+          "q039",
+          "q043"
+        ],
+        "counts": {
+          "valid": 6,
+          "incomplete": 0,
+          "invalid": 0
+        },
+        "ocr_errors": 0,
+        "technical_failures": 0,
+        "initial_evidence": {
+          "numerator": 6,
+          "denominator": 6,
+          "fraction": 1.0
+        },
+        "eligible_crops": {
+          "numerator": 6,
+          "denominator": 6,
+          "fraction": 1.0
+        },
+        "opportunity_classes": {
+          "first_original": 0,
+          "inadequate_crop": 0,
+          "adequate_crop_baseline_request": 0,
+          "adequate_crop_baseline_keep": 6
+        },
+        "opportunities": {
+          "adequate_crop_baseline_keep": {
+            "numerator": 0,
+            "denominator": 6,
+            "fraction": 0.0,
+            "outcome": "newly_redundant",
+            "ids": [
+              "q013",
+              "q015",
+              "q033",
+              "q035",
+              "q039",
+              "q043"
+            ],
+            "no_opportunity": {
+              "first_original": 0,
+              "inadequate_crop": 0,
+              "baseline_request": 0
+            }
+          },
+          "inadequate_crop_baseline_keep": {
+            "numerator": 0,
+            "denominator": null,
+            "fraction": null,
+            "outcome": "newly_recovered",
+            "ids": [],
+            "no_opportunity": {
+              "first_original": 0,
+              "adequate_crop": 6,
+              "baseline_request": 0
+            }
+          }
+        },
+        "transitions": {
+          "keep/keep": {
+            "adequate": 6,
+            "inadequate": 0
+          },
+          "keep/request": {
+            "adequate": 0,
+            "inadequate": 0
+          },
+          "request/request": {
+            "adequate": 0,
+            "inadequate": 0
+          },
+          "request/keep": {
+            "adequate": 0,
+            "inadequate": 0
+          }
+        },
+        "policies": {
+          "#182": {
+            "projected_terminal_evidence": 6,
+            "false_keeps": 0,
+            "requests": 0,
+            "redundant_requests": 0,
+            "recoveries": 0,
+            "projected_original_bytes": 0,
+            "projected_coverage": {
+              "numerator": 6,
+              "denominator": 6,
+              "fraction": 1.0
+            }
+          },
+          "#184": {
+            "projected_terminal_evidence": 6,
+            "false_keeps": 0,
+            "requests": 0,
+            "redundant_requests": 0,
+            "recoveries": 0,
+            "projected_original_bytes": 0,
+            "projected_coverage": {
+              "numerator": 6,
+              "denominator": 6,
+              "fraction": 1.0
+            }
+          }
+        }
+      }
+    }
+  }
+}

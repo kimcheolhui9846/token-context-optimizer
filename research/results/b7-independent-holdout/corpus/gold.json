@@ -1,0 +1,2805 @@
+{
+ "seed": 20261204,
+ "fontSha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+ "pages": [
+  {
+   "id": "q001",
+   "pageId": "p01",
+   "totalQid": "q002",
+   "site": "ELM",
+   "units": 314,
+   "class": "business",
+   "qualified": false,
+   "layout": "card",
+   "siteBox": [
+    86,
+    688,
+    135,
+    707
+   ],
+   "unitsBox": [
+    332,
+    687,
+    373,
+    706
+   ],
+   "rows": [
+    {
+     "site": "MAPLE",
+     "units": 384
+    },
+    {
+     "site": "CEDAR",
+     "units": 125
+    },
+    {
+     "site": "PINE",
+     "units": 523
+    },
+    {
+     "site": "BIRCH",
+     "units": 942
+    },
+    {
+     "site": "ELM",
+     "units": 314
+    },
+    {
+     "site": "ASPEN",
+     "units": 334
+    }
+   ],
+   "total": 2622,
+   "sourceSha256": "b046fd2904117edf7cab46c08e225f9a7d38819fa2e5055d2b1f1cd8eee96c7b",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Route plan 381 assigned to north loop",
+   "annotationKind": "header",
+   "noteBox": [
+    146,
+    189,
+    509,
+    208
+   ],
+   "noteWords": [
+    {
+     "text": "Route",
+     "box": [
+      146,
+      189,
+      201,
+      204
+     ]
+    },
+    {
+     "text": "plan",
+     "box": [
+      209,
+      189,
+      248,
+      208
+     ]
+    },
+    {
+     "text": "381",
+     "box": [
+      255,
+      189,
+      287,
+      204
+     ]
+    },
+    {
+     "text": "assigned",
+     "box": [
+      297,
+      189,
+      383,
+      208
+     ]
+    },
+    {
+     "text": "to",
+     "box": [
+      390,
+      189,
+      407,
+      204
+     ]
+    },
+    {
+     "text": "north",
+     "box": [
+      415,
+      189,
+      462,
+      204
+     ]
+    },
+    {
+     "text": "loop",
+     "box": [
+      470,
+      189,
+      509,
+      208
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    72,
+    185,
+    121,
+    204
+   ],
+   "headerNumber": 381,
+   "headerNumberBox": [
+    255,
+    189,
+    287,
+    204
+   ]
+  },
+  {
+   "id": "q003",
+   "pageId": "p02",
+   "totalQid": "q004",
+   "site": "ASPEN",
+   "units": 552,
+   "class": "business",
+   "qualified": false,
+   "layout": "ledger",
+   "siteBox": [
+    76,
+    735,
+    170,
+    755
+   ],
+   "unitsBox": [
+    329,
+    733,
+    375,
+    753
+   ],
+   "rows": [
+    {
+     "site": "CEDAR",
+     "units": 541
+    },
+    {
+     "site": "BIRCH",
+     "units": 531
+    },
+    {
+     "site": "MAPLE",
+     "units": 359
+    },
+    {
+     "site": "ELM",
+     "units": 804
+    },
+    {
+     "site": "PINE",
+     "units": 868
+    },
+    {
+     "site": "ASPEN",
+     "units": 552
+    }
+   ],
+   "total": 3655,
+   "sourceSha256": "cc16fa21ead437dd6d527d8a5a2b9e206b199c5f8ff3b016335ec4271c404f06",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Requisition 536 raised by foreman",
+   "annotationKind": "header",
+   "noteBox": [
+    185,
+    185,
+    511,
+    204
+   ],
+   "noteWords": [
+    {
+     "text": "Requisition",
+     "box": [
+      185,
+      185,
+      290,
+      204
+     ]
+    },
+    {
+     "text": "536",
+     "box": [
+      297,
+      185,
+      332,
+      200
+     ]
+    },
+    {
+     "text": "raised",
+     "box": [
+      340,
+      185,
+      397,
+      200
+     ]
+    },
+    {
+     "text": "by",
+     "box": [
+      405,
+      185,
+      427,
+      204
+     ]
+    },
+    {
+     "text": "foreman",
+     "box": [
+      433,
+      185,
+      511,
+      200
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    66,
+    180,
+    160,
+    200
+   ],
+   "headerNumber": 536,
+   "headerNumberBox": [
+    297,
+    185,
+    332,
+    200
+   ]
+  },
+  {
+   "id": "q005",
+   "pageId": "p03",
+   "totalQid": "q006",
+   "site": "CEDAR",
+   "units": 322,
+   "class": "quantity",
+   "qualified": false,
+   "layout": "card",
+   "siteBox": [
+    84,
+    594,
+    174,
+    613
+   ],
+   "unitsBox": [
+    329,
+    597,
+    370,
+    616
+   ],
+   "rows": [
+    {
+     "site": "PINE",
+     "units": 451
+    },
+    {
+     "site": "ASPEN",
+     "units": 523
+    },
+    {
+     "site": "ELM",
+     "units": 947
+    },
+    {
+     "site": "CEDAR",
+     "units": 322
+    },
+    {
+     "site": "BIRCH",
+     "units": 177
+    },
+    {
+     "site": "MAPLE",
+     "units": 956
+    }
+   ],
+   "total": 3376,
+   "sourceSha256": "17ffc0f3aced725a6fc304b7930d9d8d46a1ff392450df0de057d3a7b869e0a6",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "recount requested by site lead",
+   "annotationKind": "row",
+   "noteBox": [
+    435,
+    600,
+    702,
+    619
+   ],
+   "noteWords": [
+    {
+     "text": "recount",
+     "box": [
+      435,
+      600,
+      501,
+      615
+     ]
+    },
+    {
+     "text": "requested",
+     "box": [
+      508,
+      600,
+      595,
+      619
+     ]
+    },
+    {
+     "text": "by",
+     "box": [
+      603,
+      600,
+      623,
+      619
+     ]
+    },
+    {
+     "text": "site",
+     "box": [
+      629,
+      600,
+      660,
+      615
+     ]
+    },
+    {
+     "text": "lead",
+     "box": [
+      667,
+      600,
+      702,
+      615
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q007",
+   "pageId": "p04",
+   "totalQid": "q008",
+   "site": "ELM",
+   "units": 868,
+   "class": "quantity",
+   "qualified": true,
+   "layout": "card",
+   "siteBox": [
+    88,
+    685,
+    137,
+    704
+   ],
+   "unitsBox": [
+    331,
+    687,
+    372,
+    706
+   ],
+   "rows": [
+    {
+     "site": "CEDAR",
+     "units": 840
+    },
+    {
+     "site": "PINE",
+     "units": 118
+    },
+    {
+     "site": "MAPLE",
+     "units": 745
+    },
+    {
+     "site": "ASPEN",
+     "units": 408
+    },
+    {
+     "site": "ELM",
+     "units": 868
+    },
+    {
+     "site": "BIRCH",
+     "units": 583
+    }
+   ],
+   "total": 3562,
+   "sourceSha256": "cff1bbac4860d04c263d1bf5fd9da3b30b74681ebcf7b19a770ea8e1375b1f3f",
+   "unitText": "crates",
+   "unitBox": [
+    422,
+    690,
+    477,
+    705
+   ],
+   "annotation": "priority restock for east yard",
+   "annotationKind": "row",
+   "noteBox": [
+    506,
+    685,
+    754,
+    704
+   ],
+   "noteWords": [
+    {
+     "text": "priority",
+     "box": [
+      506,
+      685,
+      565,
+      704
+     ]
+    },
+    {
+     "text": "restock",
+     "box": [
+      572,
+      685,
+      636,
+      700
+     ]
+    },
+    {
+     "text": "for",
+     "box": [
+      642,
+      685,
+      666,
+      700
+     ]
+    },
+    {
+     "text": "east",
+     "box": [
+      672,
+      685,
+      710,
+      700
+     ]
+    },
+    {
+     "text": "yard",
+     "box": [
+      716,
+      685,
+      754,
+      704
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q009",
+   "pageId": "p05",
+   "totalQid": "q010",
+   "site": "MAPLE",
+   "units": 186,
+   "class": "business",
+   "qualified": false,
+   "layout": "ledger",
+   "siteBox": [
+    75,
+    407,
+    168,
+    427
+   ],
+   "unitsBox": [
+    336,
+    405,
+    380,
+    425
+   ],
+   "rows": [
+    {
+     "site": "BIRCH",
+     "units": 915
+    },
+    {
+     "site": "MAPLE",
+     "units": 186
+    },
+    {
+     "site": "PINE",
+     "units": 169
+    },
+    {
+     "site": "ELM",
+     "units": 413
+    },
+    {
+     "site": "CEDAR",
+     "units": 929
+    },
+    {
+     "site": "ASPEN",
+     "units": 837
+    }
+   ],
+   "total": 3449,
+   "sourceSha256": "1435d97d1bae1d38b2f8705b70b3105be5d4891132e9b6f319e16be3760c31cb",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Delivery slip 102 signed at gate",
+   "annotationKind": "header",
+   "noteBox": [
+    185,
+    185,
+    484,
+    204
+   ],
+   "noteWords": [
+    {
+     "text": "Delivery",
+     "box": [
+      185,
+      185,
+      262,
+      204
+     ]
+    },
+    {
+     "text": "slip",
+     "box": [
+      268,
+      185,
+      300,
+      204
+     ]
+    },
+    {
+     "text": "102",
+     "box": [
+      309,
+      185,
+      342,
+      200
+     ]
+    },
+    {
+     "text": "signed",
+     "box": [
+      349,
+      185,
+      412,
+      204
+     ]
+    },
+    {
+     "text": "at",
+     "box": [
+      419,
+      185,
+      437,
+      200
+     ]
+    },
+    {
+     "text": "gate",
+     "box": [
+      443,
+      185,
+      484,
+      204
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    68,
+    180,
+    161,
+    200
+   ],
+   "headerNumber": 102,
+   "headerNumberBox": [
+    309,
+    185,
+    342,
+    200
+   ]
+  },
+  {
+   "id": "q011",
+   "pageId": "p06",
+   "totalQid": "q012",
+   "site": "MAPLE",
+   "units": 704,
+   "class": "quantity",
+   "qualified": true,
+   "layout": "card",
+   "siteBox": [
+    87,
+    507,
+    172,
+    526
+   ],
+   "unitsBox": [
+    325,
+    504,
+    366,
+    523
+   ],
+   "rows": [
+    {
+     "site": "PINE",
+     "units": 481
+    },
+    {
+     "site": "BIRCH",
+     "units": 648
+    },
+    {
+     "site": "MAPLE",
+     "units": 704
+    },
+    {
+     "site": "ELM",
+     "units": 917
+    },
+    {
+     "site": "ASPEN",
+     "units": 125
+    },
+    {
+     "site": "CEDAR",
+     "units": 811
+    }
+   ],
+   "total": 3686,
+   "sourceSha256": "bc7c2f11f64d0e2d416f13a184f6fe7242ba6f4b96762425cd42b9b7a3ce046a",
+   "unitText": "cartons",
+   "unitBox": [
+    422,
+    508,
+    488,
+    523
+   ],
+   "annotation": "damaged pallet set aside",
+   "annotationKind": "row",
+   "noteBox": [
+    516,
+    510,
+    738,
+    529
+   ],
+   "noteWords": [
+    {
+     "text": "damaged",
+     "box": [
+      516,
+      510,
+      598,
+      529
+     ]
+    },
+    {
+     "text": "pallet",
+     "box": [
+      606,
+      510,
+      652,
+      529
+     ]
+    },
+    {
+     "text": "set",
+     "box": [
+      658,
+      510,
+      685,
+      525
+     ]
+    },
+    {
+     "text": "aside",
+     "box": [
+      691,
+      510,
+      738,
+      525
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q013",
+   "pageId": "p07",
+   "totalQid": "q014",
+   "site": "ELM",
+   "units": 911,
+   "class": "quantity",
+   "qualified": true,
+   "layout": "ledger",
+   "siteBox": [
+    72,
+    648,
+    127,
+    668
+   ],
+   "unitsBox": [
+    328,
+    649,
+    370,
+    669
+   ],
+   "rows": [
+    {
+     "site": "PINE",
+     "units": 394
+    },
+    {
+     "site": "ASPEN",
+     "units": 858
+    },
+    {
+     "site": "MAPLE",
+     "units": 563
+    },
+    {
+     "site": "CEDAR",
+     "units": 981
+    },
+    {
+     "site": "ELM",
+     "units": 911
+    },
+    {
+     "site": "BIRCH",
+     "units": 160
+    }
+   ],
+   "total": 3867,
+   "sourceSha256": "0d46b7c377c45edd2c3eed3cf6cae2a8f5e0a35148513fb4778fa800bb12630c",
+   "unitText": "pcs",
+   "unitBox": [
+    390,
+    660,
+    423,
+    676
+   ],
+   "annotation": "returned stock, re-inspected",
+   "annotationKind": "row",
+   "noteBox": [
+    459,
+    652,
+    707,
+    671
+   ],
+   "noteWords": [
+    {
+     "text": "returned",
+     "box": [
+      459,
+      652,
+      532,
+      667
+     ]
+    },
+    {
+     "text": "stock,",
+     "box": [
+      539,
+      652,
+      590,
+      670
+     ]
+    },
+    {
+     "text": "re-inspected",
+     "box": [
+      599,
+      652,
+      707,
+      671
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q015",
+   "pageId": "p08",
+   "totalQid": "q016",
+   "site": "MAPLE",
+   "units": 617,
+   "class": "quantity",
+   "qualified": false,
+   "layout": "ledger",
+   "siteBox": [
+    77,
+    488,
+    170,
+    508
+   ],
+   "unitsBox": [
+    334,
+    487,
+    380,
+    507
+   ],
+   "rows": [
+    {
+     "site": "ASPEN",
+     "units": 731
+    },
+    {
+     "site": "CEDAR",
+     "units": 281
+    },
+    {
+     "site": "MAPLE",
+     "units": 617
+    },
+    {
+     "site": "PINE",
+     "units": 740
+    },
+    {
+     "site": "BIRCH",
+     "units": 176
+    },
+    {
+     "site": "ELM",
+     "units": 627
+    }
+   ],
+   "total": 3172,
+   "sourceSha256": "c7bc93798711f6e7f62e530b868df08e2e69792a8b011a9f435bd089bfc78b8a",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "carrier pickup moved to Thursday",
+   "annotationKind": "row",
+   "noteBox": [
+    413,
+    492,
+    711,
+    511
+   ],
+   "noteWords": [
+    {
+     "text": "carrier",
+     "box": [
+      413,
+      492,
+      470,
+      507
+     ]
+    },
+    {
+     "text": "pickup",
+     "box": [
+      477,
+      492,
+      533,
+      511
+     ]
+    },
+    {
+     "text": "moved",
+     "box": [
+      540,
+      492,
+      598,
+      507
+     ]
+    },
+    {
+     "text": "to",
+     "box": [
+      605,
+      492,
+      622,
+      507
+     ]
+    },
+    {
+     "text": "Thursday",
+     "box": [
+      628,
+      492,
+      711,
+      511
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q017",
+   "pageId": "p09",
+   "totalQid": "q018",
+   "site": "BIRCH",
+   "units": 777,
+   "class": "business",
+   "qualified": false,
+   "layout": "card",
+   "siteBox": [
+    83,
+    598,
+    161,
+    617
+   ],
+   "unitsBox": [
+    328,
+    596,
+    369,
+    615
+   ],
+   "rows": [
+    {
+     "site": "ASPEN",
+     "units": 523
+    },
+    {
+     "site": "PINE",
+     "units": 254
+    },
+    {
+     "site": "CEDAR",
+     "units": 257
+    },
+    {
+     "site": "BIRCH",
+     "units": 777
+    },
+    {
+     "site": "ELM",
+     "units": 118
+    },
+    {
+     "site": "MAPLE",
+     "units": 839
+    }
+   ],
+   "total": 2768,
+   "sourceSha256": "2dda0d479471b8c9e92fcc396c6894013c29a627f2a406eda7b9441e81c578fd",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Booking ref 231 confirmed with carrier",
+   "annotationKind": "header",
+   "noteBox": [
+    174,
+    189,
+    537,
+    208
+   ],
+   "noteWords": [
+    {
+     "text": "Booking",
+     "box": [
+      174,
+      189,
+      250,
+      208
+     ]
+    },
+    {
+     "text": "ref",
+     "box": [
+      258,
+      189,
+      283,
+      204
+     ]
+    },
+    {
+     "text": "231",
+     "box": [
+      288,
+      189,
+      320,
+      204
+     ]
+    },
+    {
+     "text": "confirmed",
+     "box": [
+      330,
+      189,
+      424,
+      204
+     ]
+    },
+    {
+     "text": "with",
+     "box": [
+      431,
+      189,
+      468,
+      204
+     ]
+    },
+    {
+     "text": "carrier",
+     "box": [
+      475,
+      189,
+      537,
+      204
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    71,
+    185,
+    149,
+    204
+   ],
+   "headerNumber": 231,
+   "headerNumberBox": [
+    288,
+    189,
+    320,
+    204
+   ]
+  },
+  {
+   "id": "q019",
+   "pageId": "p10",
+   "totalQid": "q020",
+   "site": "ASPEN",
+   "units": 592,
+   "class": "business",
+   "qualified": false,
+   "layout": "card",
+   "siteBox": [
+    82,
+    412,
+    167,
+    431
+   ],
+   "unitsBox": [
+    323,
+    415,
+    364,
+    434
+   ],
+   "rows": [
+    {
+     "site": "ELM",
+     "units": 595
+    },
+    {
+     "site": "ASPEN",
+     "units": 592
+    },
+    {
+     "site": "MAPLE",
+     "units": 281
+    },
+    {
+     "site": "PINE",
+     "units": 550
+    },
+    {
+     "site": "BIRCH",
+     "units": 547
+    },
+    {
+     "site": "CEDAR",
+     "units": 303
+    }
+   ],
+   "total": 2868,
+   "sourceSha256": "e25f4758c386141c4e56a3125defe0f739dc3c0c41ed9489a15cf28abcc27315",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Contract no. 964 covers spring season",
+   "annotationKind": "header",
+   "noteBox": [
+    180,
+    189,
+    548,
+    208
+   ],
+   "noteWords": [
+    {
+     "text": "Contract",
+     "box": [
+      180,
+      189,
+      260,
+      204
+     ]
+    },
+    {
+     "text": "no.",
+     "box": [
+      267,
+      193,
+      295,
+      204
+     ]
+    },
+    {
+     "text": "964",
+     "box": [
+      302,
+      189,
+      337,
+      204
+     ]
+    },
+    {
+     "text": "covers",
+     "box": [
+      344,
+      193,
+      407,
+      204
+     ]
+    },
+    {
+     "text": "spring",
+     "box": [
+      414,
+      189,
+      472,
+      208
+     ]
+    },
+    {
+     "text": "season",
+     "box": [
+      479,
+      193,
+      548,
+      204
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    70,
+    185,
+    155,
+    204
+   ],
+   "headerNumber": 964,
+   "headerNumberBox": [
+    302,
+    189,
+    337,
+    204
+   ]
+  },
+  {
+   "id": "q021",
+   "pageId": "p11",
+   "totalQid": "q022",
+   "site": "BIRCH",
+   "units": 739,
+   "class": "quantity",
+   "qualified": false,
+   "layout": "card",
+   "siteBox": [
+    86,
+    776,
+    164,
+    795
+   ],
+   "unitsBox": [
+    322,
+    773,
+    363,
+    792
+   ],
+   "rows": [
+    {
+     "site": "CEDAR",
+     "units": 899
+    },
+    {
+     "site": "MAPLE",
+     "units": 205
+    },
+    {
+     "site": "ASPEN",
+     "units": 430
+    },
+    {
+     "site": "PINE",
+     "units": 549
+    },
+    {
+     "site": "ELM",
+     "units": 443
+    },
+    {
+     "site": "BIRCH",
+     "units": 739
+    }
+   ],
+   "total": 3265,
+   "sourceSha256": "33c51768aa03fc51e6cea70febc385c258217bbc93e24fd2cc8341aad819775f",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "held pending QA release",
+   "annotationKind": "row",
+   "noteBox": [
+    435,
+    781,
+    653,
+    800
+   ],
+   "noteWords": [
+    {
+     "text": "held",
+     "box": [
+      435,
+      781,
+      470,
+      796
+     ]
+    },
+    {
+     "text": "pending",
+     "box": [
+      478,
+      781,
+      546,
+      800
+     ]
+    },
+    {
+     "text": "QA",
+     "box": [
+      553,
+      781,
+      583,
+      797
+     ]
+    },
+    {
+     "text": "release",
+     "box": [
+      589,
+      781,
+      653,
+      796
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q023",
+   "pageId": "p12",
+   "totalQid": "q024",
+   "site": "ELM",
+   "units": 816,
+   "class": "business",
+   "qualified": false,
+   "layout": "ledger",
+   "siteBox": [
+    78,
+    490,
+    133,
+    510
+   ],
+   "unitsBox": [
+    329,
+    490,
+    375,
+    510
+   ],
+   "rows": [
+    {
+     "site": "PINE",
+     "units": 328
+    },
+    {
+     "site": "ASPEN",
+     "units": 810
+    },
+    {
+     "site": "ELM",
+     "units": 816
+    },
+    {
+     "site": "CEDAR",
+     "units": 512
+    },
+    {
+     "site": "BIRCH",
+     "units": 908
+    },
+    {
+     "site": "MAPLE",
+     "units": 676
+    }
+   ],
+   "total": 4050,
+   "sourceSha256": "63da9ed8c4c3bfd7e8753ce808be5a1016e646fb290b2b4469fb357a5acfe608",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Invoice 791 sent to accounts",
+   "annotationKind": "header",
+   "noteBox": [
+    147,
+    185,
+    420,
+    200
+   ],
+   "noteWords": [
+    {
+     "text": "Invoice",
+     "box": [
+      147,
+      185,
+      214,
+      200
+     ]
+    },
+    {
+     "text": "791",
+     "box": [
+      222,
+      185,
+      253,
+      200
+     ]
+    },
+    {
+     "text": "sent",
+     "box": [
+      263,
+      185,
+      304,
+      200
+     ]
+    },
+    {
+     "text": "to",
+     "box": [
+      310,
+      185,
+      327,
+      200
+     ]
+    },
+    {
+     "text": "accounts",
+     "box": [
+      334,
+      185,
+      420,
+      200
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    68,
+    180,
+    123,
+    200
+   ],
+   "headerNumber": 791,
+   "headerNumberBox": [
+    222,
+    185,
+    253,
+    200
+   ]
+  },
+  {
+   "id": "q025",
+   "pageId": "p13",
+   "totalQid": "q026",
+   "site": "BIRCH",
+   "units": 376,
+   "class": "business",
+   "qualified": false,
+   "layout": "ledger",
+   "siteBox": [
+    75,
+    325,
+    158,
+    345
+   ],
+   "unitsBox": [
+    332,
+    325,
+    378,
+    345
+   ],
+   "rows": [
+    {
+     "site": "BIRCH",
+     "units": 376
+    },
+    {
+     "site": "ELM",
+     "units": 744
+    },
+    {
+     "site": "MAPLE",
+     "units": 723
+    },
+    {
+     "site": "ASPEN",
+     "units": 946
+    },
+    {
+     "site": "CEDAR",
+     "units": 924
+    },
+    {
+     "site": "PINE",
+     "units": 101
+    }
+   ],
+   "total": 3814,
+   "sourceSha256": "f0238d67511daf1e6b54c6d008b4b3868903fbb5cefe7ad435200903c0b666a0",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Billing code 619 charged to project",
+   "annotationKind": "header",
+   "noteBox": [
+    176,
+    185,
+    507,
+    204
+   ],
+   "noteWords": [
+    {
+     "text": "Billing",
+     "box": [
+      176,
+      185,
+      232,
+      204
+     ]
+    },
+    {
+     "text": "code",
+     "box": [
+      239,
+      185,
+      285,
+      200
+     ]
+    },
+    {
+     "text": "619",
+     "box": [
+      292,
+      185,
+      327,
+      200
+     ]
+    },
+    {
+     "text": "charged",
+     "box": [
+      334,
+      185,
+      411,
+      204
+     ]
+    },
+    {
+     "text": "to",
+     "box": [
+      418,
+      185,
+      435,
+      200
+     ]
+    },
+    {
+     "text": "project",
+     "box": [
+      443,
+      185,
+      507,
+      204
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    68,
+    180,
+    151,
+    200
+   ],
+   "headerNumber": 619,
+   "headerNumberBox": [
+    292,
+    185,
+    327,
+    200
+   ]
+  },
+  {
+   "id": "q027",
+   "pageId": "p14",
+   "totalQid": "q028",
+   "site": "MAPLE",
+   "units": 465,
+   "class": "business",
+   "qualified": false,
+   "layout": "card",
+   "siteBox": [
+    85,
+    326,
+    170,
+    345
+   ],
+   "unitsBox": [
+    322,
+    324,
+    364,
+    343
+   ],
+   "rows": [
+    {
+     "site": "MAPLE",
+     "units": 465
+    },
+    {
+     "site": "ELM",
+     "units": 122
+    },
+    {
+     "site": "ASPEN",
+     "units": 388
+    },
+    {
+     "site": "CEDAR",
+     "units": 559
+    },
+    {
+     "site": "BIRCH",
+     "units": 259
+    },
+    {
+     "site": "PINE",
+     "units": 338
+    }
+   ],
+   "total": 2131,
+   "sourceSha256": "e24b8d1e0069b1a33b9b2e5e7da4bc84a3f571454b33aa6a42aa186131965457",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Supplier code 156 on preferred list",
+   "annotationKind": "header",
+   "noteBox": [
+    179,
+    189,
+    509,
+    208
+   ],
+   "noteWords": [
+    {
+     "text": "Supplier",
+     "box": [
+      179,
+      189,
+      259,
+      208
+     ]
+    },
+    {
+     "text": "code",
+     "box": [
+      264,
+      189,
+      310,
+      204
+     ]
+    },
+    {
+     "text": "156",
+     "box": [
+      319,
+      189,
+      352,
+      204
+     ]
+    },
+    {
+     "text": "on",
+     "box": [
+      359,
+      193,
+      382,
+      204
+     ]
+    },
+    {
+     "text": "preferred",
+     "box": [
+      390,
+      189,
+      475,
+      208
+     ]
+    },
+    {
+     "text": "list",
+     "box": [
+      483,
+      189,
+      509,
+      204
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    71,
+    185,
+    156,
+    204
+   ],
+   "headerNumber": 156,
+   "headerNumberBox": [
+    319,
+    189,
+    352,
+    204
+   ]
+  },
+  {
+   "id": "q029",
+   "pageId": "p15",
+   "totalQid": "q030",
+   "site": "PINE",
+   "units": 467,
+   "class": "quantity",
+   "qualified": false,
+   "layout": "card",
+   "siteBox": [
+    81,
+    328,
+    138,
+    347
+   ],
+   "unitsBox": [
+    322,
+    324,
+    364,
+    343
+   ],
+   "rows": [
+    {
+     "site": "PINE",
+     "units": 467
+    },
+    {
+     "site": "BIRCH",
+     "units": 249
+    },
+    {
+     "site": "ELM",
+     "units": 955
+    },
+    {
+     "site": "ASPEN",
+     "units": 267
+    },
+    {
+     "site": "MAPLE",
+     "units": 810
+    },
+    {
+     "site": "CEDAR",
+     "units": 720
+    }
+   ],
+   "total": 3468,
+   "sourceSha256": "9d02bae64b05b8a60d3f5df05f115af06599ad5907ee45c74f38dd0f7ae75a51",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "reserved for contractor order",
+   "annotationKind": "row",
+   "noteBox": [
+    439,
+    331,
+    695,
+    346
+   ],
+   "noteWords": [
+    {
+     "text": "reserved",
+     "box": [
+      439,
+      331,
+      515,
+      346
+     ]
+    },
+    {
+     "text": "for",
+     "box": [
+      522,
+      331,
+      546,
+      346
+     ]
+    },
+    {
+     "text": "contractor",
+     "box": [
+      552,
+      331,
+      642,
+      346
+     ]
+    },
+    {
+     "text": "order",
+     "box": [
+      648,
+      331,
+      695,
+      346
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q031",
+   "pageId": "p16",
+   "totalQid": "q032",
+   "site": "CEDAR",
+   "units": 410,
+   "class": "business",
+   "qualified": false,
+   "layout": "card",
+   "siteBox": [
+    83,
+    773,
+    173,
+    792
+   ],
+   "unitsBox": [
+    326,
+    776,
+    368,
+    795
+   ],
+   "rows": [
+    {
+     "site": "PINE",
+     "units": 560
+    },
+    {
+     "site": "BIRCH",
+     "units": 446
+    },
+    {
+     "site": "ELM",
+     "units": 452
+    },
+    {
+     "site": "ASPEN",
+     "units": 270
+    },
+    {
+     "site": "MAPLE",
+     "units": 223
+    },
+    {
+     "site": "CEDAR",
+     "units": 410
+    }
+   ],
+   "total": 2361,
+   "sourceSha256": "45d12c7815cea5c9fbb39bf2030d73b0a07842be228b1a99eab060ce38ffbb85",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Purchase order 398 approved by site office",
+   "annotationKind": "header",
+   "noteBox": [
+    184,
+    189,
+    594,
+    208
+   ],
+   "noteWords": [
+    {
+     "text": "Purchase",
+     "box": [
+      184,
+      189,
+      273,
+      204
+     ]
+    },
+    {
+     "text": "order",
+     "box": [
+      280,
+      189,
+      331,
+      204
+     ]
+    },
+    {
+     "text": "398",
+     "box": [
+      336,
+      189,
+      371,
+      204
+     ]
+    },
+    {
+     "text": "approved",
+     "box": [
+      378,
+      189,
+      467,
+      208
+     ]
+    },
+    {
+     "text": "by",
+     "box": [
+      475,
+      189,
+      497,
+      208
+     ]
+    },
+    {
+     "text": "site",
+     "box": [
+      503,
+      189,
+      536,
+      204
+     ]
+    },
+    {
+     "text": "office",
+     "box": [
+      543,
+      189,
+      594,
+      204
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    71,
+    185,
+    161,
+    204
+   ],
+   "headerNumber": 398,
+   "headerNumberBox": [
+    336,
+    189,
+    371,
+    204
+   ]
+  },
+  {
+   "id": "q033",
+   "pageId": "p17",
+   "totalQid": "q034",
+   "site": "ASPEN",
+   "units": 456,
+   "class": "quantity",
+   "qualified": false,
+   "layout": "ledger",
+   "siteBox": [
+    66,
+    730,
+    160,
+    750
+   ],
+   "unitsBox": [
+    328,
+    732,
+    375,
+    752
+   ],
+   "rows": [
+    {
+     "site": "PINE",
+     "units": 820
+    },
+    {
+     "site": "BIRCH",
+     "units": 931
+    },
+    {
+     "site": "CEDAR",
+     "units": 678
+    },
+    {
+     "site": "ELM",
+     "units": 655
+    },
+    {
+     "site": "MAPLE",
+     "units": 266
+    },
+    {
+     "site": "ASPEN",
+     "units": 456
+    }
+   ],
+   "total": 3806,
+   "sourceSha256": "457f0572c4b141b2bb9964f4684fe3e074ba884e6953f09e8df6ec9f7fd4c07d",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "short-shipped, balance on backorder",
+   "annotationKind": "row",
+   "noteBox": [
+    407,
+    734,
+    732,
+    753
+   ],
+   "noteWords": [
+    {
+     "text": "short-shipped,",
+     "box": [
+      407,
+      734,
+      532,
+      753
+     ]
+    },
+    {
+     "text": "balance",
+     "box": [
+      541,
+      734,
+      609,
+      749
+     ]
+    },
+    {
+     "text": "on",
+     "box": [
+      615,
+      738,
+      636,
+      749
+     ]
+    },
+    {
+     "text": "backorder",
+     "box": [
+      644,
+      734,
+      732,
+      749
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q035",
+   "pageId": "p18",
+   "totalQid": "q036",
+   "site": "PINE",
+   "units": 125,
+   "class": "quantity",
+   "qualified": true,
+   "layout": "ledger",
+   "siteBox": [
+    74,
+    571,
+    137,
+    591
+   ],
+   "unitsBox": [
+    336,
+    568,
+    380,
+    588
+   ],
+   "rows": [
+    {
+     "site": "ELM",
+     "units": 976
+    },
+    {
+     "site": "CEDAR",
+     "units": 315
+    },
+    {
+     "site": "BIRCH",
+     "units": 472
+    },
+    {
+     "site": "PINE",
+     "units": 125
+    },
+    {
+     "site": "ASPEN",
+     "units": 710
+    },
+    {
+     "site": "MAPLE",
+     "units": 107
+    }
+   ],
+   "total": 2705,
+   "sourceSha256": "c6d740fdc4b02c0f6d01f927472a16617cf50c108459c76617f4bbf9cf416f85",
+   "unitText": "boxes",
+   "unitBox": [
+    396,
+    570,
+    453,
+    586
+   ],
+   "annotation": "partial delivery confirmed",
+   "annotationKind": "row",
+   "noteBox": [
+    484,
+    572,
+    704,
+    591
+   ],
+   "noteWords": [
+    {
+     "text": "partial",
+     "box": [
+      484,
+      572,
+      537,
+      591
+     ]
+    },
+    {
+     "text": "delivery",
+     "box": [
+      543,
+      572,
+      611,
+      591
+     ]
+    },
+    {
+     "text": "confirmed",
+     "box": [
+      617,
+      572,
+      704,
+      587
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q037",
+   "pageId": "p19",
+   "totalQid": "q038",
+   "site": "CEDAR",
+   "units": 701,
+   "class": "business",
+   "qualified": false,
+   "layout": "ledger",
+   "siteBox": [
+    70,
+    566,
+    167,
+    586
+   ],
+   "unitsBox": [
+    332,
+    572,
+    374,
+    592
+   ],
+   "rows": [
+    {
+     "site": "PINE",
+     "units": 223
+    },
+    {
+     "site": "ELM",
+     "units": 951
+    },
+    {
+     "site": "BIRCH",
+     "units": 484
+    },
+    {
+     "site": "CEDAR",
+     "units": 701
+    },
+    {
+     "site": "ASPEN",
+     "units": 217
+    },
+    {
+     "site": "MAPLE",
+     "units": 131
+    }
+   ],
+   "total": 2707,
+   "sourceSha256": "e94131af3ce8f2844e68dabc7064d6c703c3b6f07365545c7ba59cd0fb1a9aa1",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Dispatch ref 564 for morning truck run",
+   "annotationKind": "header",
+   "noteBox": [
+    187,
+    185,
+    547,
+    204
+   ],
+   "noteWords": [
+    {
+     "text": "Dispatch",
+     "box": [
+      187,
+      185,
+      269,
+      204
+     ]
+    },
+    {
+     "text": "ref",
+     "box": [
+      277,
+      185,
+      302,
+      200
+     ]
+    },
+    {
+     "text": "564",
+     "box": [
+      307,
+      185,
+      342,
+      200
+     ]
+    },
+    {
+     "text": "for",
+     "box": [
+      349,
+      185,
+      375,
+      200
+     ]
+    },
+    {
+     "text": "morning",
+     "box": [
+      381,
+      185,
+      457,
+      204
+     ]
+    },
+    {
+     "text": "truck",
+     "box": [
+      464,
+      185,
+      511,
+      200
+     ]
+    },
+    {
+     "text": "run",
+     "box": [
+      518,
+      189,
+      547,
+      200
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    67,
+    180,
+    164,
+    200
+   ],
+   "headerNumber": 564,
+   "headerNumberBox": [
+    307,
+    185,
+    342,
+    200
+   ]
+  },
+  {
+   "id": "q039",
+   "pageId": "p20",
+   "totalQid": "q040",
+   "site": "BIRCH",
+   "units": 287,
+   "class": "quantity",
+   "qualified": false,
+   "layout": "ledger",
+   "siteBox": [
+    73,
+    322,
+    156,
+    342
+   ],
+   "unitsBox": [
+    331,
+    322,
+    378,
+    342
+   ],
+   "rows": [
+    {
+     "site": "BIRCH",
+     "units": 287
+    },
+    {
+     "site": "PINE",
+     "units": 940
+    },
+    {
+     "site": "MAPLE",
+     "units": 255
+    },
+    {
+     "site": "ELM",
+     "units": 207
+    },
+    {
+     "site": "CEDAR",
+     "units": 779
+    },
+    {
+     "site": "ASPEN",
+     "units": 820
+    }
+   ],
+   "total": 3288,
+   "sourceSha256": "4ca5d3f62266d03a135249869311c34c7770fc7714a534975d10fa401b7e81ad",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "cleared for early dispatch",
+   "annotationKind": "row",
+   "noteBox": [
+    412,
+    324,
+    635,
+    343
+   ],
+   "noteWords": [
+    {
+     "text": "cleared",
+     "box": [
+      412,
+      324,
+      476,
+      339
+     ]
+    },
+    {
+     "text": "for",
+     "box": [
+      483,
+      324,
+      507,
+      339
+     ]
+    },
+    {
+     "text": "early",
+     "box": [
+      513,
+      324,
+      556,
+      343
+     ]
+    },
+    {
+     "text": "dispatch",
+     "box": [
+      562,
+      324,
+      635,
+      343
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q041",
+   "pageId": "p21",
+   "totalQid": "q042",
+   "site": "PINE",
+   "units": 899,
+   "class": "business",
+   "qualified": false,
+   "layout": "ledger",
+   "siteBox": [
+    78,
+    651,
+    141,
+    671
+   ],
+   "unitsBox": [
+    329,
+    650,
+    375,
+    670
+   ],
+   "rows": [
+    {
+     "site": "BIRCH",
+     "units": 418
+    },
+    {
+     "site": "ASPEN",
+     "units": 461
+    },
+    {
+     "site": "MAPLE",
+     "units": 304
+    },
+    {
+     "site": "ELM",
+     "units": 718
+    },
+    {
+     "site": "PINE",
+     "units": 899
+    },
+    {
+     "site": "CEDAR",
+     "units": 589
+    }
+   ],
+   "total": 3389,
+   "sourceSha256": "70d30ebb415e85e25e9da6e003f2f8c6760da73aca07ccbd4c78b4aff436f0c5",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Work order 171 opened by maintenance",
+   "annotationKind": "header",
+   "noteBox": [
+    154,
+    185,
+    538,
+    204
+   ],
+   "noteWords": [
+    {
+     "text": "Work",
+     "box": [
+      154,
+      185,
+      204,
+      200
+     ]
+    },
+    {
+     "text": "order",
+     "box": [
+      210,
+      185,
+      261,
+      200
+     ]
+    },
+    {
+     "text": "171",
+     "box": [
+      268,
+      185,
+      298,
+      200
+     ]
+    },
+    {
+     "text": "opened",
+     "box": [
+      308,
+      185,
+      379,
+      204
+     ]
+    },
+    {
+     "text": "by",
+     "box": [
+      387,
+      185,
+      409,
+      204
+     ]
+    },
+    {
+     "text": "maintenance",
+     "box": [
+      416,
+      185,
+      538,
+      200
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    68,
+    180,
+    131,
+    200
+   ],
+   "headerNumber": 171,
+   "headerNumberBox": [
+    268,
+    185,
+    298,
+    200
+   ]
+  },
+  {
+   "id": "q043",
+   "pageId": "p22",
+   "totalQid": "q044",
+   "site": "CEDAR",
+   "units": 379,
+   "class": "quantity",
+   "qualified": true,
+   "layout": "ledger",
+   "siteBox": [
+    73,
+    403,
+    170,
+    423
+   ],
+   "unitsBox": [
+    328,
+    407,
+    374,
+    427
+   ],
+   "rows": [
+    {
+     "site": "MAPLE",
+     "units": 652
+    },
+    {
+     "site": "CEDAR",
+     "units": 379
+    },
+    {
+     "site": "ELM",
+     "units": 321
+    },
+    {
+     "site": "PINE",
+     "units": 690
+    },
+    {
+     "site": "ASPEN",
+     "units": 516
+    },
+    {
+     "site": "BIRCH",
+     "units": 437
+    }
+   ],
+   "total": 2995,
+   "sourceSha256": "3afd252b11499d5d2629e1f0a005011f3b83dbdd9f69bbe997d8fc6fcda9fb1e",
+   "unitText": "pallets",
+   "unitBox": [
+    390,
+    406,
+    452,
+    426
+   ],
+   "annotation": "label reprint needed before loading",
+   "annotationKind": "row",
+   "noteBox": [
+    484,
+    407,
+    790,
+    426
+   ],
+   "noteWords": [
+    {
+     "text": "label",
+     "box": [
+      484,
+      407,
+      524,
+      422
+     ]
+    },
+    {
+     "text": "reprint",
+     "box": [
+      531,
+      407,
+      587,
+      426
+     ]
+    },
+    {
+     "text": "needed",
+     "box": [
+      594,
+      407,
+      658,
+      422
+     ]
+    },
+    {
+     "text": "before",
+     "box": [
+      666,
+      407,
+      722,
+      422
+     ]
+    },
+    {
+     "text": "loading",
+     "box": [
+      729,
+      407,
+      790,
+      426
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q045",
+   "pageId": "p23",
+   "totalQid": "q046",
+   "site": "ASPEN",
+   "units": 354,
+   "class": "quantity",
+   "qualified": true,
+   "layout": "card",
+   "siteBox": [
+    77,
+    415,
+    162,
+    434
+   ],
+   "unitsBox": [
+    329,
+    413,
+    370,
+    432
+   ],
+   "rows": [
+    {
+     "site": "PINE",
+     "units": 160
+    },
+    {
+     "site": "ASPEN",
+     "units": 354
+    },
+    {
+     "site": "BIRCH",
+     "units": 460
+    },
+    {
+     "site": "CEDAR",
+     "units": 692
+    },
+    {
+     "site": "ELM",
+     "units": 428
+    },
+    {
+     "site": "MAPLE",
+     "units": 894
+    }
+   ],
+   "total": 2988,
+   "sourceSha256": "ede5a19cfc42c45909d0061fecb1e1645a1dfcc036daa5f68981d348fac61f44",
+   "unitText": "units",
+   "unitBox": [
+    423,
+    420,
+    464,
+    435
+   ],
+   "annotation": "awaiting customs paperwork",
+   "annotationKind": "row",
+   "noteBox": [
+    492,
+    420,
+    744,
+    439
+   ],
+   "noteWords": [
+    {
+     "text": "awaiting",
+     "box": [
+      492,
+      420,
+      563,
+      439
+     ]
+    },
+    {
+     "text": "customs",
+     "box": [
+      570,
+      420,
+      645,
+      435
+     ]
+    },
+    {
+     "text": "paperwork",
+     "box": [
+      652,
+      420,
+      744,
+      439
+     ]
+    }
+   ],
+   "headerSiteBox": null,
+   "headerNumber": null,
+   "headerNumberBox": null
+  },
+  {
+   "id": "q047",
+   "pageId": "p24",
+   "totalQid": "q048",
+   "site": "PINE",
+   "units": 690,
+   "class": "business",
+   "qualified": false,
+   "layout": "card",
+   "siteBox": [
+    81,
+    505,
+    138,
+    524
+   ],
+   "unitsBox": [
+    327,
+    506,
+    368,
+    525
+   ],
+   "rows": [
+    {
+     "site": "CEDAR",
+     "units": 634
+    },
+    {
+     "site": "BIRCH",
+     "units": 416
+    },
+    {
+     "site": "PINE",
+     "units": 690
+    },
+    {
+     "site": "ELM",
+     "units": 520
+    },
+    {
+     "site": "ASPEN",
+     "units": 204
+    },
+    {
+     "site": "MAPLE",
+     "units": 681
+    }
+   ],
+   "total": 3145,
+   "sourceSha256": "3798ed1996f0bde9a307883e7c9073154f02e888346690cbaf656bb030253bf0",
+   "unitText": null,
+   "unitBox": null,
+   "annotation": "Customer account 227 billed monthly",
+   "annotationKind": "header",
+   "noteBox": [
+    153,
+    189,
+    508,
+    208
+   ],
+   "noteWords": [
+    {
+     "text": "Customer",
+     "box": [
+      153,
+      189,
+      246,
+      204
+     ]
+    },
+    {
+     "text": "account",
+     "box": [
+      251,
+      189,
+      327,
+      204
+     ]
+    },
+    {
+     "text": "227",
+     "box": [
+      333,
+      189,
+      368,
+      204
+     ]
+    },
+    {
+     "text": "billed",
+     "box": [
+      376,
+      189,
+      425,
+      204
+     ]
+    },
+    {
+     "text": "monthly",
+     "box": [
+      433,
+      189,
+      508,
+      208
+     ]
+    }
+   ],
+   "headerSiteBox": [
+    72,
+    185,
+    129,
+    204
+   ],
+   "headerNumber": 227,
+   "headerNumberBox": [
+    333,
+    189,
+    368,
+    204
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+  "diagnosticAttempts": [
+    "safe mode: named agent unavailable, zero model generations",
+    "bare mode: no existing authorization, zero model generations",
+    "ordinary neutral: inherited optional plugin rejected, zero corpus submissions",
+    "ordinary neutral: empty plugin list observed",
+    "definitive neutral: accepted"
+  ],
+  "probe": {
+    "phase": "probe",
+    "briefSha": "1d43d5cb7893c0e4aa6866b16b5b894e43531cac14c715084e2e727cc55762bf",
+    "roleSha": "c4336dbd3478d906d641c6fdc2af84d4aee68ae9b1fcf037088d78fa07b91fa4",
+    "systemSha": "266d79f8ec1134f567b8104a60bcd6a61e153cb521e90561b584a842e1298d6f",
+    "predicateSha": "f75ea140ee93d4f4ffbf520493a442e6753b354a5e1c215fc134b85362bac003",
+    "models": [
+      "claude-sonnet-5-5"
+    ],
+    "tools": [],
+    "mcp": [],
+    "skills": [],
+    "plugins": [],
+    "hooks": [],
+    "usedTools": false,
+    "agentRegistered": true,
+    "version": "2.1.336",
+    "permissionMode": "dontAsk",
+    "roles": [
+      "Explore",
+      "Plan",
+      "claude",
+      "general-purpose",
+      "harness-sonnet-worker",
+      "statusline-setup",
+      "web-fetch"
+    ]
+  },
+  "generation": {
+    "phase": "generate",
+    "briefSha": "31e2199efabc43d149ea0ad8be257dd436d9904a9be64e658489ae39cb13affb",
+    "roleSha": "c4336dbd3478d906d641c6fdc2af84d4aee68ae9b1fcf037088d78fa07b91fa4",
+    "systemSha": "266d79f8ec1134f567b8104a60bcd6a61e153cb521e90561b584a842e1298d6f",
+    "predicateSha": "f75ea140ee93d4f4ffbf520493a442e6753b354a5e1c215fc134b85362bac003",
+    "models": [
+      "claude-sonnet-5-5"
+    ],
+    "tools": [],
+    "mcp": [],
+    "skills": [],
+    "plugins": [],
+    "hooks": [],
+    "usedTools": false,
+    "agentRegistered": true,
+    "version": "2.1.336",
+    "permissionMode": "dontAsk",
+    "roles": [
+      "Explore",
+      "Plan",
+      "claude",
+      "general-purpose",
+      "harness-sonnet-worker",
+      "statusline-setup",
+      "web-fetch"
+    ]
+  },
+  "authorCodeSha256": "c95b32938740d7b084551f79d4c21f0131fb3a911bb363cbf7ab73b88468b1fe",
+  "python": "3.12.14",
+  "pillow": "12.3.0"
+}
