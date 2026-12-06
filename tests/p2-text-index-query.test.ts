@@ -190,10 +190,10 @@ describe("session text index/query/summarize equals the ordinary reference", () 
 
   it("counts duplicate normalized query terms (frozen scoring expectation)", async () => {
     const { record, store } = await indexBoth("foo only\nbar only\nnothing here\n");
-    for (const query of ["foo foo bar", "FOO ＦＯＯ bar"]) {
+    for (const query of ["foo foo", "foo foo bar", "FOO ＦＯＯ bar"]) {
       const options = { query, maxTokens: 100, contextLines: 0, maxExcerpts: 5 };
       const expected = queryArtifact({ artifactId: record.artifactId, ...options, store });
-      // foo appears twice in the query, so line 1 scores 2 and beats line 2 (score 1).
+      // Every matching occurrence contributes one point; only the winning lines are public.
       expect(expected.excerpts.map((excerpt) => [excerpt.text, excerpt.sourceMap.startLine])).toEqual([
         ["foo only", 1],
       ]);
@@ -450,6 +450,7 @@ describe("LRU weight and recency on the default store", () => {
     defaultArtifactStore.put(c);
     expect(defaultArtifactStore.get(b.artifactId)).toBeUndefined();
     expect(defaultArtifactStore.get(a.artifactId)).toBe(a);
+    expect(defaultArtifactStore.get(c.artifactId)).toBe(c);
   });
 
   it("weighs a session-indexed record like a regular record (exact boundary)", async () => {

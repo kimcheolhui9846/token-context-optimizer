@@ -140,7 +140,7 @@ function memoryCheck({ paths }, dir) {
     : null;
   const saving = medians && medians.baseline > 0 ? 1 - medians.candidate / medians.baseline : null;
   return {
-    rule: { metric: 'delta of heapUsed+external across index (3 gc before each read); delta of medians', minSaving: 0.25 },
+    rule: { metric: 'delta of heapUsed+external across index (3 gc before each read); ratio of median per-process deltas', minSaving: 0.25 },
     status: !usable ? 'invalid-sample' : saving >= 0.25 ? 'pass' : 'fail',
     pairs,
     medianLiveBytes: medians,
@@ -205,7 +205,7 @@ try {
     },
     method: {
       structure: `${STRUCTURE_LINES} lines through each real MCP stdio server (index_artifact), 3 gc, v8 heap snapshot, sentinel subtracted`,
-      memory: `${MEMORY_PAIRS} fresh --expose-gc matched pairs, ${MEMORY_LINES} lines, delta of medians`,
+      memory: `${MEMORY_PAIRS} fresh --expose-gc matched pairs, ${MEMORY_LINES} lines, ratio of median per-process deltas`,
       timing: `80-line file (few-line unique) and ${TIMING_LINES}-line file (other scenarios), ${TIMING_BLOCKS} warm ABBA blocks, batches >= ${MIN_BATCH_MS} ms, A/A first`,
     },
     results,

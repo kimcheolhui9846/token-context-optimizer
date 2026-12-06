@@ -1,4 +1,4 @@
-﻿# P2 · 텍스트 색인 보관 메모리와 검색 시간
+# P2 · 텍스트 색인 보관 메모리와 검색 시간
 
 Tier E. 기준 main [d166b99](https://github.com/kimcheolhui9846/token-context-optimizer/commit/d166b99abff674419c2be4b0338eb4c8eed52889). 사용자가 공유 저장소 호환성을 유지하는 구현과 Draft PR을 승인했다.
 
@@ -20,3 +20,31 @@ Tier E. 기준 main [d166b99](https://github.com/kimcheolhui9846/token-context-o
 - 변경 전 대상 회귀 테스트 3파일 68개 통과. 실제 STDIO 색인에서 기준의 행 객체 수는 100,001개로 후보 기준 검사에 실패했다. 계측기의 숫자 속성 양성 대조를 확인했다.
 - Neon과 Carbon의 가변 참조, 줄 경계·문자 위치 및 캐시 순서 의견을 반영했다. 요청 ID는 gemini-4-neon-medium 및 gemini-4-carbon-medium이며 응답 자체는 별도 실행 모델 ID를 제공하지 않았다.
 - Claude Opus 5.5 계획 검토는 v2 변경 요청 후 v3 PASS, blocker 0·major 0. 제품은 GPT-6.2 Sol, 테스트·측정은 Claude Sonnet에 분담했다.
+
+## 구현 및 검증 결과
+
+- 제품 커밋은 `2dd2355`이며 MCP의 색인·검색·요약이 같은 LRU를 사용한다. 16,384줄까지는 일반 배열을 보관한다. 그보다 큰 색인은 원문과 두 개의 위치 배열을 사용한다. 공개 `get`은 처음에만 행을 복원하며 그 뒤에는 동일한 가변 객체를 돌려준다. 이 시점부터 해당 항목은 일반 배열의 메모리를 사용한다.
+- 검색은 정규화한 단어별 빈도로 점수를 계산한다. 동점 행은 파일 순서로 수집하고 병합한 범위도 시작 위치 순으로 유지해, 누락 건수와 처음 20개 행 번호를 한 번에 구한다.
+- 실제 MCP에서 일반 로그 100,000줄을 색인한 뒤 다섯 필드를 가진 객체가 기준 100,001개, 후보 0개였다. 양쪽 모두 양성 대조 객체 1개를 제외했다. 이 계수는 같은 형태의 객체를 포함하므로 기준의 추가 1개를 파일 행으로 해석하지 않는다.
+- 메모리의 첫 측정에서 입력을 만든 프로세스의 초기 힙이 오염되어 양쪽 증가량이 음수였다. 이 표본은 무효로 보존했다. 같은 7,665,484바이트 파일을 별도 프로세스에서 만들고 동일한 제품 커밋으로 메모리만 재측정했다. 5쌍의 보관 메모리 증가량 중앙값은 18,107,924 → 8,506,660바이트로 53.02% 감소했다. 후보의 ArrayBuffer 증가분 800,008바이트는 external에 포함된다.
+- 검색 시간은 최초 측정의 1차 A/A가 모두 유효했다. 다음 값은 후보/기준 비율이며 1 미만이면 후보가 더 빠르다. Node v24.18.0, ICU 78.3, Windows x64, 일반 합성 로그에서 측정했다.
+
+| 검색 조건 | 중앙값 | p95 |
+|---|---:|---:|
+| 80줄, 고유 단어 | 0.985 | 0.956 |
+| 17,000줄, 일부 행에 집중된 고유 단어 | 1.016 | 0.888 |
+| 17,000줄, 두 단어를 16회 사용 | 0.430 | 0.497 |
+| 17,000줄, 많은 행에 일치 | 0.977 | 1.033 |
+
+[측정 원자료와 환경](../../research/evidence/p2-text-index-query/comparison.json)에는 A/A 및 A/B의 배치 표본, 무효 메모리 결과, 재측정 5쌍이 있다. 재현하려면 기준 `d166b99`와 후보를 각각 빌드한다. 아래 명령의 `../baseline`은 기준 체크아웃이며 결과 파일은 새 경로여야 한다.
+
+```sh
+node scripts/measure-p2-text-index-query.mjs --baseline ../baseline/dist/src/core/artifacts.js --candidate dist/src/core/artifacts.js --baseline-server ../baseline/bin/token-context-optimizer.mjs --candidate-server bin/token-context-optimizer.mjs --all --out p2-result.json
+```
+
+## 독립 검토 및 최종 상태
+
+- `claude-opus-5-5`가 16,413줄 혼합 개행·다국어 파일을 실제로 색인하고 삭제한 뒤 검색 15건과 요약 3건을 이전 버전과 대조했다. 공개 배열 복원·참조 동일성·변경 후 재조회도 통과했다. 측정 스크립트와 원시 표본 검토까지 PASS, blocker 0·major 0.
+- Neon과 Carbon은 동일한 제품 버전과 측정 결과를 각각 검토해 PASS. Argon의 단일 고유어 가중치 지적은 기존 정수 점수식과 세 개의 고정 기대값 테스트를 대조해 종결했다. Argon 재검토 APPROVE. 메모리 수치는 각 프로세스의 증가량 중앙값으로 명시했고, 요약 조회 후 가장 최근 LRU 항목이 유지되는지도 확인했다.
+- 새 호환성 테스트 42개 통과. Draft 개설 후 전체 테스트 4,683개 통과·5개 건너뜀(워커 4개). 빌드·타입 검사·MCP 스모크·플러그인 검사·기본 벤치마크 통과.
+- Astra 판정 PASS. [Draft PR #189](https://github.com/kimcheolhui9846/token-context-optimizer/pull/189). 승인 범위는 Draft까지다.
