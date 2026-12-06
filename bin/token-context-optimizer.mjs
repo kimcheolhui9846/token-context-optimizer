@@ -25664,10 +25664,17 @@ function estimateContext(input) {
 
 // src/core/artifacts.ts
 var DEFAULT_MAX_ESTIMATED_BYTES = 256 * 1024 * 1024;
+var COMPACT_LINE_THRESHOLD = 16384;
+var lookupSessionArtifact;
+var putSessionArtifact;
 var MemoryArtifactStore = class {
   entries = /* @__PURE__ */ new Map();
   maxEstimatedBytes;
   totalEstimatedBytes = 0;
+  static {
+    lookupSessionArtifact = (artifactId) => defaultArtifactStore.#touch(artifactId)?.record;
+    putSessionArtifact = (payload) => defaultArtifactStore.#putStored(payload);
+  }
   constructor(options) {
     if (options === void 0) {
       this.maxEstimatedBytes = DEFAULT_MAX_ESTIMATED_BYTES;
@@ -25687,13 +25694,26 @@ var MemoryArtifactStore = class {
     this.maxEstimatedBytes = max2;
   }
   get(artifactId) {
+    const entry = this.#touch(artifactId);
+    if (!entry) return void 0;
+    if (!entry.compact) return entry.record;
+    const { record: record2 } = entry;
+    const promoted = { ...record2, sourceMap: record2.sourceMap.materialize() };
+    this.entries.set(artifactId, { record: promoted, weight: entry.weight });
+    return promoted;
+  }
+  #touch(artifactId) {
     const entry = this.entries.get(artifactId);
     if (!entry) return void 0;
     this.entries.delete(artifactId);
     this.entries.set(artifactId, entry);
-    return entry.record;
+    return entry;
   }
   put(record2) {
+    this.#putStored({ record: record2 });
+  }
+  #putStored(payload) {
+    const { record: record2 } = payload;
     const { byteLength, lineCount } = record2;
     if (!Number.isSafeInteger(byteLength) || byteLength < 0 || !Number.isSafeInteger(lineCount) || lineCount < 0) {
       throw new Error("Artifact record byteLength and lineCount must be non-negative safe integers");
@@ -25707,7 +25727,7 @@ var MemoryArtifactStore = class {
       this.totalEstimatedBytes -= previous.weight;
       this.entries.delete(record2.artifactId);
     }
-    this.entries.set(record2.artifactId, { record: record2, weight });
+    this.entries.set(record2.artifactId, { ...payload, weight });
     this.totalEstimatedBytes += weight;
     while (this.totalEstimatedBytes > this.maxEstimatedBytes && this.entries.size > 1) {
       const [oldestId, oldest] = this.entries.entries().next().value;
@@ -25717,7 +25737,7 @@ var MemoryArtifactStore = class {
   }
 };
 var defaultArtifactStore = new MemoryArtifactStore();
-async function indexArtifact(input) {
+async function readTextArtifact(input) {
   const bounded = await readBoundedFile({
     path: input.path,
     allowedRoots: input.allowedRoots ?? [process.cwd()],
@@ -25728,23 +25748,15 @@ async function indexArtifact(input) {
   const content = decodeUtf8Strict(buffer);
   const sha256 = createHash("sha256").update(buffer).digest("hex");
   const identityHash = createHash("sha256").update(`${absolutePath}\0${sha256}`, "utf8").digest("hex");
-  const sourceMap = buildSourceMap(content);
-  const record2 = {
+  return {
     artifactId: `artifact_${identityHash.slice(0, 16)}`,
     path: absolutePath,
     sha256,
     byteLength: buffer.byteLength,
-    lineCount: sourceMap.length,
-    content,
-    sourceMap
+    content
   };
-  input.store?.put(record2);
-  if (!input.store) {
-    defaultArtifactStore.put(record2);
-  }
-  return record2;
 }
-function queryArtifact(input) {
+function queryStoredArtifact(input, lookup) {
   const requestedMaxExcerpts = input.maxExcerpts;
   if (requestedMaxExcerpts !== void 0 && (typeof requestedMaxExcerpts !== "number" || !Number.isInteger(requestedMaxExcerpts) || requestedMaxExcerpts < 1 || requestedMaxExcerpts > 20)) {
     throw new Error("maxExcerpts must be an integer from 1 to 20");
@@ -25754,11 +25766,10 @@ function queryArtifact(input) {
   if (requestedContextLines !== void 0 && (typeof requestedContextLines !== "number" || !Number.isSafeInteger(requestedContextLines) || requestedContextLines < 0)) {
     throw new Error("contextLines must be a non-negative safe integer");
   }
-  const store = input.store ?? defaultArtifactStore;
-  const artifact = requireArtifact(store, input.artifactId);
+  const artifact = requireArtifact(lookup, input.artifactId);
   const contextLines = requestedContextLines ?? 2;
-  const match = findBestLines(artifact, input.query);
-  if (match.reason) {
+  const match = findBestLines(artifact.sourceMap, input.query);
+  if ("reason" in match) {
     return {
       ...commonFields(artifact, 0, [match.warning], match.reason),
       excerpts: []
@@ -25786,7 +25797,8 @@ function queryArtifact(input) {
     }
     return { ...response2, ...moreMatches2 ? { moreMatches: moreMatches2 } : {} };
   }
-  for (const anchor2 of anchors.slice(1)) {
+  for (let index = 1; index < anchors.length; index += 1) {
+    const anchor2 = anchors[index];
     const lastSpan = intervals[intervals.length - 1];
     if (intervals.length >= maxExcerpts && anchor2 - contextLines > lastSpan.endIndex) {
       break;
@@ -25826,16 +25838,18 @@ function queryArtifact(input) {
   return { ...response, ...moreMatches ? { moreMatches } : {} };
 }
 function buildQueryResponse(artifact, intervals) {
+  const lines = artifact.sourceMap;
   const excerpts = intervals.map((span) => {
-    const text = renderSpanText(artifact, span.startIndex, span.endIndex);
+    const text = renderSpanText(lines, span.startIndex, span.endIndex);
+    const compact = lines instanceof CompactSourceMap;
     return {
       text,
       sourceMap: {
         path: artifact.path,
         startLine: span.startIndex + 1,
         endLine: span.endIndex + 1,
-        startByte: artifact.sourceMap[span.startIndex].startByte,
-        endByte: artifact.sourceMap[span.endIndex].endByte,
+        startByte: compact ? lines.startByte(span.startIndex) : lines[span.startIndex].startByte,
+        endByte: compact ? lines.endByte(span.endIndex) : lines[span.endIndex].endByte,
         completeSpan: true
       }
     };
@@ -25846,14 +25860,22 @@ function buildQueryResponse(artifact, intervals) {
   };
 }
 function omittedMatches(anchors, intervals) {
-  const lines = anchors.filter((anchor2) => !intervals.some((span) => anchor2 >= span.startIndex && anchor2 <= span.endIndex)).map((anchor2) => anchor2 + 1);
-  return lines.length === 0 ? void 0 : { count: lines.length, lines: lines.slice(0, 20) };
+  const lines = [];
+  let count = 0;
+  let interval = 0;
+  for (const anchor2 of anchors) {
+    while (interval < intervals.length && anchor2 > intervals[interval].endIndex) interval += 1;
+    if (interval < intervals.length && anchor2 >= intervals[interval].startIndex) continue;
+    count += 1;
+    if (lines.length < 20) lines.push(anchor2 + 1);
+  }
+  return count === 0 ? void 0 : { count, lines };
 }
 function fitAdditionalSpan(artifact, anchor2, contextLines, accepted, maxTokens, maxExcerpts, acceptedCost) {
   let startIndex = Math.max(0, anchor2 - contextLines);
   let endIndex = Math.min(artifact.sourceMap.length - 1, anchor2 + contextLines);
   const remaining = maxTokens - acceptedCost;
-  const anchorCost = estimateTextTokens(artifact.sourceMap[anchor2].text);
+  const anchorCost = estimateTextTokens(lineText(artifact.sourceMap, anchor2));
   const disjoint = accepted.length === 0 || startIndex > accepted[accepted.length - 1].endIndex;
   if (disjoint && anchorCost > remaining) return null;
   while (startIndex <= endIndex) {
@@ -25887,11 +25909,10 @@ function mergeSpans(intervals) {
   return merged;
 }
 function totalSpanTokens(artifact, intervals) {
-  return intervals.reduce((sum, span) => sum + estimateTextTokens(renderSpanText(artifact, span.startIndex, span.endIndex)), 0);
+  return intervals.reduce((sum, span) => sum + estimateTextTokens(renderSpanText(artifact.sourceMap, span.startIndex, span.endIndex)), 0);
 }
-function summarizeArtifact(input) {
-  const store = input.store ?? defaultArtifactStore;
-  const artifact = requireArtifact(store, input.artifactId);
+function summarizeStoredArtifact(input, lookup) {
+  const artifact = requireArtifact(lookup, input.artifactId);
   const classification = classifyContext(artifact.content);
   if (!lossyCompressionAllowed(classification)) {
     return {
@@ -25905,12 +25926,9 @@ function summarizeArtifact(input) {
       sourceMap: null
     };
   }
-  const selectedCount = longestFittingSummaryPrefix(
-    artifact.sourceMap,
-    input.maxTokens
-  );
-  const selectedLines = artifact.sourceMap.slice(0, selectedCount);
-  if (selectedLines.length === 0 && artifact.sourceMap.length > 0) {
+  const lines = artifact.sourceMap;
+  const selectedCount = longestFittingSummaryPrefix(lines, input.maxTokens);
+  if (selectedCount === 0 && lines.length > 0) {
     return {
       ...commonFields(
         artifact,
@@ -25922,10 +25940,10 @@ function summarizeArtifact(input) {
       sourceMap: null
     };
   }
-  const summary = renderSummaryText(selectedLines);
+  const summary = renderSummaryText(lines, selectedCount);
   let omittedMeaningfulLine = false;
-  for (let index = selectedCount; index < artifact.sourceMap.length; index += 1) {
-    if (/\S/u.test(artifact.sourceMap[index].text)) {
+  for (let index = selectedCount; index < lines.length; index += 1) {
+    if (/\S/u.test(lineText(lines, index))) {
       omittedMeaningfulLine = true;
       break;
     }
@@ -25938,13 +25956,34 @@ function summarizeArtifact(input) {
       null
     ),
     summary,
-    sourceMap: selectedLines.length === 0 ? null : {
+    sourceMap: selectedCount === 0 ? null : {
       path: artifact.path,
-      startLine: selectedLines[0].line,
-      endLine: selectedLines[selectedLines.length - 1].line
+      startLine: lines instanceof CompactSourceMap ? 1 : lines[0].line,
+      endLine: lines instanceof CompactSourceMap ? selectedCount : lines[selectedCount - 1].line
     }
   };
 }
+var sessionTextArtifacts = {
+  async index({ path, allowedRoots }) {
+    const { content, ...file } = await readTextArtifact({ path, allowedRoots });
+    const lineCount = countSourceLines(content);
+    const metadata = { ...file, lineCount };
+    const snapshot = { ...metadata, content };
+    if (lineCount > COMPACT_LINE_THRESHOLD) {
+      const sourceMap = new CompactSourceMap(content, lineCount, file.byteLength);
+      putSessionArtifact({ record: { ...snapshot, sourceMap }, compact: true });
+    } else {
+      defaultArtifactStore.put({ ...snapshot, sourceMap: buildSourceMap(content, lineCount) });
+    }
+    return { ...metadata, label: formatArtifactLabel(file) };
+  },
+  query(input) {
+    return queryStoredArtifact(input, lookupSessionArtifact);
+  },
+  summarize(input) {
+    return summarizeStoredArtifact(input, lookupSessionArtifact);
+  }
+};
 function scanLines(content, onLine) {
   let lineStart = 0;
   let nextLineFeed = content.indexOf("\n");
@@ -25972,11 +26011,14 @@ function scanLines(content, onLine) {
     onLine(lineStart, content.length, "");
   }
 }
-function buildSourceMap(content) {
+function countSourceLines(content) {
   let count = 0;
   scanLines(content, () => {
     count += 1;
   });
+  return count;
+}
+function buildSourceMap(content, count = countSourceLines(content)) {
   const lines = new Array(count);
   let index = 0;
   let byteCursor = 0;
@@ -25995,24 +26037,78 @@ function buildSourceMap(content) {
   });
   return lines;
 }
-function findBestLines(artifact, query) {
-  const terms = tokenize(query);
+var CompactSourceMap = class {
+  constructor(content, count, byteLength) {
+    this.content = content;
+    this.utf16Starts = new Uint32Array(count + 1);
+    this.utf8Starts = new Uint32Array(count + 1);
+    const ascii = byteLength === content.length;
+    let index = 0;
+    let byteCursor = 0;
+    scanLines(content, (start, end, delimiter) => {
+      this.utf16Starts[index] = start;
+      this.utf8Starts[index] = byteCursor;
+      index += 1;
+      byteCursor += (ascii ? end - start : Buffer.byteLength(content.slice(start, end), "utf8")) + delimiter.length;
+    });
+    this.utf16Starts[count] = content.length;
+    this.utf8Starts[count] = byteLength;
+  }
+  content;
+  utf16Starts;
+  utf8Starts;
+  get length() {
+    return this.utf16Starts.length - 1;
+  }
+  delimiterWidth(index) {
+    const next = this.utf16Starts[index + 1];
+    const last = this.content.charCodeAt(next - 1);
+    if (last === 13) return 1;
+    if (last !== 10) return 0;
+    return next - this.utf16Starts[index] >= 2 && this.content.charCodeAt(next - 2) === 13 ? 2 : 1;
+  }
+  startByte(index) {
+    return this.utf8Starts[index];
+  }
+  endByte(index) {
+    return this.utf8Starts[index + 1] - this.delimiterWidth(index);
+  }
+  spanText(startIndex, endIndex) {
+    const end = this.utf16Starts[endIndex + 1] - this.delimiterWidth(endIndex);
+    return this.content.slice(this.utf16Starts[startIndex], end);
+  }
+  materialize() {
+    const lines = new Array(this.length);
+    for (let index = 0; index < lines.length; index += 1) {
+      const next = this.utf16Starts[index + 1];
+      const width = this.delimiterWidth(index);
+      lines[index] = {
+        line: index + 1,
+        startByte: this.utf8Starts[index],
+        endByte: this.utf8Starts[index + 1] - width,
+        text: this.content.slice(this.utf16Starts[index], next - width),
+        delimiter: this.content.slice(next - width, next)
+      };
+    }
+    return lines;
+  }
+};
+function lineText(lines, index) {
+  return lines instanceof CompactSourceMap ? lines.spanText(index, index) : lines[index].text;
+}
+function findBestLines(lines, query) {
+  const { terms, weights } = weightedQueryTerms(query);
   if (terms.length === 0) {
     return {
-      indices: [0],
-      score: 0,
       reason: "no_query_terms",
       warning: "query_has_no_searchable_terms"
     };
   }
-  let bestScore = -1;
+  let bestScore = 0;
   const indices = [];
-  artifact.sourceMap.forEach((line, index) => {
-    const lower = normalizeSearchText(line.text);
-    const score = terms.reduce(
-      (total, term) => total + (lower.includes(term) ? 1 : 0),
-      0
-    );
+  const matchLine = (text, index) => {
+    const score = scoreLine(normalizeSearchText(text), terms, weights);
+    if (score === 0) return;
     if (score > bestScore) {
       bestScore = score;
       indices.length = 0;
@@ -26020,20 +26116,35 @@ function findBestLines(artifact, query) {
     } else if (score === bestScore) {
       indices.push(index);
     }
-  });
-  if (bestScore <= 0) {
+  };
+  if (lines instanceof CompactSourceMap) {
+    for (let index = 0; index < lines.length; index += 1) {
+      matchLine(lines.spanText(index, index), index);
+    }
+  } else {
+    lines.forEach((line, index) => matchLine(line.text, index));
+  }
+  if (bestScore === 0) {
     return {
-      indices: [indices[0] ?? 0],
-      score: bestScore,
       reason: "no_query_match",
       warning: "query_terms_not_found"
     };
   }
-  return {
-    indices,
-    score: bestScore,
-    warning: ""
-  };
+  return { indices };
+}
+function scoreLine(lower, terms, weights) {
+  if (terms.length === 1) return lower.includes(terms[0]) ? weights?.[0] ?? 1 : 0;
+  let score = 0;
+  if (weights) {
+    for (let index = 0; index < terms.length; index += 1) {
+      if (lower.includes(terms[index])) score += weights[index];
+    }
+  } else {
+    for (let index = 0; index < terms.length; index += 1) {
+      if (lower.includes(terms[index])) score += 1;
+    }
+  }
+  return score;
 }
 function longestFittingSummaryPrefix(lines, maxTokens) {
   if (lines.length === 0) return 0;
@@ -26057,17 +26168,19 @@ function longestFittingSummaryPrefix(lines, maxTokens) {
   return low;
 }
 function fitsSummaryPrefix(lines, count, maxTokens) {
-  return !(estimateTextTokens(renderSummaryText(lines.slice(0, count))) > maxTokens);
+  return !(estimateTextTokens(renderSummaryText(lines, count)) > maxTokens);
 }
-function renderSummaryText(lines) {
-  return lines.map((line, index) => index === lines.length - 1 ? line.text : `${line.text}
+function renderSummaryText(lines, count) {
+  if (count === 0) return "";
+  if (lines instanceof CompactSourceMap) return lines.spanText(0, count - 1).replace(/\r\n?/g, "\n");
+  return lines.slice(0, count).map((line, index) => index === count - 1 ? line.text : `${line.text}
 `).join("");
 }
 function fitCompleteLineSpan(artifact, requestedStartIndex, bestLine, requestedEndIndex, maxTokens) {
   let startIndex = requestedStartIndex;
   let endIndex = requestedEndIndex;
   while (startIndex <= endIndex) {
-    const candidate = renderSpanText(artifact, startIndex, endIndex);
+    const candidate = renderSpanText(artifact.sourceMap, startIndex, endIndex);
     if (estimateTextTokens(candidate) <= maxTokens) {
       return { startIndex, endIndex };
     }
@@ -26084,15 +26197,19 @@ function fitCompleteLineSpan(artifact, requestedStartIndex, bestLine, requestedE
   }
   return null;
 }
-function renderSpanText(artifact, startIndex, endIndex) {
-  return artifact.sourceMap.slice(startIndex, endIndex + 1).map(
-    (line, index, lines) => index === lines.length - 1 ? line.text : `${line.text}${line.delimiter}`
+function renderSpanText(lines, startIndex, endIndex) {
+  if (lines instanceof CompactSourceMap) return lines.spanText(startIndex, endIndex);
+  return lines.slice(startIndex, endIndex + 1).map(
+    (line, index, lines2) => index === lines2.length - 1 ? line.text : `${line.text}${line.delimiter}`
   ).join("");
 }
-function tokenize(text) {
-  return [...normalizeSearchText(text).matchAll(/[\p{L}\p{N}_./:-][\p{L}\p{M}\p{N}_./:-]*/gu)].map(
-    (match) => match[0]
-  );
+function weightedQueryTerms(text) {
+  const terms = normalizeSearchText(text).match(/[\p{L}\p{N}_./:-][\p{L}\p{M}\p{N}_./:-]*/gu) ?? [];
+  if (terms.length < 2) return { terms };
+  const counts = /* @__PURE__ */ new Map();
+  for (const term of terms) counts.set(term, (counts.get(term) ?? 0) + 1);
+  if (counts.size === terms.length) return { terms };
+  return { terms: [...counts.keys()], weights: [...counts.values()] };
 }
 function normalizeSearchText(text) {
   return text.normalize("NFKC").toLocaleLowerCase();
@@ -26114,14 +26231,14 @@ function commonFields(artifact, estimatedTokens, warnings, fallbackReason) {
     fallbackReason
   };
 }
-function requireArtifact(store, artifactId) {
-  const artifact = store.get(artifactId);
+function requireArtifact(lookup, artifactId) {
+  const artifact = lookup(artifactId);
   if (!artifact) {
     throw new Error(`Artifact not indexed: ${artifactId}`);
   }
   return artifact;
 }
-function artifactLabel(record2) {
+function formatArtifactLabel(record2) {
   return `${basename(record2.path)} ${record2.sha256.slice(0, 12)}`;
 }
 function fallbackReasonForClassification(mode) {
@@ -29166,19 +29283,10 @@ function createServer() {
       })
     },
     async ({ path }) => {
-      const artifact = await indexArtifact({
+      const output = await sessionTextArtifacts.index({
         path,
-        store: defaultArtifactStore,
         allowedRoots: getAllowedRoots()
       });
-      const output = {
-        artifactId: artifact.artifactId,
-        path: artifact.path,
-        sha256: artifact.sha256,
-        byteLength: artifact.byteLength,
-        lineCount: artifact.lineCount,
-        label: artifactLabel(artifact)
-      };
       return {
         content: [{ type: "text", text: JSON.stringify(output) }],
         structuredContent: output
@@ -29198,13 +29306,12 @@ function createServer() {
       })
     },
     async ({ artifactId, query, maxTokens, contextLines, maxExcerpts }) => {
-      const output = queryArtifact({
+      const output = sessionTextArtifacts.query({
         artifactId,
         query,
         maxTokens,
         contextLines,
-        maxExcerpts,
-        store: defaultArtifactStore
+        maxExcerpts
       });
       return {
         content: [{ type: "text", text: JSON.stringify(output) }],
@@ -29222,10 +29329,9 @@ function createServer() {
       })
     },
     async ({ artifactId, maxTokens }) => {
-      const output = summarizeArtifact({
+      const output = sessionTextArtifacts.summarize({
         artifactId,
-        maxTokens,
-        store: defaultArtifactStore
+        maxTokens
       });
       return {
         content: [{ type: "text", text: JSON.stringify(output) }],
