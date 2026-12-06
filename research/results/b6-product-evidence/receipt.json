@@ -1,0 +1,28 @@
+{
+  "freezeSha256": "9d9f724f1c7bc90616d965ee8d69df360e8248bee76182e7f4ac5579e37c0f7c",
+  "bundleSha256": "0623ed89223f7abe671e3fc0395ffb4bd9faccc5d9715e84ed094c8aa8a64c8e",
+  "rows": 36,
+  "okViews": 107,
+  "errorViews": 1,
+  "counts": {
+    "requests": 145,
+    "responses": 145,
+    "notifications": 1,
+    "toolCalls": 144,
+    "initialize": 1,
+    "toolsList": 0
+  },
+  "serverExit": {
+    "code": 0,
+    "signal": null,
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrBytes": 0
+  },
+  "runtime": {
+    "node": "v24.18.0",
+    "platform": "win32",
+    "arch": "x64",
+    "sharp": "0.35.4",
+    "vips": "8.18.6"
+  }
+}

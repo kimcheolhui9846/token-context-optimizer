@@ -1,0 +1,308 @@
+{
+  "frozenCommit": "47c79e382edb3f1f45dcbb7bd25d28eb5150280e",
+  "freezeSha256": "9d9f724f1c7bc90616d965ee8d69df360e8248bee76182e7f4ac5579e37c0f7c",
+  "productCommit": "976c403d30650b1aee1e16aa9db297d2ccfdc9ea",
+  "bundleSha256": "0623ed89223f7abe671e3fc0395ffb4bd9faccc5d9715e84ed094c8aa8a64c8e",
+  "verifiedImageInputs": {
+    "A": 144,
+    "D": 144
+  },
+  "modelObservations": {
+    "gpt4o": 14,
+    "haiku": 11,
+    "shared": 7,
+    "uniqueFailures": 18,
+    "failureFamilies": 11
+  },
+  "failure": {
+    "n": 18,
+    "gold": {
+      "none": 8,
+      "full": 7,
+      "unmeasured": 1,
+      "partial": 2
+    },
+    "allComponentsFull": 7,
+    "noHistoricalWindow": 5,
+    "sameDAndRegionBytes": 0
+  },
+  "control": {
+    "n": 18,
+    "gold": {
+      "full": 18
+    },
+    "allComponentsFull": 14,
+    "noHistoricalWindow": 8,
+    "sameDAndRegionBytes": 0
+  },
+  "matchedPairs": {
+    "condition": 18,
+    "domain": 18,
+    "layout": 18
+  },
+  "templateMismatches": [
+    "F12",
+    "F16"
+  ],
+  "sameEnvironmentRuns": 2,
+  "successfulViewsPerRun": 107,
+  "viewOutcomesPerRun": 108,
+  "lockSha256Canonical": {
+    "package-lock.json": "4448a2e8b155dc38f4f657f06c80089108a56699b66e5b30ca1f6580edb1b0a8",
+    "research/package-lock.json": "df4a66b38c983e555beafc0910fef781b2ede8ffc9e3c95eca45ac6e5a86fe1e"
+  },
+  "sourceToHistoricalD": [
+    {
+      "id": "F01",
+      "width": 1090,
+      "height": 375,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C01",
+      "width": 257,
+      "height": 1319,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F02",
+      "width": 956,
+      "height": 342,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C02",
+      "width": 1536,
+      "height": 1152,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F03",
+      "width": 481,
+      "height": 173,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C03",
+      "width": 1024,
+      "height": 768,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F04",
+      "width": 483,
+      "height": 175,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C04",
+      "width": 1024,
+      "height": 768,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F05",
+      "width": 956,
+      "height": 342,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C05",
+      "width": 1536,
+      "height": 1152,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F06",
+      "width": 257,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C06",
+      "width": 270,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F07",
+      "width": 257,
+      "height": 128,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C07",
+      "width": 256,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F08",
+      "width": 768,
+      "height": 1024,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C08",
+      "width": 756,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F09",
+      "width": 1152,
+      "height": 1536,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C09",
+      "width": 1469,
+      "height": 146,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F10",
+      "width": 760,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C10",
+      "width": 740,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F11",
+      "width": 757,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C11",
+      "width": 740,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F12",
+      "width": 1511,
+      "height": 241,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C12",
+      "width": 1405,
+      "height": 186,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F13",
+      "width": 1024,
+      "height": 768,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C13",
+      "width": 942,
+      "height": 133,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F14",
+      "width": 1024,
+      "height": 768,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C14",
+      "width": 924,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F15",
+      "width": 1536,
+      "height": 224,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": null
+    },
+    {
+      "id": "C15",
+      "width": 1536,
+      "height": 1152,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F16",
+      "width": 908,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C16",
+      "width": 1024,
+      "height": 768,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F17",
+      "width": 927,
+      "height": 129,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C17",
+      "width": 1024,
+      "height": 768,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "F18",
+      "width": 1024,
+      "height": 768,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    },
+    {
+      "id": "C18",
+      "width": 1024,
+      "height": 768,
+      "mime": "image/jpeg",
+      "sameAsReturnedRegion": false
+    }
+  ]
+}
