@@ -3,13 +3,7 @@ import { McpServer } from "@modelcontextprotocol/server";
 import { serveStdio } from "@modelcontextprotocol/server/stdio";
 import * as z from "zod/v4";
 
-import {
-  artifactLabel,
-  defaultArtifactStore,
-  indexArtifact,
-  queryArtifact,
-  summarizeArtifact,
-} from "../core/artifacts.js";
+import { sessionTextArtifacts } from "../core/artifacts.js";
 import { classifyContext } from "../core/policy.js";
 import { estimateContext } from "../core/token-estimator.js";
 import {
@@ -93,19 +87,10 @@ export function createServer(): McpServer {
       }),
     },
     async ({ path }) => {
-      const artifact = await indexArtifact({
+      const output = await sessionTextArtifacts.index({
         path,
-        store: defaultArtifactStore,
         allowedRoots: getAllowedRoots(),
       });
-      const output = {
-        artifactId: artifact.artifactId,
-        path: artifact.path,
-        sha256: artifact.sha256,
-        byteLength: artifact.byteLength,
-        lineCount: artifact.lineCount,
-        label: artifactLabel(artifact),
-      };
       return {
         content: [{ type: "text", text: JSON.stringify(output) }],
         structuredContent: output,
@@ -127,13 +112,12 @@ export function createServer(): McpServer {
       }),
     },
     async ({ artifactId, query, maxTokens, contextLines, maxExcerpts }) => {
-      const output = queryArtifact({
+      const output = sessionTextArtifacts.query({
         artifactId,
         query,
         maxTokens,
         contextLines,
         maxExcerpts,
-        store: defaultArtifactStore,
       });
       return {
         content: [{ type: "text", text: JSON.stringify(output) }],
@@ -153,10 +137,9 @@ export function createServer(): McpServer {
       }),
     },
     async ({ artifactId, maxTokens }) => {
-      const output = summarizeArtifact({
+      const output = sessionTextArtifacts.summarize({
         artifactId,
         maxTokens,
-        store: defaultArtifactStore,
       });
       return {
         content: [{ type: "text", text: JSON.stringify(output) }],
