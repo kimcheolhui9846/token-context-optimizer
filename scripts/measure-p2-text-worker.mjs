@@ -258,27 +258,21 @@ function settledMemory() {
   return { heapUsed, external, arrayBuffers };
 }
 
-async function memoryTask({ role, modulePath, lineCount }) {
-  const dir = mkdtempSync(join(tmpdir(), 'p2-mem-'));
-  try {
-    const engine = await loadEngine(role, modulePath);
-    const { path, bytes } = writeCorpus(dir, 'memory.log', buildLines(lineCount));
-    const before = settledMemory();
-    const held = (await engine.index(path)).artifactId; // keep only the id alive
-    const after = settledMemory();
-    return {
-      role,
-      lineCount,
-      bytes,
-      artifactIdHeld: held !== undefined,
-      before,
-      after,
-      liveHeapPlusExternal: after.heapUsed + after.external - (before.heapUsed + before.external),
-      liveArrayBuffers: after.arrayBuffers - before.arrayBuffers,
-    };
-  } finally {
-    rmSync(dir, { recursive: true, force: true });
-  }
+// Generate the file in a separate process so fixture strings never enter the measured heap.
+function memoryFixtureTask({ dir, lineCount }) {
+  return writeCorpus(dir, 'memory.log', buildLines(lineCount));
+}
+
+async function memoryTask({ role, modulePath, path, bytes, lineCount }) {
+  const engine = await loadEngine(role, modulePath);
+  const before = settledMemory();
+  const { artifactId } = await engine.index(path);
+  const after = settledMemory();
+  return {
+    role, lineCount, bytes, artifactIdHeld: Boolean(artifactId), before, after,
+    liveHeapPlusExternal: after.heapUsed + after.external - (before.heapUsed + before.external),
+    liveArrayBuffers: after.arrayBuffers - before.arrayBuffers,
+  };
 }
 
 // ---------------------------------------------------------------- timing
@@ -390,6 +384,7 @@ async function timingTask({ baselinePath, candidatePath, lineCount, blocks, minB
     }
 
     const fixture = {
+      locale: Intl.DateTimeFormat().resolvedOptions().locale,
       files: Object.fromEntries(Object.entries(files).map(([k, f]) => [k, { bytes: f.bytes, lines: k === 'small' ? SMALL_LINES : lineCount }])),
       blocks,
       minBatchMs,
@@ -447,6 +442,7 @@ async function timingTask({ baselinePath, candidatePath, lineCount, blocks, minB
 
 const TASKS = {
   structure: structureTask,
+  'memory-fixture': memoryFixtureTask,
   memory: memoryTask,
   timing: timingTask,
 };
@@ -456,7 +452,7 @@ try {
   const task = JSON.parse(process.argv[2]);
   const handler = TASKS[task.task];
   if (!handler) throw new Error(`unknown task ${task.task}`);
-  output = { ok: true, ...(await handler(task)) };
+  output = { ok: true, locale: Intl.DateTimeFormat().resolvedOptions().locale, ...(await handler(task)) };
 } catch (error) {
   output = { ok: false, error: String(error?.message ?? error).slice(0, 500) };
 }

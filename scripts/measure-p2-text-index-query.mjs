@@ -118,16 +118,18 @@ function structureCheck({ paths }, dir) {
 }
 
 function memoryCheck({ paths }, dir) {
+  const fixture = runWorker(dir, { task: 'memory-fixture', dir, lineCount: MEMORY_LINES });
+  if (!fixture.ok) return { pass: false, status: 'invalid-fixture', error: fixture.error };
   const pairs = [];
   for (let k = 0; k < MEMORY_PAIRS; k++) {
     const roles = k % 2 === 0 ? ['baseline', 'candidate'] : ['candidate', 'baseline']; // balance order
     const pair = {};
     for (const role of roles) {
-      pair[role] = runWorker(dir, { task: 'memory', role, modulePath: paths[role], lineCount: MEMORY_LINES }, { exposeGc: true, timeoutMs: 120_000 });
+      pair[role] = runWorker(dir, { task: 'memory', role, modulePath: paths[role], path: fixture.path, bytes: fixture.bytes, lineCount: MEMORY_LINES }, { exposeGc: true, timeoutMs: 120_000 });
     }
     pairs.push(pair);
   }
-  const usable = pairs.every((p) => p.baseline.ok && p.candidate.ok);
+  const usable = pairs.every((p) => [p.baseline, p.candidate].every((sample) => sample.ok && sample.liveHeapPlusExternal > 0));
   const medians = usable
     ? {
         baseline: median(pairs.map((p) => p.baseline.liveHeapPlusExternal)),
@@ -139,6 +141,7 @@ function memoryCheck({ paths }, dir) {
   const saving = medians && medians.baseline > 0 ? 1 - medians.candidate / medians.baseline : null;
   return {
     rule: { metric: 'delta of heapUsed+external across index (3 gc before each read); delta of medians', minSaving: 0.25 },
+    status: !usable ? 'invalid-sample' : saving >= 0.25 ? 'pass' : 'fail',
     pairs,
     medianLiveBytes: medians,
     saving,
@@ -196,7 +199,7 @@ try {
       v8: process.versions.v8,
       icu: process.versions.icu,
       unicode: process.versions.unicode,
-      locale: Intl.DateTimeFormat().resolvedOptions().locale,
+      parentLocale: Intl.DateTimeFormat().resolvedOptions().locale,
       platform: `${process.platform}-${process.arch}`,
       childEnv: 'LC_ALL=C LANG=C TZ=UTC, private TEMP, same node binary',
     },

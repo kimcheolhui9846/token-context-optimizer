@@ -243,7 +243,8 @@ describe("changing files and ids", () => {
 });
 
 describe("public get materialization and live sourceMap", () => {
-  const CONTENT = "alpha line\nbeta needle\r\ngamma é\n\u{1F600} delta";
+  const CONTENT = "\uFEFFalpha line\nbeta needle\r\ngamma é\n\u{1F600} delta\r"
+    + "filler\n".repeat(16_384) + "\n\r\n\r\r\nlast";
 
   it("answers session queries before any public get materializes the record", async () => {
     const { record, store } = await indexBoth(CONTENT);
@@ -263,7 +264,8 @@ describe("public get materialization and live sourceMap", () => {
       content: record.content,
     });
     expect(materialized!.sourceMap).toEqual(record.sourceMap);
-    for (const line of materialized!.sourceMap) {
+    expect(Object.getOwnPropertyDescriptor(materialized, "sourceMap")?.value).toBe(materialized!.sourceMap);
+    for (const line of materialized!.sourceMap.slice(-5)) {
       expect(Object.keys(line).sort()).toEqual(["delimiter", "endByte", "line", "startByte", "text"]);
     }
     // A second public get returns the same live object, and so does its sourceMap.
@@ -451,7 +453,7 @@ describe("LRU weight and recency on the default store", () => {
   });
 
   it("weighs a session-indexed record like a regular record (exact boundary)", async () => {
-    const path = writeFixture("one\ntwo\nthree needle\n");
+    const path = writeFixture("one\n".repeat(16_384) + "three needle\n");
     flushDefaultStore();
     const meta = await indexSession(path);
     const weight = weightOf(meta);
