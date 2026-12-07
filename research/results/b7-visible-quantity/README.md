@@ -62,10 +62,28 @@ python -B research/tools/b7-visible-score.py --prior research/results/b7-number-
 
 공식 실행은 입력 37개, 설치 자산 17개와 영어 모델을 OCR 전에 외부 캡처 스크립트에서 대조했다. 아래 명령은 그 검사를 재현하고 Node 버전, 정규화한 판정 코드·잠금 파일, 두 공식 실행 로그에 공통으로 남은 [런타임 파일 해시 35개](runtime-files.json)도 확인한다. 추가 해시는 재실행을 위해 원래 로그에서 추출했다. 대조에 실패하면 OCR을 시작하기 전에 종료한다. 검사가 끝나면 해시를 확인한 실행기에 번들·언어 폴더·출력 경로만 전달한다.
 
-OCR까지 재실행하려면 Python 3.12 이상과 [고정한 버전](freeze.json)의 로컬 연구 의존성과 SHA-256이 일치하는 `eng.traineddata`가 필요하다. 아래의 `LANG_DIR`는 해당 파일이 있는 폴더 경로로 바꾼다.
+OCR까지 재실행하려면 Python 3.12 이상과 [고정한 버전](freeze.json)의 로컬 연구 의존성과 SHA-256이 일치하는 `eng.traineddata`가 필요하다. 아래의 `LANG_DIR`는 해당 파일이 있는 폴더 경로로 바꾼다. 재실행할 때마다 `--out`에 아직 존재하지 않는 새 JSONL 파일명을 지정한다.
 
 ```sh
 python -B research/tools/b7-visible-replay.py --bundle research/results/b7-visible-quantity/bundle --lang-dir LANG_DIR --out b7-visible-rerun.jsonl
+```
+
+### 설치 패키지 대조
+
+같은 명령이 OCR을 시작하기 전에 [보충 패키지 해시](replay-package-trees.json)를 검사한다. 이 값은 연구 잠금 파일의 SHA-512와 일치하는 npm 배포본에서 사후에 계산했다. 보충 JSON은 저장소의 LF 줄바꿈을 포함해 바이트 단위로 확인한다.
+
+| 근거 | 범위 |
+|---|---|
+| 실험 당시 동결 자료와 두 실행 로그 | 설치 자산 17개와 실행 로그의 35개 항목. 중복을 제외하면 파일 36개다. |
+| 동결된 연구 잠금 파일 | 패키지 경로 53개. 그중 sharp와 tesseract.js의 필수·선택 의존성을 따라가면 46개 배포본이다. |
+| 보충 대조 | 배포본의 모든 일반 파일을 패키지별 SHA-256으로 묶었다. Windows x64에서 실제 설치된 19개 패키지를 대조해 48행을 재현했다. 다른 플랫폼의 배포본은 잠금 해시와 대조했고 플랫폼 선택은 모의 입력으로 확인했다. |
+
+저장소 루트에서 `npm ci --prefix research --ignore-scripts --include=optional`로 잠금 파일에 맞는 의존성을 준비한다. 재현 명령 자체는 오프라인에서 동작하며 npm 캐시가 필요하지 않다. 필수 패키지, 호스트용 sharp 바인딩과 관련 libvips 또는 잠긴 WASM 대체 경로를 확인한다. 설치된 선택 패키지도 전체 파일을 대조한다. 누락이나 해시 불일치가 보고되면 깨끗한 연구 체크아웃에서 위 설치 명령을 실행하고 새 출력 경로로 재시도한다. Node 실행 파일과 운영체제가 제공하는 공유 라이브러리는 패키지 해시 범위 밖이다.
+
+매니페스트를 검산하려면 유지보수자가 아래 명령으로 잠긴 배포본을 준비해 별도 파일로 재계산할 수 있다. 이미 배포본이 있으면 `--fetch`를 생략한다. 각 패키지에서 슬래시로 구분한 상대 경로를 UTF-8 바이트순으로 정렬하고, 경로·NUL 한 바이트·파일 SHA-256의 원시 32바이트를 순서대로 이어 SHA-256을 계산한다. 파일 모드와 빈 디렉터리는 해시에 포함하지 않는다.
+
+```sh
+python -B research/tools/b7-build-runtime-pins.py --archives b7-npm-archives --fetch --output fresh-package-trees.json
 ```
 
 공식 두 실행의 OCR 오류는 0건이었다. 현재 실행기는 초기화 시간 초과 후에 준비된 워커를 한 번 종료한다. 역사적 실행기는 커밋 `56e2e7a1b2521a549c77117114e4b4595d6c5e8c`에서 같은 재현 명령으로 실행할 수 있다. 당시 실행기의 LF 기준 SHA-256은 `00abca16c4e55a7a54446808d1902b4c8e3a8b5bae768294ea477badb901a187`이며, 현재 실행기의 해시는 재현 검증기 `RUNNER_LF_SHA`에서 확인할 수 있다.
