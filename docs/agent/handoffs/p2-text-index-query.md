@@ -48,3 +48,4 @@ node scripts/measure-p2-text-index-query.mjs --baseline ../baseline/dist/src/cor
 - Neon과 Carbon은 동일한 제품 버전과 측정 결과를 각각 검토해 PASS. Argon의 단일 고유어 가중치 지적은 기존 정수 점수식과 세 개의 고정 기대값 테스트를 대조해 종결했다. Argon 재검토 APPROVE. 메모리 수치는 각 프로세스의 증가량 중앙값으로 명시했고, 요약 조회 후 가장 최근 LRU 항목이 유지되는지도 확인했다.
 - 새 호환성 테스트 42개 통과. Draft 개설 후 전체 테스트 4,683개 통과·5개 건너뜀(워커 4개). 빌드·타입 검사·MCP 스모크·플러그인 검사·기본 벤치마크 통과.
 - Astra 판정 PASS. [Draft PR #189](https://github.com/kimcheolhui9846/token-context-optimizer/pull/189). 승인 범위는 Draft까지다.
+- 2026-12-08 후속 문서에서 직접 API의 가변 레코드, 재색인 뒤 참조와 ID, 인용 전 원본 대조를 명시했다.
