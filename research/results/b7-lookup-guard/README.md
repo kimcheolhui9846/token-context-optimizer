@@ -56,17 +56,17 @@ python -B research/tools/b7-lookup-score.py --corpus research/results/b7-lookup-
 
 ### 조회 OCR 24행 재현
 
-저장소 루트에서 `research/package-lock.json`에 맞는 의존성과 `freeze.json`에 기록된 SHA-256의 영어 `eng.traineddata`를 준비한다. 다음 명령은 로컬에서 네트워크를 차단하고 크롭을 읽는다. `<local-traineddata-directory>`는 언어 파일이 있는 디렉터리로 바꾸고, 아직 존재하지 않는 출력 파일명을 사용한다.
+저장소 루트에서 `research/package-lock.json`에 맞는 의존성과 `freeze.json`에 기록된 SHA-256의 영어 `eng.traineddata`를 준비한다. 검증 환경은 Windows x64, Node 24.18.0이었다. 다음 명령은 로컬에서 네트워크를 차단하고 크롭을 읽는다. `<local-traineddata-directory>`는 언어 파일이 있는 디렉터리로 바꾸고, 아직 존재하지 않는 출력 파일명을 사용한다.
 
 ```sh
 node research/tools/b7-lookup-replay.mjs --views research/results/b7-lookup-guard/prepared/views.jsonl --image-root research/results/b7-lookup-guard/prepared --lang-dir <local-traineddata-directory> --out fresh-decisions.jsonl
 node --input-type=module -e "import {readFileSync} from 'node:fs'; process.exit(readFileSync('fresh-decisions.jsonl').equals(readFileSync('research/results/b7-lookup-guard/decisions.jsonl')) ? 0 : 1)"
 ```
 
-봉인된 24행의 SHA-256은 `e20422232bb7795724fe1aa904e12b7a9093be58fb411b2b887c5a76f89bf9a3`이다. 크롭마다 초기화와 인식에 합산 120초를 둔다. OCR 오류는 그 행의 `ocr_error`와 실행 요약의 `ocrErrors`에 기록한다. 언어 파일 오류나 기존 출력 경로는 명령을 실패시킨다. 초기화 실패 뒤 워커가 늦게 도착하면 한 번 종료한다. 초기화가 끝내 핸들을 반환하지 않으면 호출자가 그 핸들을 정리할 수 없다.
+봉인된 24행의 SHA-256은 `e20422232bb7795724fe1aa904e12b7a9093be58fb411b2b887c5a76f89bf9a3`이다. 크롭마다 초기화와 인식에 합산 120초를 둔다. OCR 오류는 그 행의 `ocr_error`와 실행 요약의 `ocrErrors`에 기록한다. 언어 파일 오류나 기존 출력 경로는 명령을 실패시킨다. 초기화 실패 뒤 핸들이 늦게 반환되면 프로세스가 실행 중인 동안 워커 종료를 한 번 요청한다. 핸들이 끝내 반환되지 않거나 CLI가 먼저 종료되면 개별 워커 종료는 보장할 수 없다.
 
-최초 실험에서 사용한 명령은 아래와 같다. 당시 실행기 바이트와 해시는 네 연구의 봉인에 포함돼 있다. 48행 visible-quantity 실험에는 [별도 재현 명령](../b7-visible-quantity/README.md)을 사용한다.
+최초 실험에서 사용한 실행기를 다시 실행하는 예는 아래와 같다. 현재 재현 결과와 비교할 수 있도록 별도의 새 파일 `historical-decisions.jsonl`에 출력한다. 당시 실행기 바이트와 해시는 네 연구의 봉인에 포함돼 있다. 48행 visible-quantity 실험에는 [별도 재현 명령](../b7-visible-quantity/README.md)을 사용한다.
 
 ```sh
-node research/tools/b7-lookup-guard.mjs --views research/results/b7-lookup-guard/prepared/views.jsonl --image-root research/results/b7-lookup-guard/prepared --lang-dir <local-traineddata-directory> --out fresh-decisions.jsonl
+node research/tools/b7-lookup-guard.mjs --views research/results/b7-lookup-guard/prepared/views.jsonl --image-root research/results/b7-lookup-guard/prepared --lang-dir <local-traineddata-directory> --out historical-decisions.jsonl
 ```

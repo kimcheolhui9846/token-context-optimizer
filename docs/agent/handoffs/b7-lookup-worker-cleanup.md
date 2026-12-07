@@ -22,3 +22,4 @@ Tier C. 기준은 [Draft #186](https://github.com/kimcheolhui9846/token-context-
 - Sol은 조회 실행기, Claude Sonnet 5.5는 회귀 테스트를 맡았다. 주 세션은 CLI·결과·Git을 대조했다.
 - Neon·Carbon 최종 PASS. 요청 모델은 각각 `gemini-4-neon-medium`과 `gemini-4-carbon-medium`이며 CLI는 실행 모델 ID를 응답에 싣지 않았다. 기존 오류 진단 접두사를 유지했고 후속 오류 경계 검사를 통과했다.
 - Argon(`gemini-4-argon`) APPROVE. 120초 상수와 PR 기준은 원본 코드 및 GitHub에서 별도로 확인했다.
+- 2026-12-08 재현 안내에 Windows x64·Node 24.18.0 검증 환경, 워커 정리 시점과 역사적 실행의 별도 출력 파일명을 명시했다.
