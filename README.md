@@ -93,11 +93,34 @@ results are reported as measured.
 
 The first accepted excerpt uses the earliest fitting highest-score anchor. When the earliest anchor fits, its legacy context-first span is preserved and overlapping later context may expand it; an oversized earliest anchor is skipped in default multi-excerpt mode, while explicit `maxExcerpts: 1` preserves the legacy refusal. Later excerpts are whole-line windows fitted into the shared `maxTokens` budget, with shared text counted once. `moreMatches` appears only when tied anchors remain uncovered and reports their exact count plus the first 20 line numbers; it is absent for unique best matches and complete coverage. A no-fit multi-tie response keeps the legacy `complete_span_required` or `source_span_exceeds_budget` fallback and adds omission metadata, while partial success keeps `warnings: []` and `fallbackReason: null`. The metadata is outside `estimatedTokens`, which sums estimated token counts for returned excerpt texts; each source map retains complete UTF-8 line boundaries.
 
-`estimate_context` and `classify_context` receive text inline over the STDIO transport. The MCP SDK read buffer (`@modelcontextprotocol/server` 2.3.0) is 10 MiB (10,485,760 bytes) for one JSON-RPC message, including JSON escaping. A larger request is discarded before its id is read, so no JSON-RPC error response is returned; the connection may close, and what the client reports depends on the client. For larger text, write it to a file under an allowed root and use `index_artifact` and `query_artifact`.
+`estimate_context` and `classify_context` receive text inline over STDIO. The
+pinned MCP SDK (`@modelcontextprotocol/server` 2.3.0) checks the unread buffer
+plus the incoming chunk against a 10 MiB (10,485,760-byte) cap before splitting
+on LF and parsing JSON. The cap counts the UTF-8 bytes of the serialized JSON,
+including any escape sequences and the framing LF. If the cap is exceeded, the
+transport discards the buffer before reading the affected request ID, so no
+JSON-RPC error response is sent for that request. The client may report a
+transport error or a closed connection. For larger text, use a file under an
+allowed root with `index_artifact` and `query_artifact`.
 
-For a file on disk, `index_artifact` accepts up to and including 10 MiB (10,485,760 bytes) of valid UTF-8 text. Split larger files at character boundaries so each part stays within the byte limit and remains valid UTF-8.
+For files on disk, `index_artifact` has a separate, inclusive 10 MiB
+(10,485,760-byte) limit for valid UTF-8 text. See the indexed-record memory
+estimate below for how the number of lines affects memory use.
 
-For example, version 0.1.0 returned this `tools/call` `result` for a 10,485,761-byte file.
+Split larger files at UTF-8 character boundaries. Keep each chunk within the
+byte limit and, when possible, split between complete lines without breaking a
+CRLF pair. Record the original file's SHA-256 and each chunk's path, SHA-256,
+1-based starting line, and 0-based starting byte in the original. The tool
+returns chunk-relative coordinates. For a split at a line boundary, add the
+chunk's starting line minus one to each returned line number and add its
+starting byte to each returned byte offset. For example, if a chunk starts at
+original line 2 and byte 10,485,760, its line 1 and byte 0 map to those original
+coordinates. If one line exceeds the limit, mark excerpts from the split line as
+partial and check the exact text and byte range against the original before
+citing it. A search term divided across chunks may require checking the original.
+
+For example, version 0.1.0 at [commit `5e1074c`](https://github.com/kimcheolhui9846/token-context-optimizer/commit/5e1074cb769c084494327623e63704e956331f71)
+returned this `tools/call` `result` for a 10,485,761-byte file.
 
 ```json
 {
@@ -106,7 +129,10 @@ For example, version 0.1.0 returned this `tools/call` `result` for a 10,485,761-
 }
 ```
 
-Check `result.isError` to detect a tool failure. The diagnostic reports the file's size in bytes. Its wording may change. This response has no separate size error code. A client that needs to identify oversized files can compare the local file's byte length with the limit.
+Check `result.isError` to detect a tool failure. In this version, the diagnostic
+reports the file size in bytes and the response has no separate size error
+code. The diagnostic text is version-specific. A client that needs to identify
+oversized files can compare the local file's byte length with the limit.
 
 Indexed text records live in a process-local store with a 256 MiB estimated-bytes bound (each record is estimated as `2 * byteLength + 160 * lineCount + 32768` bytes). When the bound is exceeded, the least recently queried or indexed records are evicted; a single record larger than the bound is kept alone until the next index. A query or summary for an evicted ID returns `Artifact not indexed: <id>`; index the original again. The same ID comes back only when the file has the same canonical path and unchanged bytes (the ID is derived from both); a moved or edited file gets a new ID, so compare its SHA-256 with the recorded one and treat a different hash as a new version, as the optimize-context skill describes. The bound is an estimate of stored records, not a cap on process memory: indexing a large file temporarily uses more, and a 10 MiB file of empty lines alone is estimated at about 1,620 MiB. See [the design notes](docs/design.md) for the limits.
 
@@ -157,6 +183,9 @@ The default install copies the plugin to `%CODEX_HOME%\plugins\token-context-opt
 After the default install, restart the ChatGPT desktop app, open the Plugins Directory, select the personal marketplace source, and install or refresh `token-context-optimizer`. Start a new chat after reinstalling so Codex picks up the updated skills and bundled MCP server.
 
 `verify:installed` verifies the staged marketplace source directory that this repository writes and launches the MCP server from that directory. It does not prove that ChatGPT has copied the plugin into its cache or loaded the cached copy; use the desktop app install or refresh step above for that host boundary.
+To check for stale skill text, compare the SHA-256 of `skills/optimize-context/SKILL.md`
+in the staged source and the host cache with the intended checkout, using the
+same line-ending convention for all three.
 
 Use an explicit destination for testing or custom installs:
 
